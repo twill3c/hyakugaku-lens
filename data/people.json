@@ -62,6 +62,12 @@
   "bio": "情報そのものを哲学の第一対象に据える「情報の哲学」を創始し、人間を情報有機体(inforg)、生活空間をオンラインとオフラインが融合したインフォスフィアとして描いた。EUのAI倫理指針づくりに深く関与し、原則の乱立を五原則へ整理した仕事でも知られる。近年は生成AIを「意味を持たない行為主体」と規定する議論を展開している。",
   "own": [
    {
+    "d": "2026-11-28",
+    "t": "On the fear of missing absences (series: notes to myself). https:// medium.com/@…",
+    "u": "https://mastodon.world/@lucianofloridi/117694607642901682",
+    "s": "mastodon"
+   },
+   {
     "d": "2026-11-23",
     "t": "Luciano Floridi, filósofo: “La teoría del apocalipsis de la IA es la suma de des…",
     "u": "https://mastodon.world/@lucianofloridi/117667506482315835",
@@ -71,12 +77,6 @@
     "d": "2026-11-21",
     "t": "\"I docenti con l’intelligenza artificiale risparmiano tempo, ma devono controlla…",
     "u": "https://mastodon.world/@lucianofloridi/117654948152954921",
-    "s": "mastodon"
-   },
-   {
-    "d": "2026-11-21",
-    "t": "Luciano Floridi Receives 2026 International Strega Prize for Non-Fiction in Rome…",
-    "u": "https://mastodon.world/@lucianofloridi/117654895093896648",
     "s": "mastodon"
    }
   ],
@@ -1471,20 +1471,20 @@
   "own": [
    {
     "d": "2026-11-28",
+    "t": "Can a Language Model Write Like an Economist?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
+    "s": "blog"
+   },
+   {
+    "d": "2026-11-28",
+    "t": "Saturday assorted links",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
+    "s": "blog"
+   },
+   {
+    "d": "2026-11-28",
     "t": "Disempowerment vs. net disempowerment",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&utm_medium=rss&utm_campaign=disempowerment-vs-net-disempowerment",
-    "s": "blog"
-   },
-   {
-    "d": "2026-11-27",
-    "t": "Friday assorted links",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
-    "s": "blog"
-   },
-   {
-    "d": "2026-11-27",
-    "t": "The mental illness theory of politics is modestly underrated",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated",
     "s": "blog"
    }
   ],
