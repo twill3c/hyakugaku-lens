@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:17:46Z",
+ "generated_at": "2026-11-29T07:40:10Z",
  "ok": 26,
  "fail": 26,
  "sources": [
@@ -285,7 +285,7 @@
    "s": "podcast",
    "feed": "https://feeds.megaphone.fm/ARML2708405200",
    "ok": true,
-   "count": 361
+   "count": 362
   },
   {
    "n": "ニック・クドリー",
