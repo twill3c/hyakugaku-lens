@@ -16,15 +16,15 @@
     "s": "paper"
    },
    {
-    "d": "2025-05-18",
-    "t": "How malicious AI swarms can threaten democracy: The fusion of agentic AI and LLMs marks a new frontier in information warfare",
-    "u": "https://doi.org/10.48550/arxiv.2506.06299",
+    "d": "2026-01-01",
+    "t": "Femoral Shaft Fragility Fractures: Peri-Implant Fracture Risk Mitigated by Femoral Neck Protection.",
+    "u": "https://openalex.org/W7170224433",
     "s": "paper"
    },
    {
-    "d": "2024-01-01",
-    "t": "Interview with Nick Bostrom",
-    "u": "https://doi.org/10.5840/harvardreview2024312",
+    "d": "2025-05-18",
+    "t": "How malicious AI swarms can threaten democracy: The fusion of agentic AI and LLMs marks a new frontier in information warfare",
+    "u": "https://doi.org/10.48550/arxiv.2506.06299",
     "s": "paper"
    }
   ],
@@ -4066,6 +4066,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-05-14",
+    "t": "Humanity-in-the-Circle: A Position Paper",
+    "u": "https://doi.org/10.5281/zenodo.20176232",
+    "s": "paper"
+   },
+   {
     "d": "2024-01-25",
     "t": "AI and Judiciary Decisions",
     "u": "https://doi.org/10.1201/9781003320791-16",
@@ -4075,12 +4081,6 @@
     "d": "2024-01-01",
     "t": "イノベーションガバナンスにおける法理論の再構築 : 消費者・競争・情報政策の交錯",
     "u": "https://openalex.org/W7208526409",
-    "s": "paper"
-   },
-   {
-    "d": "2021-02-01",
-    "t": "行政手法としての公表 : 権力の新たな形態か (特集 自治体行政における「公表」)",
-    "u": "https://openalex.org/W3154538017",
     "s": "paper"
    }
   ],
