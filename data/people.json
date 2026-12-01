@@ -207,6 +207,12 @@
   ],
   "pub": [
    {
+    "d": "2026-08-06",
+    "t": "It is time to heed Solomon Benatar’s call to disrupt the global research ethics paradigm",
+    "u": "https://doi.org/10.7196/samj.2026.v116i6b.4040",
+    "s": "paper"
+   },
+   {
     "d": "2026-06-18",
     "t": "¿Por qué actuar moralmente?",
     "u": "https://doi.org/10.57027/eikasia.11.1644",
@@ -216,12 +222,6 @@
     "d": "2025-07-30",
     "t": "Evaluation of Shrimp Welfare Interventions",
     "u": "https://doi.org/10.1201/9781003559429-5",
-    "s": "book"
-   },
-   {
-    "d": "2025-07-30",
-    "t": "Introduction to Shrimp Fisheries",
-    "u": "https://doi.org/10.1201/9781003559429-1",
     "s": "book"
    }
   ],
@@ -2595,10 +2595,10 @@
     "s": "paper"
    },
    {
-    "d": "2026-01-01",
-    "t": "Data Are Made, Not Found: A Story of Politics, Power, and the Civil Servants Who Saved the US Census",
-    "u": "https://doi.org/10.7208/chicago/9780226824987.001.0001",
-    "s": "book"
+    "d": "2026-01-02",
+    "t": "The Power of Inevitability: How OpenAI Configures the Future",
+    "u": "https://doi.org/10.5210/spir.v2024i0.15266",
+    "s": "paper"
    }
   ],
   "yt": [
@@ -3335,6 +3335,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2025-12-19",
+    "t": "Sunset Section 230 and Unleash the First Amendment",
+    "u": "https://doi.org/10.1145/3744913",
+    "s": "paper"
+   },
+   {
     "d": "2025-08-26",
     "t": "“Technology, Pluralism, and Cosmopolitanism: Amidst the Return of Tribalism”",
     "u": "https://doi.org/10.1515/9783111674988-025",
@@ -3344,12 +3350,6 @@
     "d": "2025-03-06",
     "t": "DOGE threat: How government data would give an AI company extraordinary power",
     "u": "https://doi.org/10.64628/aai.cfp4694r9",
-    "s": "paper"
-   },
-   {
-    "d": "2025-02-07",
-    "t": "Efficiency − or empire? How Elon Musk’s hostile takeover could end government as we know it",
-    "u": "https://doi.org/10.64628/aai.scqed6kj4",
     "s": "paper"
    }
   ],
@@ -4004,21 +4004,21 @@
   "own": [],
   "pub": [
    {
-    "d": "2025-06-11",
-    "t": "都市の倫理的変容のための学際研究 : 持続可能性,情報,レジリエンス,食,経済",
-    "u": "https://openalex.org/W7145832567",
-    "s": "paper"
-   },
-   {
-    "d": "2024-06-05",
-    "t": "倫理的理由の分断と崩壊に関する問題領域を横断した検討による社会的議論の再生",
-    "u": "https://openalex.org/W7208072615",
-    "s": "paper"
-   },
-   {
     "d": "2024-01-01",
     "t": "Psychological safety is necessary!",
     "u": "https://doi.org/10.3327/jaesjb.66.6_310",
+    "s": "paper"
+   },
+   {
+    "d": "2021-07-12",
+    "t": "Research Ethics as Decision Making Assistance -- The Principles and Ethical Analysis of AoIR Internet Research Ethics Guideline",
+    "u": "https://openalex.org/W3202220108",
+    "s": "paper"
+   },
+   {
+    "d": "2021-01-01",
+    "t": "Ethics for Robotics of Today",
+    "u": "https://doi.org/10.7210/jrsj.39.18",
     "s": "paper"
    }
   ],

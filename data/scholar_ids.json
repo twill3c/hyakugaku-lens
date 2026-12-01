@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:55:23Z",
+ "generated_at": "2026-12-01T10:09:36Z",
  "declared": 99,
  "verified": 90,
  "unreachable": 0,
@@ -2985,9 +2985,17 @@
     {
      "id": "A5088363918",
      "display_name": "Richard K. Baldwin",
-     "works_count": 21,
+     "works_count": 22,
      "inst_hit": [],
      "domain_ok": false,
+     "ok": false
+    },
+    {
+     "id": "A5113838514",
+     "display_name": "Robert Baldwin",
+     "works_count": 25,
+     "inst_hit": [],
+     "domain_ok": true,
      "ok": false
     },
     {
@@ -3009,17 +3017,9 @@
     {
      "id": "A5046673414",
      "display_name": "Richard B. McCammon",
-     "works_count": 120,
+     "works_count": 121,
      "inst_hit": [],
      "domain_ok": false,
-     "ok": false
-    },
-    {
-     "id": "A5021658628",
-     "display_name": "Richard Baldwin",
-     "works_count": 38,
-     "inst_hit": [],
-     "domain_ok": true,
      "ok": false
     }
    ]
@@ -6748,6 +6748,14 @@
      "ok": false
     },
     {
+     "id": "A5032539536",
+     "display_name": "M. Rees",
+     "works_count": 7,
+     "inst_hit": [],
+     "domain_ok": false,
+     "ok": false
+    },
+    {
      "id": "A5046143932",
      "display_name": "Martin Rees",
      "works_count": 44,
@@ -6778,14 +6786,6 @@
      "inst_hit": [
       "Cambridge"
      ],
-     "domain_ok": false,
-     "ok": false
-    },
-    {
-     "id": "A5017831641",
-     "display_name": "Martin Rees-Milton",
-     "works_count": 2,
-     "inst_hit": [],
      "domain_ok": false,
      "ok": false
     }
@@ -6889,7 +6889,7 @@
     {
      "id": "A5111630906",
      "display_name": "Amy Webb",
-     "works_count": 17,
+     "works_count": 18,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -6897,7 +6897,7 @@
     {
      "id": "A5075965119",
      "display_name": "Amy Webb",
-     "works_count": 175,
+     "works_count": 176,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -6968,7 +6968,7 @@
     {
      "id": "A5110570423",
      "display_name": "Hiroki Azuma",
-     "works_count": 18,
+     "works_count": 22,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -6976,14 +6976,6 @@
     {
      "id": "A5075537132",
      "display_name": "Hiroki Azuma",
-     "works_count": 4,
-     "inst_hit": [],
-     "domain_ok": false,
-     "ok": false
-    },
-    {
-     "id": "A5068208166",
-     "display_name": "Hiroki AZUMA",
      "works_count": 4,
      "inst_hit": [],
      "domain_ok": false,
@@ -7000,14 +6992,6 @@
     {
      "id": "A5042365985",
      "display_name": "Hiroki AZUMA",
-     "works_count": 1,
-     "inst_hit": [],
-     "domain_ok": false,
-     "ok": false
-    },
-    {
-     "id": "A5160854095",
-     "display_name": "AZUMA HIROKI",
      "works_count": 1,
      "inst_hit": [],
      "domain_ok": false,
@@ -7060,7 +7044,7 @@
     {
      "id": "A5012398104",
      "display_name": "Shinichiro Inaba",
-     "works_count": 27,
+     "works_count": 33,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -7384,7 +7368,7 @@
     {
      "id": "A5005521702",
      "display_name": "浩 戸谷",
-     "works_count": 3,
+     "works_count": 2,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -7392,7 +7376,7 @@
     {
      "id": "A5002313544",
      "display_name": "Toya Hiroshi",
-     "works_count": 4,
+     "works_count": 1,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -7407,7 +7391,7 @@
     {
      "id": "A5069588895",
      "display_name": "Yuichiro Okamoto",
-     "works_count": 6,
+     "works_count": 4,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
