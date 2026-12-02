@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:09:36Z",
+ "generated_at": "2026-12-02T16:59:39Z",
  "declared": 99,
  "verified": 90,
  "unreachable": 0,
@@ -6749,7 +6749,7 @@
     },
     {
      "id": "A5032539536",
-     "display_name": "M. Rees",
+     "display_name": "Martin Rees",
      "works_count": 7,
      "inst_hit": [],
      "domain_ok": false,
@@ -6968,7 +6968,7 @@
     {
      "id": "A5110570423",
      "display_name": "Hiroki Azuma",
-     "works_count": 22,
+     "works_count": 23,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
