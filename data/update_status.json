@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T02:59:31Z",
- "ok": 26,
- "fail": 26,
+ "generated_at": "2026-12-03T07:47:26Z",
+ "ok": 31,
+ "fail": 21,
  "sources": [
   {
    "n": "アリソン・ゴプニック",
@@ -29,9 +29,8 @@
    "n": "アンドリュー・マカフィー",
    "s": "substack",
    "feed": "https://geekway.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "n": "イアン・ゴールディン",
@@ -101,9 +100,8 @@
    "n": "ゲアリー・マーカス",
    "s": "substack",
    "feed": "https://garymarcus.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "n": "サフィヤ・ノーブル",
@@ -208,18 +206,20 @@
    "n": "セス・ラザー",
    "s": "substack",
    "feed": "https://philosophyofcomputing.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 2,
+   "dropped": {
+    "著者条件に一致せず": 18
+   }
   },
   {
    "n": "タイラー・コーエン",
    "s": "blog",
    "feed": "https://marginalrevolution.com/feed",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "dropped": {
-    "著者条件に一致せず": 2
+    "著者条件に一致せず": 3
    }
   },
   {
@@ -285,7 +285,7 @@
    "s": "podcast",
    "feed": "https://feeds.megaphone.fm/ARML2708405200",
    "ok": true,
-   "count": 362
+   "count": 363
   },
   {
    "n": "ニック・クドリー",
@@ -320,9 +320,11 @@
    "n": "ピーター・シンガー",
    "s": "substack",
    "feed": "https://boldreasoningwithpetersinger.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 11,
+   "dropped": {
+    "著者条件に一致せず": 9
+   }
   },
   {
    "n": "フランシス・フクヤマ",
@@ -339,9 +341,8 @@
    "n": "フランシス・フクヤマ",
    "s": "podcast",
    "feed": "https://api.substack.com/feed/podcast/61579/s/137248.rss",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 23
   },
   {
    "n": "ヘンリー・ファレル",
