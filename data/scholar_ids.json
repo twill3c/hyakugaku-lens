@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T16:59:39Z",
+ "generated_at": "2026-12-03T21:09:06Z",
  "declared": 99,
- "verified": 90,
+ "verified": 91,
  "unreachable": 0,
- "no_match": 9,
+ "no_match": 8,
  "results": [
   {
    "n": "ニック・ボストロム",
@@ -6724,7 +6724,7 @@
     {
      "id": "A5110092412",
      "display_name": "Martin John Rees",
-     "works_count": 970,
+     "works_count": 982,
      "inst_hit": [
       "Cambridge"
      ],
@@ -7191,7 +7191,7 @@
   {
    "n": "鈴木貴之",
    "q": "Takayuki Suzuki",
-   "verified": false,
+   "verified": true,
    "tried": [
     {
      "id": "A5013833262",
@@ -7204,7 +7204,7 @@
     {
      "id": "A5068717853",
      "display_name": "Takayuki Suzuki",
-     "works_count": 286,
+     "works_count": 287,
      "inst_hit": [
       "University of Tokyo"
      ],
@@ -7228,6 +7228,16 @@
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
+    },
+    {
+     "id": "A5023791078",
+     "display_name": "Takefumi Suzuki",
+     "works_count": 333,
+     "inst_hit": [
+      "University of Tokyo"
+     ],
+     "domain_ok": true,
+     "ok": true
     },
     {
      "id": "A5108062903",
@@ -7255,16 +7265,32 @@
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
-    },
-    {
-     "id": "A5110342270",
-     "display_name": "Sennosuke SATO",
-     "works_count": 164,
-     "inst_hit": [],
-     "domain_ok": false,
-     "ok": false
     }
-   ]
+   ],
+   "openalex_id": "A5023791078",
+   "matched": {
+    "id": "A5023791078",
+    "display_name": "Takefumi Suzuki",
+    "works_count": 333,
+    "institutions": [
+     "Keio University",
+     "Institute of Science Tokyo",
+     "University of Yamanashi",
+     "Yamagata University",
+     "Tokyo Medical and Dental University"
+    ],
+    "domains": [
+     "Health Sciences",
+     "Life Sciences",
+     "Social Sciences"
+    ],
+    "inst_hit": [
+     "University of Tokyo"
+    ],
+    "domain_ok": true,
+    "ok": true
+   },
+   "ambiguous": false
   },
   {
    "n": "久木田水生",

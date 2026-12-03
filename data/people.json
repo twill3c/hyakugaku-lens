@@ -2092,6 +2092,12 @@
   ],
   "pub": [
    {
+    "d": "2026-12-02",
+    "t": "Dependence Corruption as Institutional Corruption",
+    "u": "https://doi.org/10.1007/s10677-026-10593-5",
+    "s": "paper"
+   },
+   {
     "d": "2026-02-19",
     "t": "Buckley at 50",
     "u": "https://doi.org/10.1093/9780197821947.003.0012",
@@ -2101,12 +2107,6 @@
     "d": "2026-01-01",
     "t": "If Roe, then Buckley",
     "u": "https://doi.org/10.2139/ssrn.6803779",
-    "s": "paper"
-   },
-   {
-    "d": "2025-04-01",
-    "t": "Deliberative Approaches to Inclusive Governance: An Essay Series",
-    "u": "https://doi.org/10.66536/deliberative-governance_2025",
     "s": "paper"
    }
   ],
@@ -3920,7 +3920,26 @@
   "h": "https://researchmap.jp/tkykszk",
   "bio": "心の哲学・認知科学の哲学を専門とし、意識のハードプロブレムや表象の自然化を扱ってきた。編著『人工知能とどう向き合うか』などで、大規模言語モデルが理解や意識を持つかという問いを、哲学の道具立てで慎重に腑分けする。実験哲学の紹介者でもあり、直観に依拠した議論そのものを検証対象とする姿勢を取る。",
   "own": [],
-  "pub": [],
+  "pub": [
+   {
+    "d": "2026-10-01",
+    "t": "Single-Cell Analysis Reveals ULK1 as a Key Determinant of Tubular Repair in CKD",
+    "u": "https://doi.org/10.1681/asn.2026w1g7y89a",
+    "s": "paper"
+   },
+   {
+    "d": "2026-10-01",
+    "t": "Establishment and Evaluation of a Patient-Derived Proximal Tubule Microphysiological System for Nephrotoxicity Screening",
+    "u": "https://doi.org/10.1681/asn.2026j6sspyz4",
+    "s": "paper"
+   },
+   {
+    "d": "2026-10-01",
+    "t": "Multi-Omics Reveals Kidney Signaling Alterations in Ligature-Induced Periodontitis",
+    "u": "https://doi.org/10.1681/asn.20263wk8tcts",
+    "s": "paper"
+   }
+  ],
   "yt": []
  },
  {

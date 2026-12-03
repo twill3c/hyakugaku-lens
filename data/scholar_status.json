@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T16:59:39Z",
- "ok": 90,
+ "generated_at": "2026-12-03T21:09:06Z",
+ "ok": 91,
  "fail": 0,
  "authors": [
   {
@@ -476,6 +476,12 @@
    "openalex_id": "A5061546563",
    "ok": true,
    "count": 3
+  },
+  {
+   "n": "鈴木貴之",
+   "openalex_id": "A5023791078",
+   "ok": true,
+   "count": 8
   },
   {
    "n": "久木田水生",
