@@ -88,15 +88,15 @@
     "s": "paper"
    },
    {
-    "d": "2026-10-17",
-    "t": "Pax Digitalis: When Competition Becomes Partition",
-    "u": "https://doi.org/10.1007/s13347-026-01206-1",
+    "d": "2026-10-29",
+    "t": "Towards Portable Specification of the Agent Harness",
+    "u": "https://doi.org/10.2139/ssrn.7683334",
     "s": "paper"
    },
    {
-    "d": "2026-10-15",
-    "t": "What Is Left for Us? Second Scholarship Against the Degradation of Research by AI",
-    "u": "https://doi.org/10.1111/eulj.70031",
+    "d": "2026-10-17",
+    "t": "Pax Digitalis: When Competition Becomes Partition",
+    "u": "https://doi.org/10.1007/s13347-026-01206-1",
     "s": "paper"
    }
   ],
@@ -3143,6 +3143,12 @@
   ],
   "pub": [
    {
+    "d": "2026-12-03",
+    "t": "Unmet desire for science in policy",
+    "u": "https://doi.org/10.1126/science.aen8880",
+    "s": "paper"
+   },
+   {
     "d": "2026-01-01",
     "t": "The US dollar system as a source of international disorder",
     "u": "https://doi.org/10.5871/global-disorder/9780856727146",
@@ -3152,12 +3158,6 @@
     "d": "2025-06-17",
     "t": "AI as Governance",
     "u": "https://doi.org/10.1146/annurev-polisci-040723-013245",
-    "s": "paper"
-   },
-   {
-    "d": "2025-03-17",
-    "t": "Driven to Self-Reliance: Technological Interdependence and the Chinese Innovation Ecosystem",
-    "u": "https://doi.org/10.1093/isq/sqaf017",
     "s": "paper"
    }
   ],
@@ -3687,6 +3687,12 @@
   ],
   "pub": [
    {
+    "d": "2026-11-12",
+    "t": "Primer: An AI Framework for Instructor-Centered Educational Simulation Creation",
+    "u": "https://doi.org/10.2139/ssrn.7696720",
+    "s": "paper"
+   },
+   {
     "d": "2026-07-22",
     "t": "Artificial intelligence and its impact on creativity and diversity: An empirical study of large language model-generated product ideas",
     "u": "https://doi.org/10.1177/10591478261474243",
@@ -3696,12 +3702,6 @@
     "d": "2026-06-12",
     "t": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
     "u": "https://doi.org/10.1287/orsc.2025.20702",
-    "s": "paper"
-   },
-   {
-    "d": "2026-05-19",
-    "t": "Persuading large language models to comply with objectionable requests",
-    "u": "https://doi.org/10.1073/pnas.2535868123",
     "s": "paper"
    }
   ],

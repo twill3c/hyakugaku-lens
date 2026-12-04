@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:09:06Z",
+ "generated_at": "2026-12-04T10:47:42Z",
  "declared": 99,
  "verified": 91,
  "unreachable": 0,
@@ -2961,7 +2961,7 @@
     {
      "id": "A5074481124",
      "display_name": "Richard Baldwin",
-     "works_count": 680,
+     "works_count": 679,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
