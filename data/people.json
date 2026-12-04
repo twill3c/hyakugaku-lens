@@ -1463,21 +1463,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-04",
+    "t": "Giorcelligate and reinstatement",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-03",
-    "t": "Emergent Ventures, 61st cohort",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort",
+    "t": "Thursday assorted links",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580",
     "s": "blog"
    },
    {
-    "d": "2026-12-02",
-    "t": "AI will help fix some of the problems with the internet",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-02",
-    "t": "Wednesday assorted links",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-582",
+    "d": "2026-12-03",
+    "t": "The cryptography rumors?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors",
     "s": "blog"
    }
   ],
@@ -2014,6 +2014,12 @@
   "bio": "プラットフォームを利用者に対する受託者(information fiduciary)とみなす理論を提唱し、米国のプラットフォーム規制論に強い影響を与えた。「アルゴリズム社会」における言論の自由の三角構造(政府・プラットフォーム・利用者)の分析でも知られる。ブログ Balkinization を長年運営している。",
   "own": [
    {
+    "d": "2026-12-03",
+    "t": "Exit Horizontal",
+    "u": "https://balkin.blogspot.com/2026/12/going-horizontal.html",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-02",
     "t": "Balkinization Symposium on Nikolas Bowie and Daphan Renan,  Supremacy",
     "u": "https://balkin.blogspot.com/2026/12/balkinization-symposium-on-nikolas.html",
@@ -2023,12 +2029,6 @@
     "d": "2026-10-14",
     "t": "Balkinization Symposium on Diego Zambrano, How Americans Enforce the Law.",
     "u": "https://balkin.blogspot.com/2026/10/balkinization-symposium-on-diego.html",
-    "s": "blog"
-   },
-   {
-    "d": "2026-09-22",
-    "t": "Constitution Day Talk at Stanford: Technology and Constitutional Rot",
-    "u": "https://balkin.blogspot.com/2026/09/constitution-day-talk-at-stanford.html",
     "s": "blog"
    }
   ],
@@ -3522,6 +3522,12 @@
   "bio": "深層学習だけでは頑健な知能に到達しないと2012年から主張し続ける認知科学者。『Rebooting AI』でニューロシンボリックな路線を説き、幻覚・推論の脆さ・スケーリングの限界を具体的な失敗例で示す。米上院公聴会でサム・アルトマンと並んで証言し、Substack で最も精力的に発信するAI批評家のひとり。",
   "own": [
    {
+    "d": "2026-12-03",
+    "t": "Jensen Huang’s timeline may be falling apart",
+    "u": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
+    "s": "substack"
+   },
+   {
     "d": "2026-12-02",
     "t": "Something appears to be rotten in the state of Nvidia",
     "u": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
@@ -3531,12 +3537,6 @@
     "d": "2026-12-01",
     "t": "Generative AI’s “Total Addressable Profitable Market” remains low",
     "u": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
-    "s": "substack"
-   },
-   {
-    "d": "2026-11-24",
-    "t": "BREAKING: Employees at OpenAI and Anthropic are panicking",
-    "u": "https://garymarcus.substack.com/p/breaking-employees-at-openai-and",
     "s": "substack"
    }
   ],
