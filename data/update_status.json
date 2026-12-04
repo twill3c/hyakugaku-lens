@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T08:01:36Z",
- "ok": 31,
- "fail": 21,
+ "generated_at": "2026-12-04T20:58:22Z",
+ "ok": 26,
+ "fail": 26,
  "sources": [
   {
    "n": "アリソン・ゴプニック",
@@ -29,8 +29,9 @@
    "n": "アンドリュー・マカフィー",
    "s": "substack",
    "feed": "https://geekway.substack.com/feed",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "n": "イアン・ゴールディン",
@@ -100,8 +101,9 @@
    "n": "ゲアリー・マーカス",
    "s": "substack",
    "feed": "https://garymarcus.substack.com/feed",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "n": "サフィヤ・ノーブル",
@@ -132,9 +134,9 @@
    "s": "blog",
    "feed": "https://balkin.blogspot.com/feeds/posts/default",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "dropped": {
-    "著者条件に一致せず": 21
+    "著者条件に一致せず": 22
    }
   },
   {
@@ -206,20 +208,18 @@
    "n": "セス・ラザー",
    "s": "substack",
    "feed": "https://philosophyofcomputing.substack.com/feed",
-   "ok": true,
-   "count": 2,
-   "dropped": {
-    "著者条件に一致せず": 18
-   }
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "n": "タイラー・コーエン",
    "s": "blog",
    "feed": "https://marginalrevolution.com/feed",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "dropped": {
-    "著者条件に一致せず": 2
+    "著者条件に一致せず": 1
    }
   },
   {
@@ -320,11 +320,9 @@
    "n": "ピーター・シンガー",
    "s": "substack",
    "feed": "https://boldreasoningwithpetersinger.substack.com/feed",
-   "ok": true,
-   "count": 11,
-   "dropped": {
-    "著者条件に一致せず": 9
-   }
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "n": "フランシス・フクヤマ",
@@ -341,8 +339,9 @@
    "n": "フランシス・フクヤマ",
    "s": "podcast",
    "feed": "https://api.substack.com/feed/podcast/61579/s/137248.rss",
-   "ok": true,
-   "count": 23
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "n": "ヘンリー・ファレル",
