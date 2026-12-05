@@ -1464,20 +1464,20 @@
   "own": [
    {
     "d": "2026-12-05",
+    "t": "Saturday assorted links",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-05",
+    "t": "Charter city for St. Nevis?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-05",
     "t": "Microinsurance sales from Kalshi?",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-04",
-    "t": "Friday assorted links",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-04",
-    "t": "High-skilled immigration and wages",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages",
     "s": "blog"
    }
   ],
@@ -3092,6 +3092,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-05",
+    "t": "Is America's tax system undermining its democracy?",
+    "u": "https://gzeroworld.simplecast.com/episodes/is-americas-tax-system-undermining-its-democracy-MM4U2Uxh",
+    "s": "podcast"
+   },
+   {
     "d": "2026-11-22",
     "t": "Can Latin America become a global power player? | GZERO World with Ian Bremmer",
     "u": "https://www.youtube.com/watch?v=nd8Ujzf1FG8",
@@ -3103,13 +3109,6 @@
     "t": "Latin America's political future, with Michelle Bachelet and Iván Duque",
     "u": "https://gzeroworld.simplecast.com/episodes/latin-americas-political-future-with-michelle-bachelet-and-ivan-duque-_U51kIon",
     "s": "podcast"
-   },
-   {
-    "d": "2026-11-15",
-    "t": "The high stakes of the global AI race | GZERO World with Ian Bremmer",
-    "u": "https://www.youtube.com/watch?v=3fiOpWklwGs",
-    "s": "yt",
-    "o": "GZERO Media"
    }
   ]
  },
