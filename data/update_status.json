@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:47:18Z",
+ "generated_at": "2026-12-06T20:41:56Z",
  "ok": 26,
  "fail": 26,
  "sources": [
@@ -217,7 +217,10 @@
    "s": "blog",
    "feed": "https://marginalrevolution.com/feed",
    "ok": true,
-   "count": 15
+   "count": 14,
+   "dropped": {
+    "著者条件に一致せず": 1
+   }
   },
   {
    "n": "ダイアン・コイル",
