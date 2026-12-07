@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T02:41:41Z",
- "ok": 91,
- "fail": 0,
+ "generated_at": "2026-12-07T02:51:09Z",
+ "ok": 90,
+ "fail": 1,
  "authors": [
   {
    "n": "ニック・ボストロム",
@@ -330,8 +330,9 @@
   {
    "n": "ニック・クドリー",
    "openalex_id": "A5061849511",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 504: Gateway Timeout"
   },
   {
    "n": "ホセ・ファン・ダイク",
