@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:51:09Z",
+ "generated_at": "2026-12-08T07:15:50Z",
  "declared": 99,
  "verified": 91,
  "unreachable": 0,
@@ -2961,7 +2961,7 @@
     {
      "id": "A5074481124",
      "display_name": "Richard Baldwin",
-     "works_count": 679,
+     "works_count": 673,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -2993,7 +2993,7 @@
     {
      "id": "A5113838514",
      "display_name": "Robert Baldwin",
-     "works_count": 25,
+     "works_count": 24,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -6724,7 +6724,7 @@
     {
      "id": "A5110092412",
      "display_name": "Martin John Rees",
-     "works_count": 982,
+     "works_count": 955,
      "inst_hit": [
       "Cambridge"
      ],
@@ -6758,7 +6758,7 @@
     {
      "id": "A5046143932",
      "display_name": "Martin Rees",
-     "works_count": 44,
+     "works_count": 39,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -6897,7 +6897,7 @@
     {
      "id": "A5075965119",
      "display_name": "Amy Webb",
-     "works_count": 176,
+     "works_count": 143,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -7044,7 +7044,7 @@
     {
      "id": "A5012398104",
      "display_name": "Shinichiro Inaba",
-     "works_count": 33,
+     "works_count": 28,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
