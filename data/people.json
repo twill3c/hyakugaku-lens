@@ -829,6 +829,12 @@
   "bio": "『中国における技術への問い』で、技術は普遍的ではなく各文明の宇宙論に根ざすという宇宙技芸(cosmotechnics)の概念を提示した。『Recursivity and Contingency』『Art and Cosmotechnics』では再帰性と偶然性からサイバネティクス以後の思考を捉え直す。AIを西洋近代の一形態として相対化する視座を提供している。",
   "own": [
    {
+    "d": "2026-12-08",
+    "t": "Yuk Hui ranked #9 in ArtReview’s Power 100",
+    "u": "https://digitalmilieu.net/6063/yuk-hui-ranked-9-in-artreviews-power-100/",
+    "s": "blog"
+   },
+   {
     "d": "2026-11-15",
     "t": "Publication of Kant Machine in Turkish",
     "u": "https://digitalmilieu.net/6023/publication-of-kant-machine-in-turkish/",
@@ -838,12 +844,6 @@
     "d": "2026-11-08",
     "t": "Publication of Beyond East and West in Japanese",
     "u": "https://digitalmilieu.net/6008/publication-of-beyond-east-and-west-in-japanese/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-07-24",
-    "t": "Publication of Post-Europe in Turkish",
-    "u": "https://digitalmilieu.net/5900/publication-of-post-europe-in-turkish/",
     "s": "blog"
    }
   ],
@@ -1456,21 +1456,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
-    "d": "2026-12-07",
-    "t": "Monday assorted links",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
+    "d": "2026-12-08",
+    "t": "Tuesday assorted links",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598",
     "s": "blog"
    },
    {
-    "d": "2026-12-07",
-    "t": "Structural Macroeconomics with AI Agents",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
+    "d": "2026-12-08",
+    "t": "Not the worst news",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2",
     "s": "blog"
    },
    {
-    "d": "2026-12-07",
-    "t": "Ideas that were surprisingly early, or late",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
+    "d": "2026-12-08",
+    "t": "GMU assistant professor of economics advertisement",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html?utm_source=rss&utm_medium=rss&utm_campaign=gmu-assistant-professor-of-economics-advertisement",
     "s": "blog"
    }
   ],
@@ -3045,21 +3045,21 @@
   "bio": "政治リスク分析会社ユーラシア・グループの創業者。国家に代わりテック企業が地政学的アクターになる「技術極(technopolar)世界」という概念を提示し、国連の AI 諮問機関にも加わった。年頭のトップリスク・レポートは各国の政策担当者に読まれ、GZERO メディアを通じて発信を続ける。",
   "own": [
    {
+    "d": "2026-12-08",
+    "t": "Ian Bremmer: AI is the most dangerous weapon since the atom bomb",
+    "u": "https://www.gzeromedia.com/video/state-of-the-world/ian-bremmer-ai-is-the-most-dangerous-weapon-since-the-atom-bomb",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-08",
+    "t": "State of the World 2026: Peak trump, US-China, and the AI race",
+    "u": "https://www.gzeromedia.com/video/state-of-the-world/state-of-the-world-2026-peak-trump-us-china-and-the-ai-race",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-07",
     "t": "Why the US-China thaw may be harder to sustain",
     "u": "https://www.gzeromedia.com/video/quick-take/why-the-us-china-thaw-may-be-harder-to-sustain",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-04",
-    "t": "America's tax system is threatening its democracy",
-    "u": "https://www.gzeromedia.com/video/ian-explains/americas-tax-system-is-threatening-its-democracy",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-02",
-    "t": "How is Iran’s regime still in power?",
-    "u": "https://www.gzeromedia.com/news/by-ian-bremmer/how-is-irans-regime-still-in-power",
     "s": "blog"
    }
   ],
