@@ -1456,21 +1456,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-09",
+    "t": "How consistent is the body of U.S. law anyway?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-09",
+    "t": "Adversarial Hiring",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-08",
     "t": "Tuesday assorted links",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "Not the worst news",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "GMU assistant professor of economics advertisement",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html?utm_source=rss&utm_medium=rss&utm_campaign=gmu-assistant-professor-of-economics-advertisement",
     "s": "blog"
    }
   ],
@@ -3240,6 +3240,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-09",
+    "t": "What is the Social Contract? The Broken Contract",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-06",
     "t": "What is the Social Contract? Philosophers vs Economists",
     "u": "https://www.ppfideas.com/",
@@ -3248,12 +3254,6 @@
    {
     "d": "2026-12-02",
     "t": "What is the Social Contract? Origins",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-11-29",
-    "t": "Politics on Trial: Justice at Nuremberg",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
