@@ -30,6 +30,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-10",
+    "t": "Incydent, który zmienił wszystko. „Systemy AI mają już pewien stopień doświadczania” | Nick Bostrom",
+    "u": "https://www.youtube.com/watch?v=I9LhJAGeMNU",
+    "s": "yt",
+    "o": "This Is IT - Maciej Kawecki"
+   },
+   {
     "d": "2026-08-20",
     "t": "Nick Bostrom on What Happens If AI Solves All Problems | Odd Lots",
     "u": "https://www.youtube.com/watch?v=bGR3r7xK21s",
@@ -42,13 +49,6 @@
     "u": "https://www.youtube.com/watch?v=U_0aPqSAlgo",
     "s": "yt",
     "o": "Alex Kantrowitz"
-   },
-   {
-    "d": "2026-08-19",
-    "t": "\"WE ARE ENTERING RETIREMENT\": NICK BOSTROM ON AI TAKING OVER | Unreported",
-    "u": "https://www.youtube.com/watch?v=p58YkhjxYgA",
-    "s": "yt",
-    "o": "NewsNation"
    }
   ]
  },
@@ -2962,18 +2962,18 @@
     "o": "Yuval Noah Harari "
    },
    {
-    "d": "2026-11-08",
-    "t": "AI will create digital vassal states | Yuval Noah Harari",
-    "u": "https://www.youtube.com/watch?v=kziBrxxE0U0",
-    "s": "yt",
-    "o": "Yuval Noah Harari "
-   },
-   {
     "d": "2026-10-30",
     "t": "AI is hacking the code of civilization | Yuval Noah Harari",
     "u": "https://www.youtube.com/watch?v=fUlMxqntE74",
     "s": "yt",
     "o": "Yuval Noah Harari "
+   },
+   {
+    "d": "2026-08-26",
+    "t": "The full-length interview with Yuval Noah Harari | The Economist",
+    "u": "https://www.youtube.com/watch?v=FNZhxTtOL-I",
+    "s": "yt",
+    "o": "The Economist"
    }
   ]
  },
@@ -3079,22 +3079,23 @@
   ],
   "yt": [
    {
-    "d": "2026-12-05",
-    "t": "Is America's tax system undermining its democracy?",
-    "u": "https://gzeroworld.simplecast.com/episodes/is-americas-tax-system-undermining-its-democracy-MM4U2Uxh",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-11-22",
-    "t": "Can Latin America become a global power player? | GZERO World with Ian Bremmer",
-    "u": "https://www.youtube.com/watch?v=nd8Ujzf1FG8",
+    "d": "2026-12-08",
+    "t": "State of the World 2026: Peak Trump, US-China, and the AI race | Ian Bremmer",
+    "u": "https://www.youtube.com/watch?v=B2XJfg5hwwo",
     "s": "yt",
     "o": "GZERO Media"
    },
    {
-    "d": "2026-11-21",
-    "t": "Latin America's political future, with Michelle Bachelet and Iván Duque",
-    "u": "https://gzeroworld.simplecast.com/episodes/latin-americas-political-future-with-michelle-bachelet-and-ivan-duque-_U51kIon",
+    "d": "2026-12-08",
+    "t": "Ian Bremmer's 2026 State of the World Live",
+    "u": "https://www.youtube.com/watch?v=DvByRGkIWUs",
+    "s": "yt",
+    "o": "GZERO Media"
+   },
+   {
+    "d": "2026-12-05",
+    "t": "Is America's tax system undermining its democracy?",
+    "u": "https://gzeroworld.simplecast.com/episodes/is-americas-tax-system-undermining-its-democracy-MM4U2Uxh",
     "s": "podcast"
    }
   ]
