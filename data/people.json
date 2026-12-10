@@ -82,15 +82,15 @@
   ],
   "pub": [
    {
-    "d": "2026-11-02",
-    "t": "Fake Plastic Voters: When Political Parties Can Use AI-Simulated Focus Groups",
-    "u": "https://doi.org/10.1080/15377857.2026.2753144",
+    "d": "2026-12-01",
+    "t": "Towards Portable Specification of the Agent Harness",
+    "u": "https://doi.org/10.1007/s13347-026-01248-5",
     "s": "paper"
    },
    {
-    "d": "2026-10-29",
-    "t": "Towards Portable Specification of the Agent Harness",
-    "u": "https://doi.org/10.2139/ssrn.7683334",
+    "d": "2026-11-02",
+    "t": "Fake Plastic Voters: When Political Parties Can Use AI-Simulated Focus Groups",
+    "u": "https://doi.org/10.1080/15377857.2026.2753144",
     "s": "paper"
    },
    {
@@ -302,15 +302,15 @@
     "s": "book"
    },
    {
-    "d": "2026-10-01",
-    "t": "Toward a Process Philosophy of Technology",
-    "u": "https://doi.org/10.4324/9781003610250-1",
-    "s": "book"
+    "d": "2026-10-23",
+    "t": "Trustworthy AI and Democracy: A Dual Taxonomy and Operational Framework of Democratic Risks and Contributions",
+    "u": "https://doi.org/10.1109/tsmc.2026.3743429",
+    "s": "paper"
    },
    {
     "d": "2026-10-01",
-    "t": "Process Philosophy and Technology: New Directions",
-    "u": "https://doi.org/10.4324/9781003610250",
+    "t": "Toward a Process Philosophy of Technology",
+    "u": "https://doi.org/10.4324/9781003610250-1",
     "s": "book"
    }
   ],
@@ -642,7 +642,7 @@
    {
     "d": "2026-12-05",
     "t": "Moved by Reasons: An Adaptive Method to Measure Normative Competence",
-    "u": "https://openalex.org/W7247812533",
+    "u": "https://doi.org/10.48550/arxiv.2612.08465",
     "s": "paper"
    },
    {
@@ -3457,6 +3457,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-07",
+    "t": "Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions",
+    "u": "https://doi.org/10.48550/arxiv.2612.10187",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-01",
     "t": "Investigating the validity of picture-based assessments across cultures and contexts: Evidence from young children in Kenya and the United States.",
     "u": "https://doi.org/10.1037/dev0002050",
@@ -3467,12 +3473,6 @@
     "t": "Childhood Consciousness and Numinous Experience",
     "u": "https://doi.org/10.1093/oxfordhb/9780192844064.013.7",
     "s": "book"
-   },
-   {
-    "d": "2026-11-04",
-    "t": "Intrinsically motivated humans and agents in open-world exploration",
-    "u": "https://doi.org/10.1073/pnas.2612366123",
-    "s": "paper"
    }
   ],
   "yt": [
