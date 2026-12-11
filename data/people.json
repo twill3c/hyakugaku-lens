@@ -1503,18 +1503,18 @@
     "o": "Tetragrammaton with Rick Rubin"
    },
    {
-    "d": "2026-07-20",
-    "t": "Tyler Cowen Doesn't Think America Should Ban Chinese AI Models",
-    "u": "https://www.youtube.com/watch?v=unxcoZbnH_Q",
+    "d": "2026-08-18",
+    "t": "You're Living Through the Fastest Revolution in History | Tyler Cowen",
+    "u": "https://www.youtube.com/watch?v=zh9nAWViBFw",
     "s": "yt",
-    "o": "TBPN"
+    "o": "Michael Easter"
    },
    {
-    "d": "2026-07-07",
-    "t": "The Conversation On AI I Wasn't Prepared For... - Tyler Cowen",
-    "u": "https://www.youtube.com/watch?v=X84nvYtkl4s",
+    "d": "2026-08-12",
+    "t": "\"AI will change everything, just not all at once\" | Tyler Cowen | Strange Loop | Ep 6",
+    "u": "https://www.youtube.com/watch?v=DUUVPdmkIZQ",
     "s": "yt",
-    "o": "Winston Marshall"
+    "o": "Sana"
    }
   ]
  },
@@ -1931,13 +1931,6 @@
    }
   ],
   "yt": [
-   {
-    "d": "2026-11-16",
-    "t": "#103 The Fight for Your Data: A Discussion with Dr. Sandra Wachter (Encore)",
-    "u": "https://www.youtube.com/watch?v=ip1QikHLuu4",
-    "s": "yt",
-    "o": "The Internet is Crack"
-   },
    {
     "d": "2026-08-10",
     "t": "#93 The Fight for Your Data: A Discussion with Dr. Sandra Wachter",
@@ -3424,6 +3417,13 @@
   ],
   "yt": [
    {
+    "d": "2026-09-17",
+    "t": "Steven Pinker, \"When Everyone Knows That Everyone Knows...: Common Knowledge and the Mysteries of...",
+    "u": "https://www.youtube.com/watch?v=K3dTG2QY4tc",
+    "s": "yt",
+    "o": "New Books Network Book of the Day"
+   },
+   {
     "d": "2026-07-23",
     "t": "Ep. 45 Harvard professor Steven Pinker",
     "u": "https://www.youtube.com/watch?v=SKnTK8T8qWs",
@@ -3436,13 +3436,6 @@
     "u": "https://www.youtube.com/watch?v=ijNjY7E017E",
     "s": "yt",
     "o": "Scaling Theory"
-   },
-   {
-    "d": "2026-06-15",
-    "t": "Why humanity keeps making progress | Steven Pinker | Big Techday",
-    "u": "https://www.youtube.com/watch?v=3xb20XFHcB0",
-    "s": "yt",
-    "o": "TNG Technology Consulting GmbH"
    }
   ]
  },
