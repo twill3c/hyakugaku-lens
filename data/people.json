@@ -22,9 +22,9 @@
     "s": "paper"
    },
    {
-    "d": "2025-05-18",
-    "t": "How malicious AI swarms can threaten democracy: The fusion of agentic AI and LLMs marks a new frontier in information warfare",
-    "u": "https://doi.org/10.48550/arxiv.2506.06299",
+    "d": "2024-01-01",
+    "t": "Interview with Nick Bostrom",
+    "u": "https://doi.org/10.5840/harvardreview2024312",
     "s": "paper"
    }
   ],
@@ -296,6 +296,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-01",
+    "t": "Algorithmic Governance, Sovereignty, and the Future of Democracy: Deconstructing the Political Theology of AI",
+    "u": "https://doi.org/10.31577/filozofia.2026.81.6.1",
+    "s": "paper"
+   },
+   {
     "d": "2026-11-18",
     "t": "Epistemic Agency, Embodiment, and the Future of Participatory Democracy in the Age of AI",
     "u": "https://doi.org/10.1007/978-3-658-51527-0_8",
@@ -306,12 +312,6 @@
     "t": "Trustworthy AI and Democracy: A Dual Taxonomy and Operational Framework of Democratic Risks and Contributions",
     "u": "https://doi.org/10.1109/tsmc.2026.3743429",
     "s": "paper"
-   },
-   {
-    "d": "2026-10-01",
-    "t": "Toward a Process Philosophy of Technology",
-    "u": "https://doi.org/10.4324/9781003610250-1",
-    "s": "book"
    }
   ],
   "yt": [
@@ -1194,6 +1194,12 @@
   ],
   "pub": [
    {
+    "d": "2026-09-08",
+    "t": "Employment and Community: Socioeconomic Cooperation and Its Breakdown",
+    "u": "https://doi.org/10.1093/jeea/jvag057",
+    "s": "paper"
+   },
+   {
     "d": "2026-08-21",
     "t": "Why we must stop talking about artificial general intelligence — and instead build ‘pro-worker’ AI",
     "u": "https://doi.org/10.1038/d41586-026-02566-6",
@@ -1203,12 +1209,6 @@
     "d": "2026-08-01",
     "t": "Where the Grass Seems Greener: Economic Misperceptions and Support for Democracy",
     "u": "https://doi.org/10.3386/w35644",
-    "s": "paper"
-   },
-   {
-    "d": "2026-07-01",
-    "t": "Baby Busts and Growth Booms: Demographic Change and the Macroeconomy",
-    "u": "https://doi.org/10.3386/w35401",
     "s": "paper"
    }
   ],
@@ -2602,6 +2602,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-11-11",
+    "t": "Why accept Anthropic’s false choice?",
+    "u": "https://openalex.org/W7250555171",
+    "s": "paper"
+   },
+   {
     "d": "2026-10-15",
     "t": "Foreword",
     "u": "https://doi.org/10.51952/9781529250855.fm002",
@@ -2611,12 +2617,6 @@
     "d": "2026-10-07",
     "t": "Is your phone listening to you? \"Everything is organised around the assumption that you will give up this data.\"",
     "u": "https://openalex.org/W7236916080",
-    "s": "paper"
-   },
-   {
-    "d": "2026-09-17",
-    "t": "Ignore the big tech propheteers – counter thoughts on AI’s future",
-    "u": "https://openalex.org/W7221271241",
     "s": "paper"
    }
   ],
@@ -2987,16 +2987,16 @@
     "s": "paper"
    },
    {
+    "d": "2026-06-26",
+    "t": "Misinformation on Social Media and Its Implications for Democratic Societies",
+    "u": "https://doi.org/10.65521/jah.v4i03.17",
+    "s": "paper"
+   },
+   {
     "d": "2026-01-01",
     "t": "Der letzte Mensch wohin steuert die Welt?",
     "u": "https://openalex.org/W7208795342",
     "s": "book"
-   },
-   {
-    "d": "2025-12-01",
-    "t": "Desempeñando para la democracia: por qué los resultados importan",
-    "u": "https://doi.org/10.53557/elecciones.2025.v24n30.01",
-    "s": "paper"
    }
   ],
   "yt": [
@@ -3569,6 +3569,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-09",
+    "t": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+    "u": "https://doi.org/10.48550/arxiv.2612.15820",
+    "s": "paper"
+   },
+   {
     "d": "2026-11-19",
     "t": "Supplementary material from \"Group selection as a safeguard against AI substitution\"",
     "u": "https://doi.org/10.6084/m9.figshare.c.8851813",
@@ -3578,12 +3584,6 @@
     "d": "2026-11-19",
     "t": "Supplementary Materials from Group selection as a safeguard against AI substitution",
     "u": "https://doi.org/10.6084/m9.figshare.35060158",
-    "s": "paper"
-   },
-   {
-    "d": "2026-11-12",
-    "t": "Hybrid Clinician-in-the-Loop Monitoring System for LLM Conversational Agents",
-    "u": "https://doi.org/10.1145/3838183",
     "s": "paper"
    }
   ],

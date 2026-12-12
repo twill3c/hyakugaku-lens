@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:06:37Z",
+ "generated_at": "2026-12-12T11:27:57Z",
  "declared": 99,
  "verified": 91,
  "unreachable": 0,
@@ -2961,7 +2961,7 @@
     {
      "id": "A5074481124",
      "display_name": "Richard Baldwin",
-     "works_count": 673,
+     "works_count": 645,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -2991,17 +2991,17 @@
      "ok": false
     },
     {
-     "id": "A5060597899",
-     "display_name": "Richard Hauxwell‐Baldwin",
-     "works_count": 14,
+     "id": "A5113838514",
+     "display_name": "Robert Baldwin",
+     "works_count": 24,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
     },
     {
-     "id": "A5113838514",
-     "display_name": "Robert Baldwin",
-     "works_count": 24,
+     "id": "A5060597899",
+     "display_name": "Richard Hauxwell‐Baldwin",
+     "works_count": 14,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -3017,7 +3017,7 @@
     {
      "id": "A5046673414",
      "display_name": "Richard B. McCammon",
-     "works_count": 121,
+     "works_count": 118,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -6724,7 +6724,7 @@
     {
      "id": "A5110092412",
      "display_name": "Martin John Rees",
-     "works_count": 956,
+     "works_count": 905,
      "inst_hit": [
       "Cambridge"
      ],
@@ -6734,7 +6734,7 @@
     {
      "id": "A5090248780",
      "display_name": "Robert Martin Rees",
-     "works_count": 330,
+     "works_count": 328,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -6758,7 +6758,7 @@
     {
      "id": "A5046143932",
      "display_name": "Martin Rees",
-     "works_count": 40,
+     "works_count": 38,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -6897,7 +6897,7 @@
     {
      "id": "A5075965119",
      "display_name": "Amy Webb",
-     "works_count": 143,
+     "works_count": 142,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false
@@ -7388,13 +7388,13 @@
      "display_name": "Hiroshi Toya",
      "works_count": 1,
      "inst_hit": [],
-     "domain_ok": true,
+     "domain_ok": false,
      "ok": false
     },
     {
      "id": "A5005521702",
      "display_name": "浩 戸谷",
-     "works_count": 2,
+     "works_count": 1,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -7414,6 +7414,14 @@
    "q": "Yuichiro Okamoto",
    "verified": false,
    "tried": [
+    {
+     "id": "A5044403952",
+     "display_name": "雄一郎 岡本",
+     "works_count": 1,
+     "inst_hit": [],
+     "domain_ok": false,
+     "ok": false
+    },
     {
      "id": "A5069588895",
      "display_name": "Yuichiro Okamoto",
