@@ -1457,20 +1457,20 @@
   "own": [
    {
     "d": "2026-12-12",
-    "t": "The internal OpenAI model has studied economics",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
+    "t": "Glumlot is really pretty good",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good",
     "s": "blog"
    },
    {
     "d": "2026-12-12",
-    "t": "Are multi-agent systems excessively bureaucratic?",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
+    "t": "Saturday assorted links",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
     "s": "blog"
    },
    {
-    "d": "2026-12-11",
-    "t": "AI review of local laws (from my email)",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email",
+    "d": "2026-12-12",
+    "t": "The internal OpenAI model has studied economics",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
     "s": "blog"
    }
   ],
@@ -3072,6 +3072,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-12",
+    "t": "Who's winning the AI revolution?",
+    "u": "https://gzeroworld.simplecast.com/episodes/whos-winning-the-ai-revolution-mV8Qlf9Y",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-08",
     "t": "State of the World 2026: Peak Trump, US-China, and the AI race | Ian Bremmer",
     "u": "https://www.youtube.com/watch?v=B2XJfg5hwwo",
@@ -3082,13 +3088,6 @@
     "d": "2026-12-08",
     "t": "Ian Bremmer's 2026 State of the World Live",
     "u": "https://www.youtube.com/watch?v=DvByRGkIWUs",
-    "s": "yt",
-    "o": "GZERO Media"
-   },
-   {
-    "d": "2026-12-06",
-    "t": "The high cost of America's broken tax system | GZERO World with Ian Bremmer",
-    "u": "https://www.youtube.com/watch?v=OnU2jZFrU6s",
     "s": "yt",
     "o": "GZERO Media"
    }
@@ -3496,6 +3495,12 @@
   "bio": "深層学習だけでは頑健な知能に到達しないと2012年から主張し続ける認知科学者。『Rebooting AI』でニューロシンボリックな路線を説き、幻覚・推論の脆さ・スケーリングの限界を具体的な失敗例で示す。米上院公聴会でサム・アルトマンと並んで証言し、Substack で最も精力的に発信するAI批評家のひとり。",
   "own": [
    {
+    "d": "2026-12-08",
+    "t": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
+    "u": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
+    "s": "substack"
+   },
+   {
     "d": "2026-12-03",
     "t": "Jensen Huang’s timeline may be falling apart",
     "u": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
@@ -3505,12 +3510,6 @@
     "d": "2026-12-02",
     "t": "Something appears to be rotten in the state of Nvidia",
     "u": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
-    "s": "substack"
-   },
-   {
-    "d": "2026-12-01",
-    "t": "Generative AI’s “Total Addressable Profitable Market” remains low",
-    "u": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
     "s": "substack"
    }
   ],
