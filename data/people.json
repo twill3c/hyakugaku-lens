@@ -1456,21 +1456,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
-    "d": "2026-12-12",
-    "t": "Glumlot is really pretty good",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good",
+    "d": "2026-12-13",
+    "t": "Dealing with robots and existential risk (from the comments)",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
     "s": "blog"
    },
    {
-    "d": "2026-12-12",
-    "t": "Saturday assorted links",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
+    "d": "2026-12-13",
+    "t": "Sunday assorted links",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
     "s": "blog"
    },
    {
-    "d": "2026-12-12",
-    "t": "The internal OpenAI model has studied economics",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
+    "d": "2026-12-13",
+    "t": "Questions that are increasingly asked",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
     "s": "blog"
    }
   ],
@@ -2915,6 +2915,12 @@
   "bio": "『サピエンス全史』で虚構を共有する能力を人類の力の源泉として描き、『ホモ・デウス』でデータ至上主義の到来を論じた歴史学者。『NEXUS』(2024)では情報ネットワークの歴史からAIを捉え、AIは道具ではなく自ら決定を下す「エージェント」であり、人類史上初めて物語を生成できる存在だと警告する。",
   "own": [
    {
+    "d": "2026-12-12",
+    "t": "How to tell whether AI is safe",
+    "u": "https://www.ynharari.com/how-to-tell-whether-ai-is-safe/",
+    "s": "blog"
+   },
+   {
     "d": "2026-11-25",
     "t": "AI, Consciousness and the Future of Humanity",
     "u": "https://www.ynharari.com/ai-consciousness-and-the-future-of-humanity/",
@@ -2924,12 +2930,6 @@
     "d": "2026-11-09",
     "t": "AI will create digital vassal states",
     "u": "https://www.ynharari.com/ai-will-create-digital-vassal-states/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-11-01",
-    "t": "AI is hacking the code of civilization",
-    "u": "https://www.ynharari.com/78452/",
     "s": "blog"
    }
   ],
@@ -3235,6 +3235,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-13",
+    "t": "The Hidden History of Conspiracy Theory: Machiavelli & Savonarola",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-09",
     "t": "What is the Social Contract? The Broken Contract",
     "u": "https://www.ppfideas.com/",
@@ -3243,12 +3249,6 @@
    {
     "d": "2026-12-06",
     "t": "What is the Social Contract? Philosophers vs Economists",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-02",
-    "t": "What is the Social Contract? Origins",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
