@@ -62,6 +62,12 @@
   "bio": "情報そのものを哲学の第一対象に据える「情報の哲学」を創始し、人間を情報有機体(inforg)、生活空間をオンラインとオフラインが融合したインフォスフィアとして描いた。EUのAI倫理指針づくりに深く関与し、原則の乱立を五原則へ整理した仕事でも知られる。近年は生成AIを「意味を持たない行為主体」と規定する議論を展開している。",
   "own": [
    {
+    "d": "2026-12-14",
+    "t": "Yale Digital Ethics Center: we are hiring! Please apply and/or share 🤓 https://w…",
+    "u": "https://mastodon.world/@lucianofloridi/117785693833359879",
+    "s": "mastodon"
+   },
+   {
     "d": "2026-12-07",
     "t": "Can AI join the political focus group? A Yale study weighs the risks https:// ne…",
     "u": "https://mastodon.world/@lucianofloridi/117746378003370565",
@@ -71,12 +77,6 @@
     "d": "2026-11-28",
     "t": "On the fear of missing absences (series: notes to myself). https:// medium.com/@…",
     "u": "https://mastodon.world/@lucianofloridi/117694607642901682",
-    "s": "mastodon"
-   },
-   {
-    "d": "2026-11-23",
-    "t": "Luciano Floridi, filósofo: “La teoría del apocalipsis de la IA es la suma de des…",
-    "u": "https://mastodon.world/@lucianofloridi/117667506482315835",
     "s": "mastodon"
    }
   ],
@@ -1449,21 +1449,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
-    "d": "2026-12-14",
-    "t": "How AI can revolutionize historical research",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html?utm_source=rss&utm_medium=rss&utm_campaign=how-ai-can-revolutionize-historical-researc",
+    "d": "2026-12-15",
+    "t": "Los Angeles in the late 1980s",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
     "s": "blog"
    },
    {
-    "d": "2026-12-14",
-    "t": "There is a teen mental health recovery in the UK as well",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html?utm_source=rss&utm_medium=rss&utm_campaign=there-is-a-teen-mental-health-recovery-in-the-uk-as-well",
+    "d": "2026-12-15",
+    "t": "How does time allocation change during Xmas season?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season",
     "s": "blog"
    },
    {
-    "d": "2026-12-13",
-    "t": "Dealing with robots and existential risk (from the comments)",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
+    "d": "2026-12-15",
+    "t": "Is there a serious cost-benefit study of recent sports gambling?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling",
     "s": "blog"
    }
   ],
@@ -3032,6 +3032,12 @@
   "bio": "政治リスク分析会社ユーラシア・グループの創業者。国家に代わりテック企業が地政学的アクターになる「技術極(technopolar)世界」という概念を提示し、国連の AI 諮問機関にも加わった。年頭のトップリスク・レポートは各国の政策担当者に読まれ、GZERO メディアを通じて発信を続ける。",
   "own": [
    {
+    "d": "2026-12-14",
+    "t": "What could change under Israel’s new prime minister?",
+    "u": "https://www.gzeromedia.com/video/quick-take/what-could-change-under-israels-new-prime-minister",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-11",
     "t": "Why AI still needs humans",
     "u": "https://www.gzeromedia.com/video/ian-explains/why-ai-still-needs-humans",
@@ -3041,12 +3047,6 @@
     "d": "2026-12-10",
     "t": "Why the US and China aren't on a path to a new Cold War",
     "u": "https://www.gzeromedia.com/video/state-of-the-world/why-the-us-and-china-arent-on-a-path-to-a-new-cold-war",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "The US population is now shrinking. That’s a problem.",
-    "u": "https://www.gzeromedia.com/news/by-ian-bremmer/the-us-population-is-now-shrinking-thats-a-problem",
     "s": "blog"
    }
   ],
