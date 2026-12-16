@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T08:41:28Z",
- "ok": 26,
- "fail": 26,
+ "generated_at": "2026-12-16T21:12:59Z",
+ "ok": 30,
+ "fail": 22,
  "sources": [
   {
    "n": "アリソン・ゴプニック",
@@ -29,9 +29,8 @@
    "n": "アンドリュー・マカフィー",
    "s": "substack",
    "feed": "https://geekway.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "n": "イアン・ゴールディン",
@@ -101,9 +100,8 @@
    "n": "ゲアリー・マーカス",
    "s": "substack",
    "feed": "https://garymarcus.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "n": "サフィヤ・ノーブル",
@@ -134,9 +132,9 @@
    "s": "blog",
    "feed": "https://balkin.blogspot.com/feeds/posts/default",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "dropped": {
-    "著者条件に一致せず": 23
+    "著者条件に一致せず": 22
    }
   },
   {
@@ -208,9 +206,11 @@
    "n": "セス・ラザー",
    "s": "substack",
    "feed": "https://philosophyofcomputing.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 2,
+   "dropped": {
+    "著者条件に一致せず": 18
+   }
   },
   {
    "n": "タイラー・コーエン",
@@ -226,8 +226,9 @@
    "n": "ダイアン・コイル",
    "s": "blog",
    "feed": "http://www.enlightenmenteconomics.com/blog/index.php/feed/",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   {
    "n": "ダイアン・コイル",
@@ -320,9 +321,11 @@
    "n": "ピーター・シンガー",
    "s": "substack",
    "feed": "https://boldreasoningwithpetersinger.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 11,
+   "dropped": {
+    "著者条件に一致せず": 9
+   }
   },
   {
    "n": "フランシス・フクヤマ",
@@ -339,9 +342,8 @@
    "n": "フランシス・フクヤマ",
    "s": "podcast",
    "feed": "https://api.substack.com/feed/podcast/61579/s/137248.rss",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 23
   },
   {
    "n": "ヘンリー・ファレル",
