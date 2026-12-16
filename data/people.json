@@ -468,7 +468,7 @@
    {
     "d": "2026-12-12",
     "t": "The Value of Variety",
-    "u": "https://openalex.org/W7252307429",
+    "u": "https://doi.org/10.48550/arxiv.2612.20148",
     "s": "paper"
    },
    {
@@ -2800,6 +2800,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-11",
+    "t": "Zum Entwurf der Hochschulstrategie 2040",
+    "u": "https://doi.org/10.5281/zenodo.25246411",
+    "s": "paper"
+   },
+   {
     "d": "2026-10-02",
     "t": "AI Agenda Austria: Impulse für Gesellschaft, Wirtschaft und Staat",
     "u": "https://doi.org/10.5281/zenodo.22643255",
@@ -2809,12 +2815,6 @@
     "d": "2026-08-30",
     "t": "Large-Scale Qualitative Research with AI: Infrastructure, Management and Operation of the Socioscope Data Pipeline",
     "u": "https://doi.org/10.48550/arxiv.2608.29751",
-    "s": "paper"
-   },
-   {
-    "d": "2026-06-29",
-    "t": "The function of meso-structures in food transition processes",
-    "u": "https://doi.org/10.5281/zenodo.22208192",
     "s": "paper"
    }
   ],
