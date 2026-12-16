@@ -1449,21 +1449,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
-    "d": "2026-12-15",
-    "t": "Los Angeles in the late 1980s",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
+    "d": "2026-12-16",
+    "t": "*Google on the Brink*",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "Where do the very talented women end up?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
     "s": "blog"
    },
    {
     "d": "2026-12-15",
-    "t": "How does time allocation change during Xmas season?",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-15",
-    "t": "Is there a serious cost-benefit study of recent sports gambling?",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling",
+    "t": "Why Chicago was beautiful? (from my email)",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email",
     "s": "blog"
    }
   ],
@@ -3228,6 +3228,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-16",
+    "t": "The Hidden History of Conspiracy Theory: The Protocols & the Nazis",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-13",
     "t": "The Hidden History of Conspiracy Theory: Machiavelli & Savonarola",
     "u": "https://www.ppfideas.com/",
@@ -3236,12 +3242,6 @@
    {
     "d": "2026-12-09",
     "t": "What is the Social Contract? The Broken Contract",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-06",
-    "t": "What is the Social Contract? Philosophers vs Economists",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
