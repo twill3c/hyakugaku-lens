@@ -1450,6 +1450,12 @@
   "own": [
    {
     "d": "2026-12-17",
+    "t": "Thursday assorted links",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-17",
     "t": "That was then, this is now (Cuba fact of the day)",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
     "s": "blog"
@@ -1458,12 +1464,6 @@
     "d": "2026-12-17",
     "t": "My excellent Conversation with Walter Isaacson",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-16",
-    "t": "AI in science: early insights",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights",
     "s": "blog"
    }
   ],
@@ -3038,6 +3038,12 @@
   "bio": "政治リスク分析会社ユーラシア・グループの創業者。国家に代わりテック企業が地政学的アクターになる「技術極(technopolar)世界」という概念を提示し、国連の AI 諮問機関にも加わった。年頭のトップリスク・レポートは各国の政策担当者に読まれ、GZERO メディアを通じて発信を続ける。",
   "own": [
    {
+    "d": "2026-12-17",
+    "t": "Can the US slow AI development and stay ahead?",
+    "u": "https://www.gzeromedia.com/video/ask-ian/can-the-us-slow-ai-development-and-stay-ahead",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-16",
     "t": "Can Gadi Eisenkot stabilize Israel?",
     "u": "https://www.gzeromedia.com/news/by-ian-bremmer/can-gadi-eisenkot-stabilize-israel",
@@ -3047,12 +3053,6 @@
     "d": "2026-12-14",
     "t": "What could change under Israel’s new prime minister?",
     "u": "https://www.gzeromedia.com/video/quick-take/what-could-change-under-israels-new-prime-minister",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-11",
-    "t": "Why AI still needs humans",
-    "u": "https://www.gzeromedia.com/video/ian-explains/why-ai-still-needs-humans",
     "s": "blog"
    }
   ],

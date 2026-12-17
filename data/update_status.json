@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:25:09Z",
+ "generated_at": "2026-12-17T22:14:30Z",
  "ok": 31,
  "fail": 21,
  "sources": [
@@ -55,9 +55,9 @@
    "s": "blog",
    "feed": "https://www.gzeromedia.com/feeds/feed.rss",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "dropped": {
-    "著者条件に一致せず": 40
+    "著者条件に一致せず": 39
    }
   },
   {
