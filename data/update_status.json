@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T05:36:09Z",
- "ok": 25,
- "fail": 27,
+ "generated_at": "2026-12-18T12:59:05Z",
+ "ok": 26,
+ "fail": 26,
  "sources": [
   {
    "n": "アリソン・ゴプニック",
@@ -217,18 +217,17 @@
    "s": "blog",
    "feed": "https://marginalrevolution.com/feed",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "dropped": {
-    "著者条件に一致せず": 2
+    "著者条件に一致せず": 3
    }
   },
   {
    "n": "ダイアン・コイル",
    "s": "blog",
    "feed": "http://www.enlightenmenteconomics.com/blog/index.php/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "count": 10
   },
   {
    "n": "ダイアン・コイル",
