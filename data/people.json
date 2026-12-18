@@ -207,6 +207,12 @@
   ],
   "pub": [
    {
+    "d": "2026-12-16",
+    "t": "Animal-inclusive AI ethics in the LLM age",
+    "u": "https://doi.org/10.1007/s43681-026-01583-5",
+    "s": "paper"
+   },
+   {
     "d": "2026-08-06",
     "t": "It is time to heed Solomon Benatar’s call to disrupt the global research ethics paradigm",
     "u": "https://doi.org/10.7196/samj.2026.v116i6b.4040",
@@ -217,12 +223,6 @@
     "t": "¿Por qué actuar moralmente?",
     "u": "https://doi.org/10.57027/eikasia.11.1644",
     "s": "paper"
-   },
-   {
-    "d": "2025-07-30",
-    "t": "Evaluation of Shrimp Welfare Interventions",
-    "u": "https://doi.org/10.1201/9781003559429-5",
-    "s": "book"
    }
   ],
   "yt": [
@@ -296,7 +296,7 @@
   "own": [],
   "pub": [
    {
-    "d": "2026-12-01",
+    "d": "2026-12-08",
     "t": "Algorithmic Governance, Sovereignty, and the Future of Democracy: Deconstructing the Political Theology of AI",
     "u": "https://doi.org/10.31577/filozofia.2026.81.6.1",
     "s": "paper"
@@ -1404,6 +1404,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-11-01",
+    "t": "Monetary policy in a Phelps–Winter Economy",
+    "u": "https://doi.org/10.3386/w36008",
+    "s": "paper"
+   },
+   {
     "d": "2026-09-12",
     "t": "Leverage and asset bubbles",
     "u": "https://doi.org/10.82444/warw.33660301",
@@ -1413,12 +1419,6 @@
     "d": "2026-09-09",
     "t": "Why we need an International Panel on Inequality",
     "u": "https://doi.org/10.1038/d41586-026-02806-9",
-    "s": "paper"
-   },
-   {
-    "d": "2026-09-01",
-    "t": "Está na hora de revidar as tarifas de Trump",
-    "u": "https://openalex.org/W7213569574",
     "s": "paper"
    }
   ],
@@ -2934,6 +2934,12 @@
   ],
   "pub": [
    {
+    "d": "2027-01-01",
+    "t": "NEXUS Eine kurze Geschichte der Informationsnetzwerke von der Steinzeit bis zur künstlichen Intelligenz - Autor des Weltbestsellers \"Sapiens. Eine kurze Geschichte der Menschheit\" - Deutsche Ausgabe",
+    "u": "https://openalex.org/W7252505002",
+    "s": "paper"
+   },
+   {
     "d": "2025-12-16",
     "t": "The Politics of Consciousness",
     "u": "https://doi.org/10.7551/mitpress/14600.003.0009",
@@ -2944,12 +2950,6 @@
     "t": "The Legend of Peugeot (From Sapiens: A Brief History of Humankind)",
     "u": "https://doi.org/10.4324/9781003440987-13",
     "s": "book"
-   },
-   {
-    "d": "2025-04-01",
-    "t": "Book Review: Nexus: A Brief History of Information Netwoks from the Stone Age to AI",
-    "u": "https://openalex.org/W7220191607",
-    "s": "paper"
    }
   ],
   "yt": [
@@ -3574,6 +3574,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-15",
+    "t": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
+    "u": "https://doi.org/10.48550/arxiv.2612.24593",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-09",
     "t": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
     "u": "https://doi.org/10.48550/arxiv.2612.15820",
@@ -3583,12 +3589,6 @@
     "d": "2026-11-19",
     "t": "Supplementary material from \"Group selection as a safeguard against AI substitution\"",
     "u": "https://doi.org/10.6084/m9.figshare.c.8851813",
-    "s": "paper"
-   },
-   {
-    "d": "2026-11-19",
-    "t": "Supplementary Materials from Group selection as a safeguard against AI substitution",
-    "u": "https://doi.org/10.6084/m9.figshare.35060158",
     "s": "paper"
    }
   ],
