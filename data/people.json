@@ -1450,20 +1450,20 @@
   "own": [
    {
     "d": "2026-12-19",
-    "t": "The Great Recession and fertility",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
+    "t": "Debt information and legal institutions in ancient Greece",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
     "s": "blog"
    },
    {
     "d": "2026-12-19",
-    "t": "One big reason why crime rates are falling",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
+    "t": "Saturday assorted links",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591",
     "s": "blog"
    },
    {
-    "d": "2026-12-18",
-    "t": "John Burn-Murdoch on improvements in teen mental health",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
+    "d": "2026-12-19",
+    "t": "The Great Recession and fertility",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
     "s": "blog"
    }
   ],
@@ -2058,6 +2058,12 @@
   "bio": "『CODE』(1999)で「コードは法である」と述べ、法・市場・規範・アーキテクチャの四つの規制様式という枠組みを与えた。クリエイティブ・コモンズの創設者であり、近年は民主主義の腐敗と選挙制度改革に注力する。AI時代においてもアーキテクチャによる統治という視座は基礎的な参照点であり続けている。",
   "own": [
    {
+    "d": "2026-12-19",
+    "t": "The Right to Read in the Age of AI (as inspired by Creative Commons)",
+    "u": "https://lessig.medium.com/the-right-to-read-in-the-age-of-ai-as-inspired-by-creative-commons-6d9b0cf71066?source=rss-7239b1d04c28------2",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-04",
     "t": "Against AI-Shaming v2: Welcome Judges!",
     "u": "https://lessig.medium.com/against-ai-shaming-v2-welcome-judges-ddc705d88c90?source=rss-7239b1d04c28------2",
@@ -2067,12 +2073,6 @@
     "d": "2026-11-12",
     "t": "Judge Posner, first thoughts",
     "u": "https://lessig.medium.com/judge-posner-first-thoughts-f08ed5334a52?source=rss-7239b1d04c28------2",
-    "s": "blog"
-   },
-   {
-    "d": "2026-11-03",
-    "t": "Against AI-shaming",
-    "u": "https://lessig.medium.com/against-ai-shaming-0534a6087105?source=rss-7239b1d04c28------2",
     "s": "blog"
    }
   ],
@@ -3078,6 +3078,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-19",
+    "t": "Are we entering a new world order? with Francis Fukuyama",
+    "u": "https://gzeroworld.simplecast.com/episodes/are-we-entering-a-new-world-order-with-francis-fukuyama-gwcWVlJ_",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-12",
     "t": "Who's winning the AI revolution?",
     "u": "https://gzeroworld.simplecast.com/episodes/whos-winning-the-ai-revolution-mV8Qlf9Y",
@@ -3087,13 +3093,6 @@
     "d": "2026-12-08",
     "t": "State of the World 2026: Peak Trump, US-China, and the AI race | Ian Bremmer",
     "u": "https://www.youtube.com/watch?v=B2XJfg5hwwo",
-    "s": "yt",
-    "o": "GZERO Media"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "Ian Bremmer's 2026 State of the World Live",
-    "u": "https://www.youtube.com/watch?v=DvByRGkIWUs",
     "s": "yt",
     "o": "GZERO Media"
    }
