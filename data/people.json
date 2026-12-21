@@ -219,10 +219,10 @@
     "s": "paper"
    },
    {
-    "d": "2026-06-18",
-    "t": "¿Por qué actuar moralmente?",
-    "u": "https://doi.org/10.57027/eikasia.11.1644",
-    "s": "paper"
+    "d": "2025-07-30",
+    "t": "Evaluation of Shrimp Welfare Interventions",
+    "u": "https://doi.org/10.1201/9781003559429-5",
+    "s": "book"
    }
   ],
   "yt": [
@@ -1141,6 +1141,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-10",
+    "t": "Vectors for Workers: Models of Automation and Autonomy in the Long AI Century",
+    "u": "https://doi.org/10.1163/1569206x-bja10139",
+    "s": "paper"
+   },
+   {
     "d": "2026-06-05",
     "t": "Machine, organism and language: a comparative epistemology of AI models",
     "u": "https://doi.org/10.1007/s00146-026-03094-7",
@@ -1150,12 +1156,6 @@
     "d": "2026-02-05",
     "t": "From Algorithmic Thinking to Thinking Machines: Four Theses on the Position of Artificial Intelligence in the History of Technoscience",
     "u": "https://doi.org/10.1007/978-3-658-44521-8_103",
-    "s": "book"
-   },
-   {
-    "d": "2026-01-01",
-    "t": "The Automaton of the Anthropocene",
-    "u": "https://doi.org/10.5040/9781350265011.0009",
     "s": "book"
    }
   ],
@@ -1724,6 +1724,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-19",
+    "t": "Airports and AI disruption in healthcare",
+    "u": "https://doi.org/10.1038/s41746-026-03741-9",
+    "s": "paper"
+   },
+   {
     "d": "2026-11-30",
     "t": "When Good Products Fail: How False Positives Affect Usage of Novel Screening Technologies",
     "u": "https://doi.org/10.1287/mnsc.2025.02654",
@@ -1733,12 +1739,6 @@
     "d": "2026-05-07",
     "t": "Why Businesses Should Experiment With Quantum Computing Now",
     "u": "https://doi.org/10.63383/tmcu6517",
-    "s": "paper"
-   },
-   {
-    "d": "2026-01-01",
-    "t": "O-Ring Automation",
-    "u": "https://doi.org/10.3386/w34639",
     "s": "paper"
    }
   ],
@@ -1970,6 +1970,12 @@
   ],
   "pub": [
    {
+    "d": "2026-12-19",
+    "t": "REINVENTING UNIVERSITY EDUCATION AND SCIENTIFIC RESEARCH IN THE ERA OF ‘AI FIRST’",
+    "u": "https://doi.org/10.31235/osf.io/qtkyc",
+    "s": "paper"
+   },
+   {
     "d": "2026-06-22",
     "t": "Legal personhood in the context of agentic AI",
     "u": "https://doi.org/10.31219/osf.io/s84w5_v1",
@@ -1980,12 +1986,6 @@
     "t": "The EU Legal Choice Architecture (CA) for General-Purpose AI Models (GPAI Models)",
     "u": "https://doi.org/10.1007/978-3-031-61050-9_26-1",
     "s": "book"
-   },
-   {
-    "d": "2026-04-10",
-    "t": "The Reinvention of Legal Method",
-    "u": "https://doi.org/10.31219/osf.io/a5fnd_v1",
-    "s": "paper"
    }
   ],
   "yt": []
@@ -2275,15 +2275,15 @@
     "s": "book"
    },
    {
-    "d": "2024-05-14",
-    "t": "TANGLING WITH FREUD IN A POST-FREUDIAN WORLD",
-    "u": "https://doi.org/10.1515/9780691242446-017",
+    "d": "2024-07-23",
+    "t": "Thinking Things Through in Lacanian Space",
+    "u": "https://doi.org/10.7551/mitpress/14367.003.0021",
     "s": "book"
    },
    {
-    "d": "2024-03-24",
-    "t": "Romantic Reactions: Paradoxical Responses to the Computer Presence",
-    "u": "https://doi.org/10.2307/jj.13167945.16",
+    "d": "2024-07-23",
+    "t": "Psychoanalysis as Science: The University",
+    "u": "https://doi.org/10.7551/mitpress/14367.003.0015",
     "s": "book"
    }
   ],
