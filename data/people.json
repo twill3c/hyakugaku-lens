@@ -1449,21 +1449,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-22",
+    "t": "The Rise of Non-Employment Among Prime-Aged Men",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-22",
+    "t": "*The Race for Rare Earths*",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-21",
     "t": "Who Benefits from U.S. Permitting Reform?",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-21",
-    "t": "Monday assorted links",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-591",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-21",
-    "t": "Germany fact of the day",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15",
     "s": "blog"
    }
   ],
@@ -3493,21 +3493,21 @@
   "bio": "深層学習だけでは頑健な知能に到達しないと2012年から主張し続ける認知科学者。『Rebooting AI』でニューロシンボリックな路線を説き、幻覚・推論の脆さ・スケーリングの限界を具体的な失敗例で示す。米上院公聴会でサム・アルトマンと並んで証言し、Substack で最も精力的に発信するAI批評家のひとり。",
   "own": [
    {
+    "d": "2026-12-21",
+    "t": "Pay me nine figures and nobody gets hurt",
+    "u": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
+    "s": "substack"
+   },
+   {
+    "d": "2026-12-20",
+    "t": "Nine predictions for 2027 from a generative AI realist",
+    "u": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+    "s": "substack"
+   },
+   {
     "d": "2026-12-08",
     "t": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
     "u": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
-    "s": "substack"
-   },
-   {
-    "d": "2026-12-03",
-    "t": "Jensen Huang’s timeline may be falling apart",
-    "u": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
-    "s": "substack"
-   },
-   {
-    "d": "2026-12-02",
-    "t": "Something appears to be rotten in the state of Nvidia",
-    "u": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
     "s": "substack"
    }
   ],
