@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T00:41:18Z",
- "ok": 56,
- "fail": 35,
+ "generated_at": "2026-12-22T02:50:50Z",
+ "ok": 91,
+ "fail": 0,
  "authors": [
   {
    "n": "ニック・ボストロム",
@@ -342,247 +342,212 @@
   {
    "n": "ジュディ・ワイクマン",
    "openalex_id": "A5066117471",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "ルーシー・サッチマン",
    "openalex_id": "A5048208402",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "シーラ・ジャザノフ",
    "openalex_id": "A5068594960",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "ヘルガ・ノヴォトニー",
    "openalex_id": "A5000945637",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "ジュヌヴィエーヴ・ベル",
    "openalex_id": "A5060815696",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "ケイト・クロフォード",
    "openalex_id": "A5033954307",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "ユヴァル・ノア・ハラリ",
    "openalex_id": "A5019691568",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "フランシス・フクヤマ",
    "openalex_id": "A5066976206",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "イアン・ブレマー",
    "openalex_id": "A5017243791",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "ヘンリー・ファレル",
    "openalex_id": "A5112468935",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "マリーチェ・スハーケ",
    "openalex_id": "A5108343874",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "デイヴィッド・ランシマン",
    "openalex_id": "A5089425160",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "イアン・ゴールディン",
    "openalex_id": "A5003686226",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "アリソン・スタンガー",
    "openalex_id": "A5005923892",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "フィリップ・ハワード",
    "openalex_id": "A5079636968",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "スティーブン・ピンカー",
    "openalex_id": "A5000597416",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "アリソン・ゴプニック",
    "openalex_id": "A5062253481",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "ゲアリー・マーカス",
    "openalex_id": "A5110126701",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "イヤド・ラーワン",
    "openalex_id": "A5009232244",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "イーサン・モリック",
    "openalex_id": "A5061686034",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "大澤真幸",
    "openalex_id": "A5062061133",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "n": "西垣通",
    "openalex_id": "A5069110940",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "出口康夫",
    "openalex_id": "A5061546563",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "n": "鈴木貴之",
    "openalex_id": "A5023791078",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "久木田水生",
    "openalex_id": "A5010253822",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "神崎宣次",
    "openalex_id": "A5073940508",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "山本龍彦",
    "openalex_id": "A5111783645",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "n": "大屋雄裕",
    "openalex_id": "A5017802782",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "宍戸常寿",
    "openalex_id": "A5055086499",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "n": "成原慧",
    "openalex_id": "A5131574604",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "n": "井上智洋",
    "openalex_id": "A5111711985",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "柳川範之",
    "openalex_id": "A5049472021",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "山本勲",
    "openalex_id": "A5068499957",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "江間有沙",
    "openalex_id": "A5003246745",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "n": "城山英明",
    "openalex_id": "A5114044923",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   }
  ]
 }
