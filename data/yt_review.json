@@ -8,8 +8,8 @@
    "ok": true,
    "count": 4,
    "dropped": {
-    "題名に氏名が無い": 3,
-    "許可していないチャンネル": 18
+    "題名に氏名が無い": 2,
+    "許可していないチャンネル": 19
    },
    "candidates": [
     {
@@ -27,18 +27,18 @@
      "o": "Alex Kantrowitz"
     },
     {
-     "d": "2026-08-20",
-     "t": "Nick Bostrom on What Happens If AI Solves All Problems | Odd Lots",
-     "u": "https://www.youtube.com/watch?v=bGR3r7xK21s",
-     "s": "yt",
-     "o": "Bloomberg Podcasts"
-    },
-    {
      "d": "2026-08-19",
      "t": "\"WE ARE ENTERING RETIREMENT\": NICK BOSTROM ON AI TAKING OVER | Unreported",
      "u": "https://www.youtube.com/watch?v=p58YkhjxYgA",
      "s": "yt",
      "o": "NewsNation"
+    },
+    {
+     "d": "2026-08-20",
+     "t": "Nick Bostrom on What Happens If AI Solves All Problems | Odd Lots",
+     "u": "https://www.youtube.com/watch?v=bGR3r7xK21s",
+     "s": "yt",
+     "o": "Bloomberg Podcasts"
     }
    ],
    "pending": [
@@ -57,13 +57,6 @@
      "o": "Closer To Truth"
     },
     {
-     "d": "2026-12-13",
-     "t": "Top AI Expert: How AI Could Actually Get Rid of Humanity | Nick Bostrom",
-     "u": "https://www.youtube.com/watch?v=TRKo7PVREqM",
-     "s": "yt",
-     "o": "Alexander Pärleros"
-    },
-    {
      "d": "2026-11-19",
      "t": "Why Nick Bostrom Thinks Superintelligence Could End Aging",
      "u": "https://www.youtube.com/watch?v=gDW9An30_c0",
@@ -78,11 +71,11 @@
      "o": "Interesting Times"
     },
     {
-     "d": "2026-09-24",
-     "t": "Prof. Nick Bostrom - What Happens When AI Escapes Our Control?",
-     "u": "https://www.youtube.com/watch?v=47yk_mg38ls",
+     "d": "2026-12-13",
+     "t": "Top AI Expert: How AI Could Actually Get Rid of Humanity | Nick Bostrom",
+     "u": "https://www.youtube.com/watch?v=TRKo7PVREqM",
      "s": "yt",
-     "o": "The Peter McCormack Show"
+     "o": "Alexander Pärleros"
     },
     {
      "d": "2026-10-30",
@@ -100,17 +93,17 @@
     },
     {
      "d": "2026-09-24",
+     "t": "Prof. Nick Bostrom - What Happens When AI Escapes Our Control?",
+     "u": "https://www.youtube.com/watch?v=47yk_mg38ls",
+     "s": "yt",
+     "o": "The Peter McCormack Show"
+    },
+    {
+     "d": "2026-09-24",
      "t": "Prof. Nick Bostrom: The truth about the AI panic",
      "u": "https://www.youtube.com/watch?v=ReZOdIyqGb0",
      "s": "yt",
      "o": "UnHerd"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Nick Bostrom: What If AI Is Already Conscious?",
-     "u": "https://www.youtube.com/watch?v=ThW_56TvyQw",
-     "s": "yt",
-     "o": "Make It Make Sense"
     },
     {
      "d": "2026-09-03",
@@ -141,6 +134,13 @@
      "o": "MTS "
     },
     {
+     "d": "2026-12-09",
+     "t": "Nick Bostrom: What If AI Is Already Conscious?",
+     "u": "https://www.youtube.com/watch?v=ThW_56TvyQw",
+     "s": "yt",
+     "o": "Make It Make Sense"
+    },
+    {
      "d": "2026-09-14",
      "t": "When Machines Outsmart Humans: Nick Bostrom On AI's Biggest Risk",
      "u": "https://www.youtube.com/watch?v=u5XATcM_fMA",
@@ -153,6 +153,13 @@
      "u": "https://www.youtube.com/watch?v=p_2sA19m5b4",
      "s": "yt",
      "o": "MTS "
+    },
+    {
+     "d": "2026-10-06",
+     "t": "Dangers of AI: Are We Building Something We Can&#39;t Control? | Joe Rogan &amp; Nick Bostrom",
+     "u": "https://www.youtube.com/watch?v=IHUv6JxrS7E",
+     "s": "yt",
+     "o": "BHF Theory"
     },
     {
      "d": "2026-09-15",
@@ -175,8 +182,8 @@
    "ok": true,
    "count": 3,
    "dropped": {
-    "題名に氏名が無い": 12,
-    "許可していないチャンネル": 10
+    "題名に氏名が無い": 9,
+    "許可していないチャンネル": 13
    },
    "candidates": [
     {
@@ -203,11 +210,11 @@
    ],
    "pending": [
     {
-     "d": "2026-12-07",
-     "t": "Introduction + David Chalmers Keynote: Artificial Philosophical Superintelligence",
-     "u": "https://www.youtube.com/watch?v=eBf4oJEPNWg",
+     "d": "2026-09-09",
+     "t": "Is the J-Space a global workspace? David Chalmers  | ICCS",
+     "u": "https://www.youtube.com/watch?v=yGN7Hpy_PMQ",
      "s": "yt",
-     "o": "UT Liberal Arts"
+     "o": "International Center for Consciousness Studies "
     },
     {
      "d": "2026-10-28",
@@ -217,18 +224,11 @@
      "o": "Schwartz Reisman Institute"
     },
     {
-     "d": "2026-09-09",
-     "t": "Is the J-Space a global workspace? David Chalmers  | ICCS",
-     "u": "https://www.youtube.com/watch?v=yGN7Hpy_PMQ",
+     "d": "2026-12-07",
+     "t": "Introduction + David Chalmers Keynote: Artificial Philosophical Superintelligence",
+     "u": "https://www.youtube.com/watch?v=eBf4oJEPNWg",
      "s": "yt",
-     "o": "International Center for Consciousness Studies "
-    },
-    {
-     "d": "2026-08-04",
-     "t": "David Chalmers: The Hard Problem of Consciousness",
-     "u": "https://www.youtube.com/watch?v=0I3_v4HEV-U",
-     "s": "yt",
-     "o": "Zenvora Productions"
+     "o": "UT Liberal Arts"
     },
     {
      "d": "2026-10-22",
@@ -245,18 +245,11 @@
      "o": "LOGOSVIEW"
     },
     {
-     "d": "2026-11-19",
-     "t": "The Zombie Blues (Occupy Consciousness) – David Chalmers live at Qualia Fest 2011 (animated)",
-     "u": "https://www.youtube.com/watch?v=jaAlmzecmns",
+     "d": "2026-08-04",
+     "t": "David Chalmers: The Hard Problem of Consciousness",
+     "u": "https://www.youtube.com/watch?v=0I3_v4HEV-U",
      "s": "yt",
-     "o": "onemorebrown"
-    },
-    {
-     "d": "2026-07-01",
-     "t": "David Chalmers Discusses the Hard Problem of Consciousness || क्या हमारी हकीकत सिर्फ एक सिमुलेशन है",
-     "u": "https://www.youtube.com/watch?v=FfIg3Oqwe6M",
-     "s": "yt",
-     "o": "The Hidden Perspective"
+     "o": "Zenvora Productions"
     },
     {
      "d": "2026-07-26",
@@ -266,11 +259,46 @@
      "o": "David Góngora / Cursos y Terapia"
     },
     {
+     "d": "2026-07-01",
+     "t": "David Chalmers Discusses the Hard Problem of Consciousness || क्या हमारी हकीकत सिर्फ एक सिमुलेशन है",
+     "u": "https://www.youtube.com/watch?v=FfIg3Oqwe6M",
+     "s": "yt",
+     "o": "The Hidden Perspective"
+    },
+    {
+     "d": "2026-09-11",
+     "t": "347-243-4058 PHTHALOCYANINE DAVID CHALMERS AND CONSCIOUSNESS RESEARCH TODAY IX XI XXVI",
+     "u": "https://www.youtube.com/watch?v=uFgp8ROJQwM",
+     "s": "yt",
+     "o": "The Antitrump Political Party est. XIVIXXVI"
+    },
+    {
      "d": "2026-09-11",
      "t": "J-Space - David Chalmers",
      "u": "https://www.youtube.com/watch?v=zOOmNRLZWn4",
      "s": "yt",
      "o": "IAM DE RAJ"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "The Zombie Blues (Occupy Consciousness) – David Chalmers live at Qualia Fest 2011 (animated)",
+     "u": "https://www.youtube.com/watch?v=jaAlmzecmns",
+     "s": "yt",
+     "o": "onemorebrown"
+    },
+    {
+     "d": "2026-07-11",
+     "t": "محمد السادس( Zombi) و الوعي#David Chalmers # Problème Difficile de la Conscience ",
+     "u": "https://www.youtube.com/watch?v=5C6KR-E2vJE",
+     "s": "yt",
+     "o": "  الطابور الخامس # la 5 ème Colonne "
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Conferința „Poate fi conștient un LLM? Un comentariu asupra concepției lui David Chalmers”",
+     "u": "https://www.youtube.com/watch?v=9Xc-P641uu0",
+     "s": "yt",
+     "o": "Universitatea \"Alexandru Ioan Cuza\" din Iaşi"
     }
    ]
   },
@@ -401,18 +429,18 @@
      "o": "Markluce AI"
     },
     {
-     "d": "2026-12-20",
-     "t": "Vực Thẳm (The Precipice) - Toby Ord",
-     "u": "https://www.youtube.com/watch?v=Q7O1TwI7FCo",
-     "s": "yt",
-     "o": "Sách nói Peace"
-    },
-    {
      "d": "2026-10-16",
      "t": "Le Précipice : pourquoi Toby Ord estime qu'une civilisation sur six échouera ce siècle",
      "u": "https://www.youtube.com/watch?v=-91k_ZFXSdY",
      "s": "yt",
      "o": "FRENCH SPACE X"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "Vực Thẳm (The Precipice) - Toby Ord",
+     "u": "https://www.youtube.com/watch?v=Q7O1TwI7FCo",
+     "s": "yt",
+     "o": "Sách nói Peace"
     }
    ]
   },
@@ -441,18 +469,18 @@
      "o": "Grappling Archive"
     },
     {
-     "d": "2026-11-18",
-     "t": "How John Danaher Changed Garry Tonon’s Jiu-Jitsu",
-     "u": "https://www.youtube.com/watch?v=TIay-DQzVzg",
-     "s": "yt",
-     "o": "FightersAdvice"
-    },
-    {
      "d": "2026-11-21",
      "t": "John Danaher: ADCC 2026, Confidence, Coaching & Toe Holds | The Bernardo Faria Podcast",
      "u": "https://www.youtube.com/watch?v=PZtr5GHldvo",
      "s": "yt",
      "o": "Bernardo Faria BJJ Fanatics"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "How John Danaher Changed Garry Tonon’s Jiu-Jitsu",
+     "u": "https://www.youtube.com/watch?v=TIay-DQzVzg",
+     "s": "yt",
+     "o": "FightersAdvice"
     },
     {
      "d": "2026-10-21",
@@ -476,13 +504,6 @@
      "o": "Grappling Archive"
     },
     {
-     "d": "2026-12-12",
-     "t": "LegLocks by John Danaher Volume 1",
-     "u": "https://www.youtube.com/watch?v=jQfHIlogftA",
-     "s": "yt",
-     "o": "Fuad Muradi"
-    },
-    {
      "d": "2026-11-10",
      "t": "\"Another Day In The Gym\": Why The Calmest Fighter Wins & How To Remove Fear - John Danaher",
      "u": "https://www.youtube.com/watch?v=0RrTW9ezQgY",
@@ -490,18 +511,18 @@
      "o": "London Real"
     },
     {
+     "d": "2026-12-12",
+     "t": "LegLocks by John Danaher Volume 1",
+     "u": "https://www.youtube.com/watch?v=jQfHIlogftA",
+     "s": "yt",
+     "o": "Fuad Muradi"
+    },
+    {
      "d": "2026-12-20",
      "t": "Ñ 1 The Fastest Way To Develop An Unpassable Guard By John Danaher compro abril2025 retention guard",
      "u": "https://www.youtube.com/watch?v=vftfo0iKbWM",
      "s": "yt",
      "o": "john Doe h2h"
-    },
-    {
-     "d": "2026-07-10",
-     "t": "Kron Gracie, John Danaher, Gordon Ryan & The Jiu-Jitsu AI Conspiracy | Ep.40",
-     "u": "https://www.youtube.com/watch?v=14nxn2fzQEM",
-     "s": "yt",
-     "o": "Unknown Pressures"
     },
     {
      "d": "2026-10-08",
@@ -518,6 +539,13 @@
      "o": "Osmosis from Elsevier"
     },
     {
+     "d": "2026-08-07",
+     "t": "#328 – John Danaher: Submission Grappling, ADCC, Animal Combat, and Knives",
+     "u": "https://www.youtube.com/watch?v=8q-9fYyVbFE",
+     "s": "yt",
+     "o": "Zenvora Productions"
+    },
+    {
      "d": "2026-08-05",
      "t": "#182 – John Danaher: The Path to Mastery in Jiu Jitsu, Grappling, Judo, and MMA",
      "u": "https://www.youtube.com/watch?v=5CGDjhsMmS0",
@@ -532,18 +560,11 @@
      "o": "Tyler Sane"
     },
     {
-     "d": "2026-08-07",
-     "t": "#328 – John Danaher: Submission Grappling, ADCC, Animal Combat, and Knives",
-     "u": "https://www.youtube.com/watch?v=8q-9fYyVbFE",
+     "d": "2026-07-10",
+     "t": "Kron Gracie, John Danaher, Gordon Ryan & The Jiu-Jitsu AI Conspiracy | Ep.40",
+     "u": "https://www.youtube.com/watch?v=14nxn2fzQEM",
      "s": "yt",
-     "o": "Zenvora Productions"
-    },
-    {
-     "d": "2026-10-04",
-     "t": "Daniel Schuardt On The \"Mussolini Lock\", Bronze at ADCC & John Danaher",
-     "u": "https://www.youtube.com/watch?v=zj9WwYuM30U",
-     "s": "yt",
-     "o": "Jake Nicholls"
+     "o": "Unknown Pressures"
     },
     {
      "d": "2026-09-06",
@@ -567,6 +588,13 @@
      "o": "Samuel monin"
     },
     {
+     "d": "2026-08-07",
+     "t": "#260 – Georges St-Pierre, John Danaher & Gordon Ryan: The Greatest of All Time",
+     "u": "https://www.youtube.com/watch?v=jI5WSxYLaNQ",
+     "s": "yt",
+     "o": "Zenvora Productions"
+    },
+    {
      "d": "2026-12-16",
      "t": "JOHN DANAHER TOE HOLD",
      "u": "https://www.youtube.com/watch?v=jykNnAI4Wmw",
@@ -574,11 +602,11 @@
      "o": "MY GOOD FOOD DIARIES"
     },
     {
-     "d": "2026-08-07",
-     "t": "#260 – Georges St-Pierre, John Danaher & Gordon Ryan: The Greatest of All Time",
-     "u": "https://www.youtube.com/watch?v=jI5WSxYLaNQ",
+     "d": "2026-10-04",
+     "t": "Daniel Schuardt On The \"Mussolini Lock\", Bronze at ADCC & John Danaher",
+     "u": "https://www.youtube.com/watch?v=zj9WwYuM30U",
      "s": "yt",
-     "o": "Zenvora Productions"
+     "o": "Jake Nicholls"
     }
    ]
   },
@@ -672,13 +700,6 @@
    ],
    "pending": [
     {
-     "d": "2026-12-01",
-     "t": "\"Hacer el bien\" con Markus Gabriel y Santiago Satrústegui",
-     "u": "https://www.youtube.com/watch?v=PQBeia9Exl4",
-     "s": "yt",
-     "o": "Abante Asesores"
-    },
-    {
      "d": "2026-10-30",
      "t": "MARKUS GABRIEL: El Filósofo que Descubrió por qué el Mundo no Existe",
      "u": "https://www.youtube.com/watch?v=9-pHOptja_U",
@@ -693,11 +714,11 @@
      "o": "NZZ Standpunkte"
     },
     {
-     "d": "2026-12-10",
-     "t": "【AI規制に望みナシ】世界注目の哲学者マルクス・ガブリエル「失敗は痛快」イーロン・マスク大金介入の中間選挙、「米中競争の行方は2年以内…」ソフトウェア産業崩壊後の日本にチャンス？政治と教育【落合陽一】",
-     "u": "https://www.youtube.com/watch?v=pAt0q84EuZs",
+     "d": "2026-12-01",
+     "t": "\"Hacer el bien\" con Markus Gabriel y Santiago Satrústegui",
+     "u": "https://www.youtube.com/watch?v=PQBeia9Exl4",
      "s": "yt",
-     "o": "NewsPicks /ニューズピックス"
+     "o": "Abante Asesores"
     },
     {
      "d": "2026-09-25",
@@ -726,6 +747,13 @@
      "u": "https://www.youtube.com/watch?v=FQ24UPSd3YI",
      "s": "yt",
      "o": "Kontrafunk - Die Stimme der Vernunft"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "【AI規制に望みナシ】世界注目の哲学者マルクス・ガブリエル「失敗は痛快」イーロン・マスク大金介入の中間選挙、「米中競争の行方は2年以内…」ソフトウェア産業崩壊後の日本にチャンス？政治と教育【落合陽一】",
+     "u": "https://www.youtube.com/watch?v=pAt0q84EuZs",
+     "s": "yt",
+     "o": "NewsPicks /ニューズピックス"
     },
     {
      "d": "2026-06-28",
@@ -789,13 +817,6 @@
      "o": "Caja Negra Editora"
     },
     {
-     "d": "2026-12-14",
-     "t": "Éric Sadin en conversación con Margarita Matínez | Jornada \"Una conciencia en guardia\"",
-     "u": "https://www.youtube.com/watch?v=6pb4wMtwe74",
-     "s": "yt",
-     "o": "Fundación Andreani"
-    },
-    {
      "d": "2026-10-27",
      "t": "L'oubli criminel des 3 piliers de l'éducation - Eric Sadin | Métamorphose(s) de l’Éducation",
      "u": "https://www.youtube.com/watch?v=rAhuewhAciY",
@@ -803,11 +824,11 @@
      "o": "Onepoint"
     },
     {
-     "d": "2026-07-29",
-     "t": "Eric Sadin. El desierto de nosotros mismos. Arte e IA",
-     "u": "https://www.youtube.com/watch?v=SUBusaEwT9c",
+     "d": "2026-12-14",
+     "t": "Éric Sadin en conversación con Margarita Matínez | Jornada \"Una conciencia en guardia\"",
+     "u": "https://www.youtube.com/watch?v=6pb4wMtwe74",
      "s": "yt",
-     "o": "Rafael López Borrego"
+     "o": "Fundación Andreani"
     },
     {
      "d": "2026-08-21",
@@ -815,6 +836,13 @@
      "u": "https://www.youtube.com/watch?v=hnVUA5N-OjE",
      "s": "yt",
      "o": "Futurock FM"
+    },
+    {
+     "d": "2026-07-29",
+     "t": "Eric Sadin. El desierto de nosotros mismos. Arte e IA",
+     "u": "https://www.youtube.com/watch?v=SUBusaEwT9c",
+     "s": "yt",
+     "o": "Rafael López Borrego"
     },
     {
      "d": "2026-11-25",
@@ -853,6 +881,13 @@
     },
     {
      "d": "2026-12-14",
+     "t": "Luciano Mascaró y Gabriela D’Odorico | Una conciencia en guardia: jornada sobre Éric Sadin",
+     "u": "https://www.youtube.com/watch?v=FO6Da7El70k",
+     "s": "yt",
+     "o": "Fundación Andreani"
+    },
+    {
+     "d": "2026-12-14",
      "t": "Sandra Wierzba y Javier Blanco | Una conciencia en guardia: jornada sobre Éric Sadin",
      "u": "https://www.youtube.com/watch?v=r0CNyUZR2UA",
      "s": "yt",
@@ -864,13 +899,6 @@
      "u": "https://www.youtube.com/watch?v=gwK9XyFBZNc",
      "s": "yt",
      "o": "Fundación Andreani"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Luciano Mascaró y Gabriela D’Odorico | Una conciencia en guardia: jornada sobre Éric Sadin",
-     "u": "https://www.youtube.com/watch?v=FO6Da7El70k",
-     "s": "yt",
-     "o": "Fundación Andreani"
     }
    ]
   },
@@ -879,8 +907,8 @@
    "ok": true,
    "count": 1,
    "dropped": {
-    "題名に氏名が無い": 18,
-    "許可していないチャンネル": 6
+    "題名に氏名が無い": 19,
+    "許可していないチャンネル": 5
    },
    "candidates": [
     {
@@ -907,11 +935,11 @@
      "o": "The Trajectory with Dan Faggella"
     },
     {
-     "d": "2026-12-12",
-     "t": "Conferencia “Relational Cognitions and the Integrated Cognitive Framework” por N. Katherine Hayles",
-     "u": "https://www.youtube.com/watch?v=90ndyqqfB-4",
+     "d": "2026-10-13",
+     "t": "Digital Transition Podcast Episode 6: N. Katherine Hayles",
+     "u": "https://www.youtube.com/watch?v=NPesQ8WjiLc",
      "s": "yt",
-     "o": "Grupo Ecologías Críticas UBA"
+     "o": "ICNOVA - Instituto de Comunicação da NOVA"
     },
     {
      "d": "2026-10-14",
@@ -926,13 +954,6 @@
      "u": "https://www.youtube.com/watch?v=NV21_yafjWg",
      "s": "yt",
      "o": "The QC Readings"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Digital Transition Podcast Episode 6: N. Katherine Hayles",
-     "u": "https://www.youtube.com/watch?v=NPesQ8WjiLc",
-     "s": "yt",
-     "o": "ICNOVA - Instituto de Comunicação da NOVA"
     }
    ]
   },
@@ -941,17 +962,17 @@
    "ok": false,
    "count": 0,
    "dropped": {
-    "題名に氏名が無い": 14
+    "題名に氏名が無い": 15
    },
    "candidates": []
   },
   {
    "n": "ダロン・アセモグル",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "dropped": {
     "題名に氏名が無い": 7,
-    "許可していないチャンネル": 8
+    "許可していないチャンネル": 7
    },
    "candidates": [
     {
@@ -960,6 +981,13 @@
      "u": "https://www.youtube.com/watch?v=T5WWenaBBTQ",
      "s": "yt",
      "o": "Bloomberg Podcasts"
+    },
+    {
+     "d": "2026-08-04",
+     "t": "Daron Acemoglu on Why Liberalism Became a Victim of Its Own Success",
+     "u": "https://www.youtube.com/watch?v=f31FKULW4Wk",
+     "s": "yt",
+     "o": "Persuasion"
     },
     {
      "d": "2026-08-12",
@@ -974,27 +1002,6 @@
      "u": "https://www.youtube.com/watch?v=rvOfGzNn3-0",
      "s": "yt",
      "o": "Bloomberg Podcasts"
-    },
-    {
-     "d": "2026-08-04",
-     "t": "Daron Acemoglu on Why Liberalism Became a Victim of Its Own Success",
-     "u": "https://www.youtube.com/watch?v=f31FKULW4Wk",
-     "s": "yt",
-     "o": "Persuasion"
-    },
-    {
-     "d": "2026-08-24",
-     "t": "Daron Acemoglu: What Happened to Liberal Democracy?",
-     "u": "https://www.youtube.com/watch?v=r3cemeE7PIE",
-     "s": "yt",
-     "o": "Interintellect"
-    },
-    {
-     "d": "2026-08-13",
-     "t": "Can Liberalism Survive This Kind of Capitalism? - ft. Daron Acemoglu | Capitalisn't",
-     "u": "https://www.youtube.com/watch?v=rOnrvBzJ5D4",
-     "s": "yt",
-     "o": "Capitalisn't"
     },
     {
      "d": "2026-08-12",
@@ -1023,22 +1030,43 @@
      "u": "https://www.youtube.com/watch?v=IKOyYMRy2b0",
      "s": "yt",
      "o": "Stigler Center"
+    },
+    {
+     "d": "2026-08-24",
+     "t": "Daron Acemoglu: What Happened to Liberal Democracy?",
+     "u": "https://www.youtube.com/watch?v=r3cemeE7PIE",
+     "s": "yt",
+     "o": "Interintellect"
+    },
+    {
+     "d": "2026-08-13",
+     "t": "Can Liberalism Survive This Kind of Capitalism? - ft. Daron Acemoglu | Capitalisn't",
+     "u": "https://www.youtube.com/watch?v=rOnrvBzJ5D4",
+     "s": "yt",
+     "o": "Capitalisn't"
+    },
+    {
+     "d": "2026-08-11",
+     "t": "What Happened to Liberal Democracy (with Nobel Prize-winning economist Daron Acemoglu)",
+     "u": "https://www.youtube.com/watch?v=DXCpNHHVSK8",
+     "s": "yt",
+     "o": "Pitchfork Economics Podcast"
     }
    ],
    "pending": [
-    {
-     "d": "2026-11-03",
-     "t": "Nobel Laureate Economist Daron Acemoglu on \"Working-Class Liberalism\"",
-     "u": "https://www.youtube.com/watch?v=-nOclnFQww0",
-     "s": "yt",
-     "o": "Council on Foreign Relations"
-    },
     {
      "d": "2026-10-29",
      "t": "AI and Inequality: Nobel-Winning Economist Daron Acemoglu on How to Get AI Right",
      "u": "https://www.youtube.com/watch?v=DxCkbNvzm0g",
      "s": "yt",
      "o": "World Economic Forum"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Nobel Laureate Economist Daron Acemoglu on \"Working-Class Liberalism\"",
+     "u": "https://www.youtube.com/watch?v=-nOclnFQww0",
+     "s": "yt",
+     "o": "Council on Foreign Relations"
     },
     {
      "d": "2026-09-20",
@@ -1055,13 +1083,6 @@
      "o": "Silk & Silicon"
     },
     {
-     "d": "2026-09-27",
-     "t": "How AI WILL Destroy Democracy | Daron Acemoglu interview",
-     "u": "https://www.youtube.com/watch?v=Q0Jq0-ZjvCk",
-     "s": "yt",
-     "o": "PoliticsJOE"
-    },
-    {
      "d": "2026-10-13",
      "t": "Daron Acemoglu & Elena Panaritis on AI, Inequality, Trust and the Future of Finance",
      "u": "https://www.youtube.com/watch?v=24VZod5wwG8",
@@ -1069,18 +1090,18 @@
      "o": "ESG_Center_of_Excellence"
     },
     {
+     "d": "2026-09-27",
+     "t": "How AI WILL Destroy Democracy | Daron Acemoglu interview",
+     "u": "https://www.youtube.com/watch?v=Q0Jq0-ZjvCk",
+     "s": "yt",
+     "o": "PoliticsJOE"
+    },
+    {
      "d": "2026-11-02",
      "t": "A Conversation with Daron Acemoglu and Aisha Losche - 2026 KSA Annual Meeting Celebration",
      "u": "https://www.youtube.com/watch?v=8vxCX5_SlkA",
      "s": "yt",
      "o": "Kendall Square Association"
-    },
-    {
-     "d": "2026-07-17",
-     "t": "Nobel Laureate Daron Acemoglu: How AI Will Affect the Economy",
-     "u": "https://www.youtube.com/watch?v=55BnPJlHjb8",
-     "s": "yt",
-     "o": "Jon Hernández"
     }
    ]
   },
@@ -1109,86 +1130,9 @@
      "o": "White Oak Independent Baptist Church"
     },
     {
-     "d": "2026-12-03",
-     "t": "Title: Casting All Your Care Speaker: Andrew McAfee Date: November 22, 2026",
-     "u": "https://www.youtube.com/watch?v=KtBf7MxNLB8",
-     "s": "yt",
-     "o": "White Oak Independent Baptist Church"
-    },
-    {
-     "d": "2026-08-23",
-     "t": "Title: History of Dispensationalism Part 1 Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=tvqGlcCI4EU",
-     "s": "yt",
-     "o": "White Oak Independent Baptist Church"
-    },
-    {
-     "d": "2026-08-15",
-     "t": "Electrical Sentience, Andrew McAfee, Electrician, Data Centers, Green Bank",
-     "u": "https://www.youtube.com/watch?v=oI0yp-bwi1M",
-     "s": "yt",
-     "o": "EMF Remedy"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Title: Steward Of The Mysteries Of God Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=z49mUMxyBTk",
-     "s": "yt",
-     "o": "White Oak Independent Baptist Church"
-    },
-    {
-     "d": "2026-07-05",
-     "t": "Title: America's Baptist Heritage Speaker: Andrew McAfee Date: July 5, 2026",
-     "u": "https://www.youtube.com/watch?v=Dk9TcQD2ktg",
-     "s": "yt",
-     "o": "White Oak Independent Baptist Church"
-    },
-    {
-     "d": "2026-09-22",
-     "t": "Title: The Honesty of God Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=kbQPfa1wqo8",
-     "s": "yt",
-     "o": "White Oak Independent Baptist Church"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Title: Fellowship with God - Introduction Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=CBu-WbweKBs",
-     "s": "yt",
-     "o": "White Oak Independent Baptist Church"
-    },
-    {
-     "d": "2026-07-12",
-     "t": "Title: Because, Why? Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=jrNTu1qjh74",
-     "s": "yt",
-     "o": "White Oak Independent Baptist Church"
-    },
-    {
-     "d": "2026-10-24",
-     "t": "Andrew McAfee ",
-     "u": "https://www.youtube.com/watch?v=QYjQwFTFzhQ",
-     "s": "yt",
-     "o": "Morning Star Bible Baptist Church"
-    },
-    {
-     "d": "2026-09-08",
-     "t": "The Common People - Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=RdtlxbMqOD0",
-     "s": "yt",
-     "o": "Calvary Baptist Church"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Title: The Mystery of Godliness - Proclamation Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=evK9et5Yfl4",
-     "s": "yt",
-     "o": "White Oak Independent Baptist Church"
-    },
-    {
-     "d": "2026-07-12",
-     "t": "Title: Sunday Service 06/12/2026 Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=oM7AoBP4Kpg",
+     "d": "2026-10-25",
+     "t": "Title: When Satan Hinders Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=VLOv8PUtJWg",
      "s": "yt",
      "o": "White Oak Independent Baptist Church"
     },
@@ -1200,6 +1144,41 @@
      "o": "White Oak Independent Baptist Church"
     },
     {
+     "d": "2026-09-22",
+     "t": "Title: The Honesty of God Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=kbQPfa1wqo8",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
+     "d": "2026-10-24",
+     "t": "Andrew McAfee ",
+     "u": "https://www.youtube.com/watch?v=QYjQwFTFzhQ",
+     "s": "yt",
+     "o": "Morning Star Bible Baptist Church"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Title: The Mystery of Godliness - Proclamation Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=evK9et5Yfl4",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
+     "d": "2026-09-08",
+     "t": "The Common People - Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=RdtlxbMqOD0",
+     "s": "yt",
+     "o": "Calvary Baptist Church"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Title: Fellowship with God - Introduction Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=CBu-WbweKBs",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
      "d": "2026-10-24",
      "t": "Andrew McAfee ",
      "u": "https://www.youtube.com/watch?v=-5yZEoG-waU",
@@ -1207,23 +1186,30 @@
      "o": "Morning Star Bible Baptist Church"
     },
     {
-     "d": "2026-07-05",
-     "t": "Title: The Buried Life Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=BjJmgaxA5HI",
+     "d": "2026-07-12",
+     "t": "Title: Because, Why? Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=jrNTu1qjh74",
      "s": "yt",
      "o": "White Oak Independent Baptist Church"
     },
     {
-     "d": "2026-10-23",
-     "t": "Decoding Dirty Electricity Inside Your Walls with Dr. Sam Milham & Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=EkFb8P7_FY8",
+     "d": "2026-09-13",
+     "t": "Title: The Blessings in Knowing Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=sK1On92GJRw",
      "s": "yt",
-     "o": "Shield Your Body"
+     "o": "White Oak Independent Baptist Church"
     },
     {
-     "d": "2026-06-28",
-     "t": "Title: Reaching Your World Speaker: Andrew McAfee Date: June 28, 2026",
-     "u": "https://www.youtube.com/watch?v=N75eoKAn_ng",
+     "d": "2026-11-02",
+     "t": "Title: Publishing the Great Things Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=RiVxdV3GgkE",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Title: Steward Of The Mysteries Of God Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=z49mUMxyBTk",
      "s": "yt",
      "o": "White Oak Independent Baptist Church"
     },
@@ -1235,9 +1221,44 @@
      "o": "White Oak Independent Baptist Church"
     },
     {
-     "d": "2026-09-13",
-     "t": "Title: The Blessings in Knowing Speaker: Andrew McAfee",
-     "u": "https://www.youtube.com/watch?v=sK1On92GJRw",
+     "d": "2026-11-15",
+     "t": "Title: What Do We Do Now? Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=UKYyel2NPvY",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Title: Casting All Your Care Speaker: Andrew McAfee Date: November 22, 2026",
+     "u": "https://www.youtube.com/watch?v=KtBf7MxNLB8",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
+     "d": "2026-07-05",
+     "t": "Title: The Buried Life Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=BjJmgaxA5HI",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
+     "d": "2026-08-23",
+     "t": "Title: History of Dispensationalism Part 1 Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=tvqGlcCI4EU",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
+     "d": "2026-07-12",
+     "t": "Title: Sunday Service 06/12/2026 Speaker: Andrew McAfee",
+     "u": "https://www.youtube.com/watch?v=oM7AoBP4Kpg",
+     "s": "yt",
+     "o": "White Oak Independent Baptist Church"
+    },
+    {
+     "d": "2026-07-05",
+     "t": "Title: America's Baptist Heritage Speaker: Andrew McAfee Date: July 5, 2026",
+     "u": "https://www.youtube.com/watch?v=Dk9TcQD2ktg",
      "s": "yt",
      "o": "White Oak Independent Baptist Church"
     }
@@ -1296,18 +1317,18 @@
      "o": "Jacques Sarasin"
     },
     {
-     "d": "2026-10-05",
-     "t": "Joseph Stiglitz on Globalization",
-     "u": "https://www.youtube.com/watch?v=6wJM7ZdBMZI",
-     "s": "yt",
-     "o": "Jacques Sarasin"
-    },
-    {
      "d": "2026-11-22",
      "t": "Nobel Laureate Joseph Stiglitz On Trump's Bullying, AI's Dangers, What Future Holds | HTLS 2026",
      "u": "https://www.youtube.com/watch?v=d2yEnyJzfT8",
      "s": "yt",
      "o": "Hindustan Times"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "Joseph Stiglitz on Globalization",
+     "u": "https://www.youtube.com/watch?v=6wJM7ZdBMZI",
+     "s": "yt",
+     "o": "Jacques Sarasin"
     },
     {
      "d": "2026-10-05",
@@ -1474,8 +1495,8 @@
    "ok": false,
    "count": 0,
    "dropped": {
-    "題名に氏名が無い": 23,
-    "許可していないチャンネル": 2
+    "題名に氏名が無い": 24,
+    "許可していないチャンネル": 1
    },
    "candidates": [],
    "pending": [
@@ -1485,13 +1506,6 @@
      "u": "https://www.youtube.com/watch?v=zY0oHIlxmaM",
      "s": "yt",
      "o": "CA Praveen Khatod Alpha Academy"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Batwara 2026 बटवारा 2026 | Somendera Alona | Ajay Agrawal | Simran | Ansh | Pooja | Satish | Pinku",
-     "u": "https://www.youtube.com/watch?v=yfsn_RKxkZo",
-     "s": "yt",
-     "o": "LIFE IN SNAPS"
     }
    ]
   },
@@ -1528,6 +1542,13 @@
    ],
    "pending": [
     {
+     "d": "2026-09-16",
+     "t": "Is Your Child Ready for the AI Era? | Daniel Susskind Lecture | Royal Society of Arts",
+     "u": "https://www.youtube.com/watch?v=0kh2F5VrRPk",
+     "s": "yt",
+     "o": "Royal Society of Arts"
+    },
+    {
      "d": "2026-11-18",
      "t": "Daniel Susskind on Raising Kids in the Age of AI | The Daily Show",
      "u": "https://www.youtube.com/watch?v=nZvsuU0-F5Y",
@@ -1542,13 +1563,6 @@
      "o": "Oxford Martin School"
     },
     {
-     "d": "2026-09-16",
-     "t": "Is Your Child Ready for the AI Era? | Daniel Susskind Lecture | Royal Society of Arts",
-     "u": "https://www.youtube.com/watch?v=0kh2F5VrRPk",
-     "s": "yt",
-     "o": "Royal Society of Arts"
-    },
-    {
      "d": "2026-09-10",
      "t": "How to Flourish in the Age of AI | Daniel Susskind",
      "u": "https://www.youtube.com/watch?v=cxQxWwfVex0",
@@ -1557,7 +1571,7 @@
     },
     {
      "d": "2026-12-16",
-     "t": "The AI Expert Who Thinks We're Fearing the Wrong Thing | Daniel Susskind",
+     "t": "The AI Expert Who Thinks We're Fearing the Wrong Thing  | Daniel Susskind",
      "u": "https://www.youtube.com/watch?v=xkvVIkDgrZs",
      "s": "yt",
      "o": "Live Well Be Well with Sarah Ann Macklin"
@@ -1570,18 +1584,18 @@
      "o": "Family Action Network"
     },
     {
-     "d": "2026-09-20",
-     "t": "Daniel Susskind: Why More Growth Won’t Make You Happier",
-     "u": "https://www.youtube.com/watch?v=eWTfjnkaH0c",
-     "s": "yt",
-     "o": "Moonshots Podcast: Habits of Success"
-    },
-    {
      "d": "2026-11-24",
      "t": "Are We Raising the Least Capable Generation in History? | Daniel Susskind",
      "u": "https://www.youtube.com/watch?v=FwIPil4ioaQ",
      "s": "yt",
      "o": "Jimmy's Jobs of the Future"
+    },
+    {
+     "d": "2026-09-20",
+     "t": "Daniel Susskind: Why More Growth Won’t Make You Happier",
+     "u": "https://www.youtube.com/watch?v=eWTfjnkaH0c",
+     "s": "yt",
+     "o": "Moonshots Podcast: Habits of Success"
     }
    ]
   },
@@ -1951,30 +1965,16 @@
   {
    "n": "ユヴァル・ノア・ハラリ",
    "ok": true,
-   "count": 5,
+   "count": 8,
    "dropped": {
-    "題名に氏名が無い": 7,
+    "題名に氏名が無い": 4,
     "許可していないチャンネル": 13
    },
    "candidates": [
     {
-     "d": "2026-08-26",
-     "t": "The full-length interview with Yuval Noah Harari | The Economist",
-     "u": "https://www.youtube.com/watch?v=FNZhxTtOL-I",
-     "s": "yt",
-     "o": "The Economist"
-    },
-    {
      "d": "2026-12-15",
      "t": "The collapse of shared reality | Yuval Noah Harari, Maria Ressa & Carole Cadwalladr",
      "u": "https://www.youtube.com/watch?v=tjshS_GETjw",
-     "s": "yt",
-     "o": "Yuval Noah Harari "
-    },
-    {
-     "d": "2026-07-30",
-     "t": "The next 50 years: humanity, AI, power | Yuval Noah Harari",
-     "u": "https://www.youtube.com/watch?v=_V_ed5fuexA",
      "s": "yt",
      "o": "Yuval Noah Harari "
     },
@@ -1986,83 +1986,69 @@
      "o": "Yuval Noah Harari "
     },
     {
+     "d": "2026-08-26",
+     "t": "The full-length interview with Yuval Noah Harari | The Economist",
+     "u": "https://www.youtube.com/watch?v=FNZhxTtOL-I",
+     "s": "yt",
+     "o": "The Economist"
+    },
+    {
+     "d": "2026-07-30",
+     "t": "The next 50 years: humanity, AI, power | Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=_V_ed5fuexA",
+     "s": "yt",
+     "o": "Yuval Noah Harari "
+    },
+    {
+     "d": "2026-11-18",
+     "t": "AI, Consciousness and the Future of Humanity | Mustafa Suleyman & Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=H43e72-2aAs",
+     "s": "yt",
+     "o": "Yuval Noah Harari "
+    },
+    {
      "d": "2026-10-30",
      "t": "AI is hacking the code of civilization | Yuval Noah Harari",
      "u": "https://www.youtube.com/watch?v=fUlMxqntE74",
+     "s": "yt",
+     "o": "Yuval Noah Harari "
+    },
+    {
+     "d": "2026-11-08",
+     "t": "AI will create digital vassal states | Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=kziBrxxE0U0",
+     "s": "yt",
+     "o": "Yuval Noah Harari "
+    },
+    {
+     "d": "2026-06-30",
+     "t": "AI has hacked the code of human civilization | Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=hBtVGwuJzpk",
      "s": "yt",
      "o": "Yuval Noah Harari "
     }
    ],
    "pending": [
     {
-     "d": "2026-11-16",
-     "t": "Yuval Noah Harari's Stark Warning: AI Could Take Control Of Our Lives And Humanity's Future",
-     "u": "https://www.youtube.com/watch?v=T6ID3AHavXg",
+     "d": "2026-12-17",
+     "t": "Humanity at a Tipping Point with Oprah and Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=uz2tUS_Vc9k",
      "s": "yt",
-     "o": "NDTV Profit"
+     "o": "Oprah"
     },
     {
-     "d": "2026-10-17",
-     "t": "\"AI could lead to the collective dementia of humankind,“ says Yuval Noah Harari",
-     "u": "https://www.youtube.com/watch?v=ECVqUU4uCY8",
+     "d": "2026-12-11",
+     "t": "Yuval Noah Harari's Terrifying Warning About \"Alien\" AI | Big Think",
+     "u": "https://www.youtube.com/watch?v=Xkdg126mm_8",
      "s": "yt",
-     "o": "Věda 24"
+     "o": "Inside The Human Mind"
     },
     {
-     "d": "2026-06-27",
-     "t": "2035 Ya no habrá clase media — Solo verás dos tipos de humanos | Yuval Noah Harari en español",
-     "u": "https://www.youtube.com/watch?v=k6aZB4uGK2E",
+     "d": "2026-12-19",
+     "t": "Yuval Noah Harari Full Interview: AI and the Future of Humanity 🧠 The Economist",
+     "u": "https://www.youtube.com/watch?v=YLuy9Ty468o",
      "s": "yt",
-     "o": "Crónicas del Homo Sapiens"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Homo Deus: A Brief History of Tomorrow (Yuval Noah Harari)",
-     "u": "https://www.youtube.com/watch?v=qSuXAJYxDXI",
-     "s": "yt",
-     "o": "Tamil Voice Reads"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Yuval Noah Harari: The Next 5 Years in China Could Change Humanity Forever",
-     "u": "https://www.youtube.com/watch?v=YIL8tX0F_zM",
-     "s": "yt",
-     "o": "The Future Human"
-    },
-    {
-     "d": "2026-10-19",
-     "t": "Nexus by Yuval Noah Harari | Audiobook                                            #audiobook #audio",
-     "u": "https://www.youtube.com/watch?v=r4J_Rvr9OTw",
-     "s": "yt",
-     "o": "Adamu Miracle"
-    },
-    {
-     "d": "2026-11-02",
-     "t": "Sapiens A Brief History of Humankind (Yuval Noah Harari) Full Book Explanation Tamil ",
-     "u": "https://www.youtube.com/watch?v=rgvdv1qQFmo",
-     "s": "yt",
-     "o": "Tamil Voice Reads"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Yuval Noah Harari WARNS: The AI Takeover That Has Already Started And It's Getting WORSE",
-     "u": "https://www.youtube.com/watch?v=kb0y--nsZnk",
-     "s": "yt",
-     "o": "AI Unloaded"
-    },
-    {
-     "d": "2026-08-13",
-     "t": "YUVAL NOAH HARARI DESPRE URMĂTORII 50 DE ANI — 12 TEME",
-     "u": "https://www.youtube.com/watch?v=i8Ul1Zv6DjM",
-     "s": "yt",
-     "o": "Teorii Incredibile Oficial"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Yuval Noah Harari’s DISTURBING Speech & 10 Signs of the End Times",
-     "u": "https://www.youtube.com/watch?v=WYN4ilD8BXM",
-     "s": "yt",
-     "o": "Lion of Judah"
+     "o": "Big Interview Room Archive"
     },
     {
      "d": "2026-09-18",
@@ -2072,27 +2058,76 @@
      "o": "The Rest Is Politics"
     },
     {
-     "d": "2026-09-27",
-     "t": "Yuval Noah Harari: A Reasonable Person’s Guide to How AI Could Destroy Humanity",
-     "u": "https://www.youtube.com/watch?v=x_PmK6nFrGo",
+     "d": "2026-12-10",
+     "t": "Yuval Noah Harari WARNS: The AI Takeover That Has Already Started And It's Getting WORSE",
+     "u": "https://www.youtube.com/watch?v=kb0y--nsZnk",
+     "s": "yt",
+     "o": "AI Unloaded"
+    },
+    {
+     "d": "2026-10-17",
+     "t": "\"AI could lead to the collective dementia of humankind,“ says Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=ECVqUU4uCY8",
+     "s": "yt",
+     "o": "Věda 24"
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=KEOIa6zwpE0",
+     "s": "yt",
+     "o": "Solvo"
+    },
+    {
+     "d": "2026-07-31",
+     "t": "Why Fools Rule the World (Scientific Explanation) | Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=HO1nYNtf-A4",
+     "s": "yt",
+     "o": "Think Higher"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "Soon, Humanity Will Split Into Two Types — And One Won’t Keep Up || YUVAL NOAH HARARI",
+     "u": "https://www.youtube.com/watch?v=ak4IOt-wUwY",
      "s": "yt",
      "o": "Beyond Tomorrow"
     },
     {
-     "d": "2026-12-11",
-     "t": "Yuval Noah Harari's Terrifying Warning About \"Alien\" AI | Big Think",
-     "u": "https://www.youtube.com/watch?v=Xkdg126mm_8",
+     "d": "2026-07-07",
+     "t": "Why Fools Rule the World (Scientific Explanation) | Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=qPvwOHfMHQs",
      "s": "yt",
-     "o": "Inside The Human Mind"
+     "o": "Think Higher Reborn"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Yuval Noah Harari's Stark Warning: AI Could Take Control Of Our Lives And Humanity's Future",
+     "u": "https://www.youtube.com/watch?v=T6ID3AHavXg",
+     "s": "yt",
+     "o": "NDTV Profit"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "\"AI Mass Dementia Has Started\" — Warns Yuval Noah Harari’s",
+     "u": "https://www.youtube.com/watch?v=FASk8tJEB9s",
+     "s": "yt",
+     "o": "NeuralHegemony"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "Từ Sapiens đến Nexus: AI đang thay đổi tương lai nhân loại như thế nào? - Yuval Noah Harari",
+     "u": "https://www.youtube.com/watch?v=kvoWhBK_WeU",
+     "s": "yt",
+     "o": "Lê Na – Inner World Podcast"
     }
    ]
   },
   {
    "n": "イアン・ブレマー",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "dropped": {
-    "題名に氏名が無い": 8,
+    "題名に氏名が無い": 9,
     "許可していないチャンネル": 6
    },
    "candidates": [
@@ -2104,6 +2139,13 @@
      "o": "GZERO Media"
     },
     {
+     "d": "2026-07-03",
+     "t": "Bill Maher says America's 250th is still worth celebrating | GZERO World with Ian Bremmer",
+     "u": "https://www.youtube.com/watch?v=Z3DaEKIrBBA",
+     "s": "yt",
+     "o": "GZERO Media"
+    },
+    {
      "d": "2026-08-14",
      "t": "Jeh Johnson in conversation with political commentator Ian Bremmer | WBGO #interview #politics #news",
      "u": "https://www.youtube.com/watch?v=AoUTvf2MN68",
@@ -2111,23 +2153,9 @@
      "o": "WBGO"
     },
     {
-     "d": "2026-07-29",
-     "t": "Two Wars, No Clear Exit Plan. Now What? | TED Explains the World with Ian Bremmer",
-     "u": "https://www.youtube.com/watch?v=DyzXwiyr1Fo",
-     "s": "yt",
-     "o": "TED"
-    },
-    {
      "d": "2026-12-08",
      "t": "Ian Bremmer's 2026 State of the World Live",
      "u": "https://www.youtube.com/watch?v=DvByRGkIWUs",
-     "s": "yt",
-     "o": "GZERO Media"
-    },
-    {
-     "d": "2026-09-25",
-     "t": "UN Chief António Guterres on global power, AI, and a world in crisis | GZERO World with Ian Bremmer",
-     "u": "https://www.youtube.com/watch?v=36wNibURU-w",
      "s": "yt",
      "o": "GZERO Media"
     },
@@ -2139,18 +2167,25 @@
      "o": "GZERO Media"
     },
     {
-     "d": "2026-11-22",
-     "t": "Can Latin America become a global power player? | GZERO World with Ian Bremmer",
-     "u": "https://www.youtube.com/watch?v=nd8Ujzf1FG8",
+     "d": "2026-08-30",
+     "t": "Humanity's next giant leap in space exploration | GZERO World with Ian Bremmer",
+     "u": "https://www.youtube.com/watch?v=GQj2GYT6SnE",
      "s": "yt",
      "o": "GZERO Media"
     },
     {
-     "d": "2026-06-25",
-     "t": "Ian Bremmer: America, Iran, and a World in Turmoil | Foreign Affairs Interview",
-     "u": "https://www.youtube.com/watch?v=qd6T3mVNR7A",
+     "d": "2026-09-20",
+     "t": "How AI could make the next global catastrophe easier | GZERO World with Ian Bremmer",
+     "u": "https://www.youtube.com/watch?v=9Zd932hFQSk",
      "s": "yt",
-     "o": "Foreign Affairs"
+     "o": "GZERO Media"
+    },
+    {
+     "d": "2026-11-15",
+     "t": "The high stakes of the global AI race | GZERO World with Ian Bremmer",
+     "u": "https://www.youtube.com/watch?v=3fiOpWklwGs",
+     "s": "yt",
+     "o": "GZERO Media"
     },
     {
      "d": "2026-09-16",
@@ -2160,16 +2195,9 @@
      "o": "CNBC-TV18"
     },
     {
-     "d": "2026-08-30",
-     "t": "Humanity's next giant leap in space exploration | GZERO World with Ian Bremmer",
-     "u": "https://www.youtube.com/watch?v=GQj2GYT6SnE",
-     "s": "yt",
-     "o": "GZERO Media"
-    },
-    {
-     "d": "2026-11-15",
-     "t": "The high stakes of the global AI race | GZERO World with Ian Bremmer",
-     "u": "https://www.youtube.com/watch?v=3fiOpWklwGs",
+     "d": "2026-07-19",
+     "t": "Is Ukraine turning the tide against Russia? | GZERO World with Ian Bremmer",
+     "u": "https://www.youtube.com/watch?v=70my6UEV0is",
      "s": "yt",
      "o": "GZERO Media"
     }
@@ -2181,13 +2209,6 @@
      "u": "https://www.youtube.com/watch?v=y39JkNEfUP0",
      "s": "yt",
      "o": "Pyotr Kurzin | Geopolitics"
-    },
-    {
-     "d": "2026-10-29",
-     "t": "Trump Lost the Midterms. Now He'll Hit Iran | Ian Bremmer",
-     "u": "https://www.youtube.com/watch?v=N6dkLnCkUl0",
-     "s": "yt",
-     "o": "One Decision"
     },
     {
      "d": "2026-11-08",
@@ -2204,18 +2225,25 @@
      "o": "Good Question with Amanda Lang"
     },
     {
-     "d": "2026-12-09",
-     "t": "INSIDER: Ian Bremmer Breaks Down Global Risks And Trump | PBD Podcast",
-     "u": "https://www.youtube.com/watch?v=3BQiswdMZgQ",
-     "s": "yt",
-     "o": "TBD Pulse"
-    },
-    {
      "d": "2026-12-16",
      "t": "Trump is ‘making money on this war’ while Zelenskyy is frozen out of the G20 | Ian Bremmer",
      "u": "https://www.youtube.com/watch?v=tVSeTQYgsoI",
      "s": "yt",
      "o": "The Trump Report with Maddie Hale"
+    },
+    {
+     "d": "2026-10-29",
+     "t": "Trump Lost the Midterms. Now He'll Hit Iran | Ian Bremmer",
+     "u": "https://www.youtube.com/watch?v=N6dkLnCkUl0",
+     "s": "yt",
+     "o": "One Decision"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "INSIDER: Ian Bremmer Breaks Down Global Risks And Trump | PBD Podcast",
+     "u": "https://www.youtube.com/watch?v=3BQiswdMZgQ",
+     "s": "yt",
+     "o": "TBD Pulse"
     }
    ]
   },
@@ -2244,18 +2272,18 @@
      "o": "Viisi Insights"
     },
     {
-     "d": "2026-12-02",
-     "t": "Marietje Schaake: “With AI development concentrated in Big Tech, what choices does Europe have?”",
-     "u": "https://www.youtube.com/watch?v=qpSi3YAd5yg",
-     "s": "yt",
-     "o": "Digital Humanism"
-    },
-    {
      "d": "2026-09-17",
      "t": "De machtscode – Marietje Schaake | De Ondernemers Boekencast afl 142",
      "u": "https://www.youtube.com/watch?v=6yTn8aOvIVs",
      "s": "yt",
      "o": "Decide for Impact | ErnoHannink"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Marietje Schaake: “With AI development concentrated in Big Tech, what choices does Europe have?”",
+     "u": "https://www.youtube.com/watch?v=qpSi3YAd5yg",
+     "s": "yt",
+     "o": "Digital Humanism"
     },
     {
      "d": "2026-11-30",
@@ -2284,16 +2312,16 @@
      "o": "JICA Ogata Research Institute / JICA緒方研究所"
     },
     {
-     "d": "2026-09-02",
-     "t": "Shortest History of Migration Audiobook by Ian Goldin",
-     "u": "https://www.youtube.com/watch?v=C_eXto57q1w",
+     "d": "2026-10-01",
+     "t": "Development: A Very Short Introduction Audiobook by Ian Goldin",
+     "u": "https://www.youtube.com/watch?v=X317WEAjFuI",
      "s": "yt",
      "o": "Free Audiobook"
     },
     {
-     "d": "2026-10-01",
-     "t": "Development: A Very Short Introduction Audiobook by Ian Goldin",
-     "u": "https://www.youtube.com/watch?v=X317WEAjFuI",
+     "d": "2026-09-02",
+     "t": "Shortest History of Migration Audiobook by Ian Goldin",
+     "u": "https://www.youtube.com/watch?v=C_eXto57q1w",
      "s": "yt",
      "o": "Free Audiobook"
     },
@@ -2392,8 +2420,8 @@
    "ok": true,
    "count": 2,
    "dropped": {
-    "題名に氏名が無い": 4,
-    "許可していないチャンネル": 19
+    "題名に氏名が無い": 5,
+    "許可していないチャンネル": 18
    },
    "candidates": [
     {
@@ -2420,18 +2448,11 @@
      "o": "The Next Big Idea Podcast"
     },
     {
-     "d": "2026-11-24",
-     "t": "Ethan Mollick on AI  Where Are We Now and Where Are We Headed",
-     "u": "https://www.youtube.com/watch?v=Fk6JATPdOls",
+     "d": "2026-10-20",
+     "t": "Ethan Mollick: What AI Can Actually Do vs. What We Fear",
+     "u": "https://www.youtube.com/watch?v=gEYUgfANlW8",
      "s": "yt",
-     "o": "Eric Topol"
-    },
-    {
-     "d": "2026-10-25",
-     "t": "This AI Expert Argues We're Underestimating AI's Impact — With Ethan Mollick",
-     "u": "https://www.youtube.com/watch?v=Xoj0GGu0-aw",
-     "s": "yt",
-     "o": "Alex Kantrowitz"
+     "o": "Dr Brian Keating"
     },
     {
      "d": "2026-10-22",
@@ -2441,18 +2462,25 @@
      "o": "The Prof G Pod – Scott Galloway"
     },
     {
-     "d": "2026-10-20",
-     "t": "Ethan Mollick: What AI Can Actually Do vs. What We Fear",
-     "u": "https://www.youtube.com/watch?v=gEYUgfANlW8",
+     "d": "2026-10-25",
+     "t": "This AI Expert Argues We're Underestimating AI's Impact — With Ethan Mollick",
+     "u": "https://www.youtube.com/watch?v=Xoj0GGu0-aw",
      "s": "yt",
-     "o": "Dr Brian Keating"
+     "o": "Alex Kantrowitz"
     },
     {
-     "d": "2026-11-16",
-     "t": "Biggest Economic Disruption Ever: Why AI Revolution Has Barely Begun | Ethan Mollick",
-     "u": "https://www.youtube.com/watch?v=yroZZl4GVUE",
+     "d": "2026-11-24",
+     "t": "Ethan Mollick on AI  Where Are We Now and Where Are We Headed",
+     "u": "https://www.youtube.com/watch?v=Fk6JATPdOls",
      "s": "yt",
-     "o": "David Lin "
+     "o": "Eric Topol"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "The Bittersweet Lesson of AI with Ethan Mollick",
+     "u": "https://www.youtube.com/watch?v=ZFyQkwF73ak",
+     "s": "yt",
+     "o": "Hoover Institution"
     },
     {
      "d": "2026-09-18",
@@ -2476,6 +2504,13 @@
      "o": "Scaling Theory"
     },
     {
+     "d": "2026-11-16",
+     "t": "Biggest Economic Disruption Ever: Why AI Revolution Has Barely Begun | Ethan Mollick",
+     "u": "https://www.youtube.com/watch?v=yroZZl4GVUE",
+     "s": "yt",
+     "o": "David Lin "
+    },
+    {
      "d": "2026-11-21",
      "t": "The AI Skills Everyone Needs but Nobody Is Teaching | Ethan Mollick",
      "u": "https://www.youtube.com/watch?v=ElBk0vw4kWM",
@@ -2488,13 +2523,6 @@
      "u": "https://www.youtube.com/watch?v=ziittX8xa-I",
      "s": "yt",
      "o": "Night Science Podcast"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "The Bittersweet Lesson of AI with Ethan Mollick",
-     "u": "https://www.youtube.com/watch?v=ZFyQkwF73ak",
-     "s": "yt",
-     "o": "Hoover Institution"
     },
     {
      "d": "2026-12-10",
@@ -2537,77 +2565,21 @@
      "u": "https://www.youtube.com/watch?v=Kx2p020WLjs",
      "s": "yt",
      "o": "I'd Rather Be Writing podcast"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Cointeligencia: vivir y trabajar con IA — Resumen · Ethan Mollick",
-     "u": "https://www.youtube.com/watch?v=kFED0jsMj1Q",
-     "s": "yt",
-     "o": "BibliotecaAbierta"
     }
    ]
   },
   {
    "n": "東浩紀",
    "ok": true,
-   "count": 15,
+   "count": 11,
    "dropped": {
-    "許可していないチャンネル": 10
+    "許可していないチャンネル": 14
    },
    "candidates": [
     {
-     "d": "2026-10-08",
-     "t": "止まらないサイバー攻撃、AI開発に減速論？／Kimi→Claudeに入力転送／ハエの脳でDOOM／ナビエ–ストークス論争／AWSデータ消失 ほか【東浩紀と桂大介の #リベテク 10月号】",
-     "u": "https://www.youtube.com/watch?v=IvsSC5G7GfM",
-     "s": "yt",
-     "o": "ゲンロン【公式】"
-    },
-    {
-     "d": "2026-09-17",
-     "t": "菊地成孔×東浩紀　炎上する政治、炎上しない音楽2 @SHIN_ON_GAK @hazuma #ゲンロン",
-     "u": "https://www.youtube.com/watch?v=ub_Y6Xrb13s",
-     "s": "yt",
-     "o": "ゲンロン【公式】"
-    },
-    {
-     "d": "2026-09-30",
-     "t": "米中接近！とりあえず入会しよう！──ゲンロンがお送りする年イチの無限雑談番組がまたまた襲来。いつ入会しても資格は1年、東浩紀の新刊ももらえる友の会17期が10月1日ついに始動！",
-     "u": "https://www.youtube.com/watch?v=M4VUQ3ESCVo",
-     "s": "yt",
-     "o": "ゲンロン【公式】"
-    },
-    {
-     "d": "2026-11-08",
-     "t": "東浩紀×植田将暉　雑談する力、リターンズ！ @hazuma @reRenaissancist #ゲンロン",
-     "u": "https://www.youtube.com/watch?v=D0QEWtVTZSg",
-     "s": "yt",
-     "o": "ゲンロン【公式】"
-    },
-    {
-     "d": "2026-07-14",
-     "t": "【突発生配信】東浩紀×黒岩里奈×村井弦",
-     "u": "https://www.youtube.com/watch?v=j7Hqu_veGDk",
-     "s": "yt",
-     "o": "文藝春秋PLUS 公式チャンネル"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "【4時間短縮版】さやわか × 大井昌和 × 濱田轟天 × 東浩紀　ひらめきの8年とは何だったのか！？ #ひらめきマンガ",
-     "u": "https://www.youtube.com/watch?v=M-PDIljs5UY",
-     "s": "yt",
-     "o": "ゲンロン【公式】"
-    },
-    {
-     "d": "2026-09-11",
-     "t": "東浩紀またまた無料雑談突発　Christopher Nolan The Odyssey すごかった！＆上田さんと喧嘩したので和解放送",
-     "u": "https://www.youtube.com/watch?v=8uPOukahwp0",
-     "s": "yt",
-     "o": "ゲンロン【公式】"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "呉座勇一×石橋直樹×東浩紀　こうして「国風」はつくられた──中世から日本を考える2 @1484_naoki @hazuma #ゲンロン",
-     "u": "https://www.youtube.com/watch?v=QkMuWi5XiDQ",
+     "d": "2026-11-29",
+     "t": "東浩紀無料ショート雑談──呉座勇一さんとの9時間／村上隆の何がすごい？／41歳と49歳の違い",
+     "u": "https://www.youtube.com/watch?v=Yhtjkt960ic",
      "s": "yt",
      "o": "ゲンロン【公式】"
     },
@@ -2619,9 +2591,44 @@
      "o": "ゲンロン【公式】"
     },
     {
-     "d": "2026-09-08",
-     "t": "東浩紀の恒例無料突発雑談配信 9月8日編",
-     "u": "https://www.youtube.com/watch?v=gmi-Plczlts",
+     "d": "2026-07-31",
+     "t": "【原稿完成記念】東浩紀、久しぶりの無料深夜突発",
+     "u": "https://www.youtube.com/watch?v=BmsDanwq1jI",
+     "s": "yt",
+     "o": "ゲンロン【公式】"
+    },
+    {
+     "d": "2026-10-23",
+     "t": "東浩紀がいま考えていること9──『ゲンロン19』刊行記念 @hazuma #ゲンロン",
+     "u": "https://www.youtube.com/watch?v=u01sUH1phdg",
+     "s": "yt",
+     "o": "ゲンロン【公式】"
+    },
+    {
+     "d": "2026-09-11",
+     "t": "東浩紀またまた無料雑談突発　Christopher Nolan The Odyssey すごかった！＆上田さんと喧嘩したので和解放送",
+     "u": "https://www.youtube.com/watch?v=8uPOukahwp0",
+     "s": "yt",
+     "o": "ゲンロン【公式】"
+    },
+    {
+     "d": "2026-08-23",
+     "t": "久しぶりの東浩紀単独無料雑談突発です",
+     "u": "https://www.youtube.com/watch?v=chPlZTRqcis",
+     "s": "yt",
+     "o": "ゲンロン【公式】"
+    },
+    {
+     "d": "2026-11-04",
+     "t": "GMOサイバー攻撃、謝罪会見にも批判／空飛ぶテスラ／声をAIで再現、声優たちが声明／バイナンス、約1兆円の暗号資産流出【東浩紀と桂大介の #リベテク 11月号】",
+     "u": "https://www.youtube.com/watch?v=kE6bkgEhX4M",
+     "s": "yt",
+     "o": "ゲンロン【公式】"
+    },
+    {
+     "d": "2026-09-30",
+     "t": "米中接近！とりあえず入会しよう！──ゲンロンがお送りする年イチの無限雑談番組がまたまた襲来。いつ入会しても資格は1年、東浩紀の新刊ももらえる友の会17期が10月1日ついに始動！",
+     "u": "https://www.youtube.com/watch?v=M4VUQ3ESCVo",
      "s": "yt",
      "o": "ゲンロン【公式】"
     },
@@ -2633,49 +2640,21 @@
      "o": "文藝春秋PLUS 公式チャンネル"
     },
     {
-     "d": "2026-09-23",
-     "t": "今野忍×石戸諭×東浩紀　政治の現場はどこにあるのか──新党、SNS、沖縄 @shinobukonno @satoruishido @hazuma #ゲンロン",
-     "u": "https://www.youtube.com/watch?v=hCd7ALpjE98",
-     "s": "yt",
-     "o": "ゲンロン【公式】"
-    },
-    {
-     "d": "2026-07-19",
-     "t": "【東浩紀×小泉悠】戦時下のウクライナへ…21世紀の戦争と平和を語る｜キーウは戦前と変わっていない？｜モスクワの残酷な平和｜ロシア空襲の真の狙い｜山田風太郎『戦中派不戦日記』を読む【前編】",
-     "u": "https://www.youtube.com/watch?v=ZKT-LlQ610E",
+     "d": "2026-07-14",
+     "t": "【突発生配信】東浩紀×黒岩里奈×村井弦",
+     "u": "https://www.youtube.com/watch?v=j7Hqu_veGDk",
      "s": "yt",
      "o": "文藝春秋PLUS 公式チャンネル"
     },
     {
-     "d": "2026-10-23",
-     "t": "東浩紀がいま考えていること9──『ゲンロン19』刊行記念 @hazuma #ゲンロン",
-     "u": "https://www.youtube.com/watch?v=u01sUH1phdg",
-     "s": "yt",
-     "o": "ゲンロン【公式】"
-    },
-    {
-     "d": "2026-11-04",
-     "t": "GMOサイバー攻撃、謝罪会見にも批判／空飛ぶテスラ／声をAIで再現、声優たちが声明／バイナンス、約1兆円の暗号資産流出【東浩紀と桂大介の #リベテク 11月号】",
-     "u": "https://www.youtube.com/watch?v=kE6bkgEhX4M",
+     "d": "2026-09-08",
+     "t": "東浩紀の恒例無料突発雑談配信 9月8日編",
+     "u": "https://www.youtube.com/watch?v=gmi-Plczlts",
      "s": "yt",
      "o": "ゲンロン【公式】"
     }
    ],
    "pending": [
-    {
-     "d": "2026-12-05",
-     "t": "【東浩紀雑談！！！】分断に対抗するには「社会を分厚くする」｜政治とエンタメ、メディアとの距離　ひろゆきを尊敬している【切り抜き】",
-     "u": "https://www.youtube.com/watch?v=GAmHFg5ubnM",
-     "s": "yt",
-     "o": "東浩紀・ゲンロン切り抜きダイジェスト"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "【東浩紀×桂大介】人文学は大学の外へ。東浩紀が死後もゲンロンを残したい理由｜村上春樹・学歴とルッキズム・文理融合【ゲンロン】【リベテク】【切り抜き】",
-     "u": "https://www.youtube.com/watch?v=JJbLluyc3jw",
-     "s": "yt",
-     "o": "東浩紀・ゲンロン切り抜きダイジェスト"
-    },
     {
      "d": "2026-12-15",
      "t": "【東浩紀】15年後、俺はもう死んでるかもしれない。50代になって変わった人生観【ゲンロン】【切り抜き】",
@@ -2684,16 +2663,23 @@
      "o": "東浩紀・ゲンロン切り抜きダイジェスト"
     },
     {
-     "d": "2026-11-14",
-     "t": "東浩紀が語る「哲学書の読み方・言論人とは」｜東浩紀 雑談ダイジェスト",
-     "u": "https://www.youtube.com/watch?v=jhIlgLwUUv8",
+     "d": "2026-12-18",
+     "t": "【東浩紀】僕の人生を変えたアニメ。宮崎駿と押井守、うる星やつらからCLANNADまで【ゲンロン切り抜き】",
+     "u": "https://www.youtube.com/watch?v=sE_3BWGtXJg",
      "s": "yt",
      "o": "東浩紀・ゲンロン切り抜きダイジェスト"
     },
     {
-     "d": "2026-11-17",
-     "t": "【東浩紀・雑談突発！！】今から免許を取る意味はある？｜廣松渉の思い出、ノーラン映画、戦争と平和、『CLANNAD』",
-     "u": "https://www.youtube.com/watch?v=58SBYqahvxs",
+     "d": "2026-12-08",
+     "t": "【東浩紀雑談！！！】なぜ人文系は停滞したのか？──AI時代にも変わらない、人間の悩み。言葉だけで世界はできていない【ゲンロン】【切り抜き】",
+     "u": "https://www.youtube.com/watch?v=LPJnLLs4-mM",
+     "s": "yt",
+     "o": "東浩紀・ゲンロン切り抜きダイジェスト"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "【東浩紀×桂大介】人文学は大学の外へ。東浩紀が死後もゲンロンを残したい理由｜村上春樹・学歴とルッキズム・文理融合【ゲンロン】【リベテク】【切り抜き】",
+     "u": "https://www.youtube.com/watch?v=JJbLluyc3jw",
      "s": "yt",
      "o": "東浩紀・ゲンロン切り抜きダイジェスト"
     },
@@ -2712,16 +2698,16 @@
      "o": "東浩紀・ゲンロン切り抜きダイジェスト"
     },
     {
-     "d": "2026-12-10",
-     "t": "【東浩紀】実は対面が苦手。「いつも二番手」で生きてきた――偏見・コンプレックス・作家との距離【ゲンロン切り抜き】",
-     "u": "https://www.youtube.com/watch?v=kQTrOij15qc",
+     "d": "2026-11-14",
+     "t": "東浩紀が語る「哲学書の読み方・言論人とは」｜東浩紀 雑談ダイジェスト",
+     "u": "https://www.youtube.com/watch?v=jhIlgLwUUv8",
      "s": "yt",
      "o": "東浩紀・ゲンロン切り抜きダイジェスト"
     },
     {
-     "d": "2026-12-04",
-     "t": "【東浩紀雑談】中国へ行ったよ。孔子一族と万世一系、道教と日本の宗教、哲学を学ぶということ、日本について考える。【ゲンロン】【切り抜き】",
-     "u": "https://www.youtube.com/watch?v=--gs7jsGi_M",
+     "d": "2026-12-16",
+     "t": "【東浩紀】AIが書いた文章は自分の作品か？｜もう「朝生」に出ない理由・フロイトとラカン・フランス思想とポリコレ【雑談】【ゲンロン】【切り抜き】",
+     "u": "https://www.youtube.com/watch?v=oTTCoYrOrNc",
      "s": "yt",
      "o": "東浩紀・ゲンロン切り抜きダイジェスト"
     },
@@ -2731,6 +2717,41 @@
      "u": "https://www.youtube.com/watch?v=AkEbv25yv3o",
      "s": "yt",
      "o": "THINKpod /シンクポッド"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "「あれ、マジでいい」呉座さん・石橋さんとの9時間の歴史イベントを語る【東浩紀】【ゲンロン】【切り抜き】",
+     "u": "https://www.youtube.com/watch?v=jGF9Qb6NpEE",
+     "s": "yt",
+     "o": "東浩紀・ゲンロン切り抜きダイジェスト"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "日本人の若さ信仰がヤバすぎる｜ハゲ・シワ・老いは恥なのか【ひろゆき×東浩紀】",
+     "u": "https://www.youtube.com/watch?v=0pSv4iBEU0w",
+     "s": "yt",
+     "o": "ひろゆきと有名人に質問ゼメ【切り抜き,hiroyuki,夜な夜な生配信!質問ゼメナール】"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "【東浩紀雑談】中国へ行ったよ。孔子一族と万世一系、道教と日本の宗教、哲学を学ぶということ、日本について考える。【ゲンロン】【切り抜き】",
+     "u": "https://www.youtube.com/watch?v=--gs7jsGi_M",
+     "s": "yt",
+     "o": "東浩紀・ゲンロン切り抜きダイジェスト"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "【東浩紀】実は対面が苦手。「いつも二番手」で生きてきた――偏見・コンプレックス・作家との距離【ゲンロン切り抜き】",
+     "u": "https://www.youtube.com/watch?v=kQTrOij15qc",
+     "s": "yt",
+     "o": "東浩紀・ゲンロン切り抜きダイジェスト"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "【GMO情報流出事件】一連の流れを業界人が忖度なしで解説します【東浩紀/切り抜き】",
+     "u": "https://www.youtube.com/watch?v=Zie8ywR1Lnc",
+     "s": "yt",
+     "o": "東浩紀が10倍わかりやすくなるゲンロンの切り抜き"
     }
    ]
   },
@@ -2836,7 +2857,7 @@
    "ok": false,
    "count": 0,
    "dropped": {
-    "題名に氏名が無い": 2,
+    "題名に氏名が無い": 1,
     "許可していないチャンネル": 1
    },
    "candidates": [],
@@ -2855,9 +2876,26 @@
    "ok": false,
    "count": 0,
    "dropped": {
-    "題名に氏名が無い": 8
+    "題名に氏名が無い": 8,
+    "許可していないチャンネル": 2
    },
-   "candidates": []
+   "candidates": [],
+   "pending": [
+    {
+     "d": "2026-12-21",
+     "t": "新しい学校のリーダーズとゴジラ-1.0に学ぶ｜日本の音楽・映画が世界で成功する理由と輸出戦略【植田浩史×中川悠介×柳川範之】",
+     "u": "https://www.youtube.com/watch?v=edQRqaL9gDI",
+     "s": "yt",
+     "o": "GLOBIS学び放題×知見録"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "新しい学校のリーダーズとゴジラ-1.0に学ぶ｜日本の音楽・映画が世界で成功する理由と輸出戦略【植田浩史×中川悠介×柳川範之】",
+     "u": "https://www.youtube.com/watch?v=MODAICFE49I",
+     "s": "yt",
+     "o": "G1 by GLOBIS 学び放題×知見録【Podcast】"
+    }
+   ]
   },
   {
    "n": "江間有沙",
@@ -5691,8 +5729,8 @@
   }
  ],
  "channels_allowed": 288,
- "generated_at": "2026-12-20T23:20:49Z",
+ "generated_at": "2026-12-22T02:02:41Z",
  "applied": true,
- "window_start": "2026-06-23T23:20:49Z",
+ "window_start": "2026-06-25T02:02:41Z",
  "carried": 50
 }
