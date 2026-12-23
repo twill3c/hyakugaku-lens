@@ -207,6 +207,12 @@
   ],
   "pub": [
    {
+    "d": "2026-12-21",
+    "t": "The Paradigm Shift in Biomedicine: Scientific Objections to Animal Models and the Ethical Case for AI-Based Alternatives",
+    "u": "https://doi.org/10.1007/s11948-026-00646-4",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-16",
     "t": "Animal-inclusive AI ethics in the LLM age",
     "u": "https://doi.org/10.1007/s43681-026-01583-5",
@@ -217,12 +223,6 @@
     "t": "It is time to heed Solomon Benatar’s call to disrupt the global research ethics paradigm",
     "u": "https://doi.org/10.7196/samj.2026.v116i6b.4040",
     "s": "paper"
-   },
-   {
-    "d": "2025-07-30",
-    "t": "Evaluation of Shrimp Welfare Interventions",
-    "u": "https://doi.org/10.1201/9781003559429-5",
-    "s": "book"
    }
   ],
   "yt": [
@@ -640,6 +640,12 @@
   ],
   "pub": [
    {
+    "d": "2026-12-18",
+    "t": "Normative Reasoning from Humans to Vision-Language Models",
+    "u": "https://doi.org/10.48550/arxiv.2612.30604",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-05",
     "t": "Moved by Reasons: An Adaptive Method to Measure Normative Competence",
     "u": "https://doi.org/10.48550/arxiv.2612.08465",
@@ -650,12 +656,6 @@
     "t": "Can LLMs Understand Human Rules?",
     "u": "https://doi.org/10.48550/arxiv.2611.30522",
     "s": "paper"
-   },
-   {
-    "d": "2026-10-30",
-    "t": "Lecture II: Communicative Justice and the Distribution of Attention",
-    "u": "https://doi.org/10.1093/9780197787977.003.0003",
-    "s": "book"
    }
   ],
   "yt": []
@@ -849,6 +849,12 @@
   ],
   "pub": [
    {
+    "d": "2026-11-01",
+    "t": "Kant Machine:Critical Philosophy after AI",
+    "u": "https://openalex.org/W7252531962",
+    "s": "book"
+   },
+   {
     "d": "2026-09-01",
     "t": "ChatGPT, или Эсхатология машин",
     "u": "https://openalex.org/W7252507852",
@@ -859,12 +865,6 @@
     "t": "Lyotard and the 21st Century",
     "u": "https://doi.org/10.54195/technophany.28330",
     "s": "paper"
-   },
-   {
-    "d": "2026-08-01",
-    "t": "Post-Europe",
-    "u": "https://openalex.org/W7204396001",
-    "s": "book"
    }
   ],
   "yt": [
@@ -997,9 +997,9 @@
     "s": "book"
    },
    {
-    "d": "2026-01-09",
-    "t": "Introduction: Dutch Treats and Other Strangers",
-    "u": "https://doi.org/10.4324/9781003737254-1",
+    "d": "2026-01-01",
+    "t": "Posthuman Humanities: Life beyond Theory",
+    "u": "https://doi.org/10.5040/9781839026607.ch-21",
     "s": "book"
    }
   ],
@@ -1063,6 +1063,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-21",
+    "t": "Foreword: Wonder, Gratitude, and the Reciprocal Inductions of Science and Religion",
+    "u": "https://doi.org/10.1515/9781531515690-001",
+    "s": "book"
+   },
+   {
     "d": "2026-12-14",
     "t": "O Inconsciente Infamiliar: entrevista com Donna Haraway por Thyrza Goodeve",
     "u": "https://doi.org/10.5007/2175-8034.2026.e114503",
@@ -1073,12 +1079,6 @@
     "t": "Situated Knowledges",
     "u": "https://doi.org/10.4324/9781003407027-48",
     "s": "book"
-   },
-   {
-    "d": "2026-02-16",
-    "t": "Gender",
-    "u": "https://doi.org/10.1163/9789004754966_019",
-    "s": "paper"
    }
   ],
   "yt": [
@@ -1469,22 +1469,22 @@
   ],
   "pub": [
    {
-    "d": "2024-10-17",
-    "t": "Public Goods and Market Failures: A Critical Examination",
-    "u": "https://doi.org/10.4324/9781003576570",
-    "s": "book"
-   },
-   {
-    "d": "2024-10-17",
-    "t": "Public Goods and Externalities: Old and New Perspectives",
-    "u": "https://doi.org/10.4324/9781003576570-1",
-    "s": "book"
-   },
-   {
     "d": "2023-12-26",
     "t": "Censorship of U.S. movies in China",
     "u": "https://doi.org/10.1007/s10824-023-09498-3",
     "s": "paper"
+   },
+   {
+    "d": "2023-12-20",
+    "t": "Policiando a natureza",
+    "u": "https://doi.org/10.14393/reprim-v7n13a2022-65601",
+    "s": "paper"
+   },
+   {
+    "d": "2023-11-11",
+    "t": "Conversations with Tyler: Karl Ove Knausgård on Literary Freedom",
+    "u": "https://doi.org/10.2307/jj.8501589.22",
+    "s": "book"
    }
   ],
   "yt": [
@@ -2320,10 +2320,10 @@
     "s": "paper"
    },
    {
-    "d": "2026-01-05",
-    "t": "Social Media and the Decision to Participate in Political Protest",
-    "u": "https://doi.org/10.4324/9781003763666-15",
-    "s": "book"
+    "d": "2024-12-10",
+    "t": "Gender differences in computing interest: the role of social constructs in early paths",
+    "u": "https://doi.org/10.1080/08993408.2024.2433354",
+    "s": "paper"
    }
   ],
   "yt": [
@@ -3128,6 +3128,12 @@
   ],
   "pub": [
    {
+    "d": "2026-12-21",
+    "t": "Artifical general intelligence is coming: taming it will require democratic reforms",
+    "u": "https://doi.org/10.1038/d41586-026-04045-4",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-03",
     "t": "Unmet desire for science in policy",
     "u": "https://doi.org/10.1126/science.aen8880",
@@ -3137,12 +3143,6 @@
     "d": "2026-01-01",
     "t": "The US dollar system as a source of international disorder",
     "u": "https://doi.org/10.5871/global-disorder/9780856727146",
-    "s": "paper"
-   },
-   {
-    "d": "2025-06-17",
-    "t": "AI as Governance",
-    "u": "https://doi.org/10.1146/annurev-polisci-040723-013245",
     "s": "paper"
    }
   ],
@@ -3186,10 +3186,10 @@
     "s": "paper"
    },
    {
-    "d": "2025-12-04",
-    "t": "6 The Framers",
-    "u": "https://doi.org/10.1515/9780691277998-008",
-    "s": "book"
+    "d": "2025-10-22",
+    "t": "International Al Safety Report: First Key Update Capabilities and Risk Implications",
+    "u": "https://doi.org/10.70777/si.v2i6.16253",
+    "s": "paper"
    }
   ],
   "yt": [
@@ -3455,6 +3455,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-21",
+    "t": "Costly curiosity: Children and adults resolve explore–exploit conflicts differently",
+    "u": "https://doi.org/10.1073/pnas.2521804123",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-07",
     "t": "Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions",
     "u": "https://doi.org/10.48550/arxiv.2612.10187",
@@ -3465,12 +3471,6 @@
     "t": "Investigating the validity of picture-based assessments across cultures and contexts: Evidence from young children in Kenya and the United States.",
     "u": "https://doi.org/10.1037/dev0002050",
     "s": "paper"
-   },
-   {
-    "d": "2026-11-19",
-    "t": "Childhood Consciousness and Numinous Experience",
-    "u": "https://doi.org/10.1093/oxfordhb/9780192844064.013.7",
-    "s": "book"
    }
   ],
   "yt": [
