@@ -1450,6 +1450,12 @@
   "own": [
    {
     "d": "2026-12-23",
+    "t": "Australia fact of the day",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-23",
     "t": "Matt Clifford on where the food is good and why",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why",
     "s": "blog"
@@ -1458,12 +1464,6 @@
     "d": "2026-12-23",
     "t": "Clint Eastwood, RIP",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-rip",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "A Theory of Complexity Aversion",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
     "s": "blog"
    }
   ],
