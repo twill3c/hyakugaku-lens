@@ -1449,21 +1449,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-23",
+    "t": "Matt Clifford on where the food is good and why",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-23",
+    "t": "Clint Eastwood, RIP",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-rip",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-22",
     "t": "A Theory of Complexity Aversion",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "Tuesday assorted links",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "The Rise of Non-Employment Among Prime-Aged Men",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men",
     "s": "blog"
    }
   ],
@@ -3233,6 +3233,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-23",
+    "t": "The Great Essays Course 1: Michel de Montaigne, ‘An Apology for Raymond Sebond’",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-20",
     "t": "The Hidden History of Conspiracy Theory: Yankees & Cowboys",
     "u": "https://www.ppfideas.com/",
@@ -3241,12 +3247,6 @@
    {
     "d": "2026-12-16",
     "t": "The Hidden History of Conspiracy Theory: The Protocols & the Nazis",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-13",
-    "t": "The Hidden History of Conspiracy Theory: Machiavelli & Savonarola",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
