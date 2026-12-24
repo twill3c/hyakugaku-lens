@@ -347,10 +347,10 @@
     "s": "paper"
    },
    {
-    "d": "2026-01-01",
-    "t": "Artificial suffering: an argument for a global moratorium on synthetic phenomenology (Reprint)",
-    "u": "https://doi.org/10.14279/depositonce-26150",
-    "s": "book"
+    "d": "2026-06-28",
+    "t": "Replik",
+    "u": "https://doi.org/10.35070/ztp.v148i1.4325",
+    "s": "paper"
    }
   ],
   "yt": [
@@ -1685,22 +1685,22 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-03-01",
+    "t": "AI in Science",
+    "u": "https://doi.org/10.3386/w34953",
+    "s": "paper"
+   },
+   {
+    "d": "2026-01-01",
+    "t": "Enhancing Worker Productivity Without Automating Tasks: A Different Approach to AI and the Task-Based Model",
+    "u": "https://doi.org/10.3386/w34781",
+    "s": "paper"
+   },
+   {
     "d": "2026-01-01",
     "t": "The Economics of Transformative AI",
     "u": "https://doi.org/10.7208/chicago/9780226854090.001.0001",
     "s": "book"
-   },
-   {
-    "d": "2025-10-01",
-    "t": "Genius on Demand: The Value of Transformative Artificial Intelligence",
-    "u": "https://doi.org/10.3386/w34316",
-    "s": "paper"
-   },
-   {
-    "d": "2025-08-25",
-    "t": "The Economics of Artificial Intelligence: A Conversation with Ajay Agrawal",
-    "u": "https://doi.org/10.1080/08956308.2025.2532316",
-    "s": "paper"
    }
   ],
   "yt": [
@@ -2397,6 +2397,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-04-13",
+    "t": "The Augmented Undercommons: A Framework for Liberatory HCI Research within Ethically Compromised Institutions",
+    "u": "https://doi.org/10.1145/3772318.3791108",
+    "s": "paper"
+   },
+   {
     "d": "2026-04-01",
     "t": "“Be Careful With Each Other,” and Other Lessons for Liberation",
     "u": "https://doi.org/10.4324/9781003615651-33",
@@ -2407,12 +2413,6 @@
     "t": "Imagining, Critiquing, and Doing: An Interview with Ruha Benjamin",
     "u": "https://doi.org/10.60923/issn.2038-3460/23219",
     "s": "paper"
-   },
-   {
-    "d": "2022-08-18",
-    "t": "Automating Racial Alibis: Rethinking Race, Technology, and the Law",
-    "u": "https://doi.org/10.1093/oxfordhb/9780190947385.013.43",
-    "s": "book"
    }
   ],
   "yt": []
@@ -2581,9 +2581,9 @@
     "s": "paper"
    },
    {
-    "d": "2026-01-02",
-    "t": "The Power of Inevitability: How OpenAI Configures the Future",
-    "u": "https://doi.org/10.5210/spir.v2024i0.15266",
+    "d": "2026-04-01",
+    "t": "Social Media Is Now Parasocial Media",
+    "u": "https://doi.org/10.1177/20563051261437487",
     "s": "paper"
    }
   ],
@@ -2987,15 +2987,15 @@
   "own": [],
   "pub": [
    {
-    "d": "2026-08-19",
-    "t": "Poland and Our Geopolitical Moment",
-    "u": "https://doi.org/10.14746/pp.2026.31.2.2",
+    "d": "2026-12-01",
+    "t": "Misinformation on Social Media and Its Implications for Democratic Societies",
+    "u": "https://doi.org/10.65521/joe.v2i01.168",
     "s": "paper"
    },
    {
-    "d": "2026-06-26",
-    "t": "Misinformation on Social Media and Its Implications for Democratic Societies",
-    "u": "https://doi.org/10.65521/jah.v4i03.17",
+    "d": "2026-08-19",
+    "t": "Poland and Our Geopolitical Moment",
+    "u": "https://doi.org/10.14746/pp.2026.31.2.2",
     "s": "paper"
    },
    {
@@ -3129,7 +3129,7 @@
   "pub": [
    {
     "d": "2026-12-21",
-    "t": "Artifical general intelligence is coming: taming it will require democratic reforms",
+    "t": "Artificial general intelligence is coming: taming it will require democratic reforms",
     "u": "https://doi.org/10.1038/d41586-026-04045-4",
     "s": "paper"
    },
@@ -4263,6 +4263,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-22",
+    "t": "Collaborative fusion: multi-operator control of a robotic avatar for remote physical work – a field study involving operators with severe physical disabilities",
+    "u": "https://doi.org/10.1080/01691864.2026.2776747",
+    "s": "paper"
+   },
+   {
     "d": "2026-09-23",
     "t": "Keeping Societies in the Loop: Citizen Dialogues on Facial Processing Technologies in Bolivia, India, Nigeria, Japan, and Germany",
     "u": "https://doi.org/10.1145/3816960",
@@ -4273,12 +4279,6 @@
     "t": "Questions, Not Answers: A Layered Framework for Public Engagement with Avatar Robots",
     "u": "https://doi.org/10.1007/978-3-032-30041-6_16",
     "s": "paper"
-   },
-   {
-    "d": "2026-06-09",
-    "t": "Japan's Hiroshima AI Process: a third way in global AI governance",
-    "u": "https://doi.org/10.4337/9781035338580.00021",
-    "s": "book"
    }
   ],
   "yt": []
