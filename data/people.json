@@ -227,6 +227,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-24",
+    "t": "RE-RELEASE: the hidden dimensions of consciousness with MICHAEL POLLAN",
+    "u": "https://shows.acast.com/lives-well-lived/episodes/re-release-michael-pollan",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-10",
     "t": "the ethics of animal welfare with JOHN WEBSTER",
     "u": "https://shows.acast.com/lives-well-lived/episodes/the-ethics-of-animal-welfare-with-john-webster",
@@ -236,12 +242,6 @@
     "d": "2026-11-26",
     "t": "Mind Games! the stories that challenge everything with DAVID EDMONDS",
     "u": "https://shows.acast.com/lives-well-lived/episodes/can-philosophy-teach-us-how-to-live-with-david-edmonds",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-11-19",
-    "t": "RE-RELEASE: THOMAS NAGEL on the limits of understanding",
-    "u": "https://shows.acast.com/lives-well-lived/episodes/re-release-thomas-nagel-on-the-limits-of-understanding",
     "s": "podcast"
    }
   ]
@@ -1449,6 +1449,12 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-24",
+    "t": "Conduct in U.S. Labor Markets",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-23",
     "t": "The market is pricing AI for drug discovery",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery",
@@ -1458,12 +1464,6 @@
     "d": "2026-12-23",
     "t": "Wednesday assorted links",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-23",
-    "t": "Australia fact of the day",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4",
     "s": "blog"
    }
   ],
@@ -3233,6 +3233,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-24",
+    "t": "The Great Essays Course 2: David Hume, ‘Of Public Credit’",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-23",
     "t": "The Great Essays Course 1: Michel de Montaigne, ‘An Apology for Raymond Sebond’",
     "u": "https://www.ppfideas.com/",
@@ -3241,12 +3247,6 @@
    {
     "d": "2026-12-20",
     "t": "The Hidden History of Conspiracy Theory: Yankees & Cowboys",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-16",
-    "t": "The Hidden History of Conspiracy Theory: The Protocols & the Nazis",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
@@ -3500,21 +3500,21 @@
   "bio": "深層学習だけでは頑健な知能に到達しないと2012年から主張し続ける認知科学者。『Rebooting AI』でニューロシンボリックな路線を説き、幻覚・推論の脆さ・スケーリングの限界を具体的な失敗例で示す。米上院公聴会でサム・アルトマンと並んで証言し、Substack で最も精力的に発信するAI批評家のひとり。",
   "own": [
    {
+    "d": "2026-12-22",
+    "t": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+    "u": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+    "s": "substack"
+   },
+   {
+    "d": "2026-12-22",
+    "t": "How bad might things get?",
+    "u": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+    "s": "substack"
+   },
+   {
     "d": "2026-12-21",
     "t": "Pay me nine figures and nobody gets hurt",
     "u": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
-    "s": "substack"
-   },
-   {
-    "d": "2026-12-20",
-    "t": "Nine predictions for 2027 from a generative AI realist",
-    "u": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
-    "s": "substack"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
-    "u": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
     "s": "substack"
    }
   ],

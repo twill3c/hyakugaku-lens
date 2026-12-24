@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T23:12:33Z",
- "ok": 26,
- "fail": 26,
+ "generated_at": "2026-12-24T06:21:59Z",
+ "ok": 28,
+ "fail": 24,
  "sources": [
   {
    "n": "アリソン・ゴプニック",
@@ -29,16 +29,16 @@
    "n": "アンドリュー・マカフィー",
    "s": "substack",
    "feed": "https://geekway.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "n": "イアン・ゴールディン",
    "s": "blog",
    "feed": "https://iangoldin.org/feed/",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   {
    "n": "イアン・ゴールディン",
@@ -101,9 +101,8 @@
    "n": "ゲアリー・マーカス",
    "s": "substack",
    "feed": "https://garymarcus.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "n": "サフィヤ・ノーブル",
@@ -208,9 +207,11 @@
    "n": "セス・ラザー",
    "s": "substack",
    "feed": "https://philosophyofcomputing.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 2,
+   "dropped": {
+    "著者条件に一致せず": 18
+   }
   },
   {
    "n": "タイラー・コーエン",
@@ -282,7 +283,7 @@
    "s": "podcast",
    "feed": "https://feeds.megaphone.fm/ARML2708405200",
    "ok": true,
-   "count": 369
+   "count": 370
   },
   {
    "n": "ニック・クドリー",
@@ -311,15 +312,17 @@
    "s": "podcast",
    "feed": "https://feeds.acast.com/public/shows/6628460c6b51e80012b834c2",
    "ok": true,
-   "count": 98
+   "count": 99
   },
   {
    "n": "ピーター・シンガー",
    "s": "substack",
    "feed": "https://boldreasoningwithpetersinger.substack.com/feed",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 10,
+   "dropped": {
+    "著者条件に一致せず": 10
+   }
   },
   {
    "n": "フランシス・フクヤマ",
@@ -336,9 +339,8 @@
    "n": "フランシス・フクヤマ",
    "s": "podcast",
    "feed": "https://api.substack.com/feed/podcast/61579/s/137248.rss",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 23
   },
   {
    "n": "ヘンリー・ファレル",
@@ -401,8 +403,9 @@
    "n": "ユク・ホイ",
    "s": "blog",
    "feed": "https://digitalmilieu.net/feed/",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "n": "ユク・ホイ",
@@ -419,8 +422,9 @@
    "n": "ユヴァル・ノア・ハラリ",
    "s": "blog",
    "feed": "https://www.ynharari.com/feed/",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "n": "リチャード・ボールドウィン",
