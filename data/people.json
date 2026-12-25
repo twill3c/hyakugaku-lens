@@ -1449,6 +1449,12 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-25",
+    "t": "Merry Christmas!",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-24",
     "t": "Thursday assorted links",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
@@ -1458,12 +1464,6 @@
     "d": "2026-12-24",
     "t": "Economic Development and the Production of Eminent Individuals",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-24",
-    "t": "Conduct in U.S. Labor Markets",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets",
     "s": "blog"
    }
   ],
@@ -3233,6 +3233,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-25",
+    "t": "The Great Essays Course 3: Henry David Thoreau, ‘Civil Disobedience’",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-24",
     "t": "The Great Essays Course 2: David Hume, ‘Of Public Credit’",
     "u": "https://www.ppfideas.com/",
@@ -3241,12 +3247,6 @@
    {
     "d": "2026-12-23",
     "t": "The Great Essays Course 1: Michel de Montaigne, ‘An Apology for Raymond Sebond’",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-20",
-    "t": "The Hidden History of Conspiracy Theory: Yankees & Cowboys",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
