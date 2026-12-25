@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:50:13Z",
+ "generated_at": "2026-12-25T01:43:57Z",
  "declared": 99,
  "verified": 91,
  "unreachable": 0,
@@ -2961,7 +2961,7 @@
     {
      "id": "A5074481124",
      "display_name": "Richard E. Baldwin",
-     "works_count": 646,
+     "works_count": 532,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -2972,6 +2972,14 @@
      "works_count": 109,
      "inst_hit": [],
      "domain_ok": false,
+     "ok": false
+    },
+    {
+     "id": "A5113838514",
+     "display_name": "Robert Baldwin",
+     "works_count": 54,
+     "inst_hit": [],
+     "domain_ok": true,
      "ok": false
     },
     {
@@ -2994,14 +3002,6 @@
      "id": "A5060597899",
      "display_name": "Richard Hauxwell‐Baldwin",
      "works_count": 13,
-     "inst_hit": [],
-     "domain_ok": true,
-     "ok": false
-    },
-    {
-     "id": "A5113838514",
-     "display_name": "Robert Baldwin",
-     "works_count": 24,
      "inst_hit": [],
      "domain_ok": true,
      "ok": false
@@ -6879,7 +6879,7 @@
     {
      "id": "A5037194368",
      "display_name": "Amy Webb Girard",
-     "works_count": 161,
+     "works_count": 150,
      "inst_hit": [],
      "domain_ok": false,
      "ok": false

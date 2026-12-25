@@ -888,22 +888,22 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-11-18",
+    "t": "“To Feel Everything in Every Way”: AI and Ethical Intelligence",
+    "u": "https://doi.org/10.1007/978-3-658-51527-0_7",
+    "s": "book"
+   },
+   {
     "d": "2026-09-08",
     "t": "891 Why the World Still Does Not Exist",
     "u": "https://doi.org/10.1515/9783112257432-002",
     "s": "book"
    },
    {
-    "d": "2026-05-05",
-    "t": "Default-mode network activity is retained in the isolated hemisphere of people after hemispherotomy",
-    "u": "https://doi.org/10.1093/braincomms/fcag211",
-    "s": "paper"
-   },
-   {
-    "d": "2026-01-01",
-    "t": "Réflexions sur l’ontologie dans Émergences de Maurizio Ferraris",
-    "u": "https://doi.org/10.4000/16jh6",
-    "s": "paper"
+    "d": "2026-06-06",
+    "t": "Series Preface",
+    "u": "https://doi.org/10.14361/9783839438831-007",
+    "s": "book"
    }
   ],
   "yt": [
@@ -1646,6 +1646,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-01",
+    "t": "In Heels and Backwards: The Economic Cost of Women Doing More for Less",
+    "u": "https://doi.org/10.3386/w36123",
+    "s": "paper"
+   },
+   {
     "d": "2026-09-01",
     "t": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
     "u": "https://doi.org/10.3386/w35720",
@@ -1655,12 +1661,6 @@
     "d": "2026-07-01",
     "t": "Baby Busts and Growth Booms: Demographic Change and the Macroeconomy",
     "u": "https://doi.org/10.3386/w35401",
-    "s": "paper"
-   },
-   {
-    "d": "2026-05-29",
-    "t": "Kasy, Maximilian. The Means of Prediction: How AI Really Works (and Who Benefits)",
-    "u": "https://doi.org/10.1257/jel.64.2.698.r8",
     "s": "paper"
    }
   ],
@@ -3850,12 +3850,6 @@
     "d": "2025-08-01",
     "t": "Decision-making preferences for intuition, deliberation, friends or crowds in independent and interdependent societies",
     "u": "https://doi.org/10.1098/rspb.2025.1355",
-    "s": "paper"
-   },
-   {
-    "d": "2007-06-15",
-    "t": "Transcriptome Profiling of Lotus japonicus Roots During Arbuscular Mycorrhiza Development and Comparison with that of Nodulation",
-    "u": "https://doi.org/10.1093/dnares/dsm014",
     "s": "paper"
    },
    {
