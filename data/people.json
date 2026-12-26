@@ -1449,21 +1449,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-26",
+    "t": "Year-end CWT retrospective led by the excellent Jeff Holmes",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&utm_medium=rss&utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-26",
+    "t": "My Anglican church music podcast with Rick Rubin",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html?utm_source=rss&utm_medium=rss&utm_campaign=my-anglican-church-music-podcast-with-rick-rubin",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-25",
     "t": "Christmas assorted links",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-25",
-    "t": "Honolulu notes",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-25",
-    "t": "Merry Christmas!",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18",
     "s": "blog"
    }
   ],
@@ -3233,6 +3233,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-26",
+    "t": "The Great Essays Course 4: Virginia Woolf, ‘A Room of One’s Own’",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-25",
     "t": "The Great Essays Course 3: Henry David Thoreau, ‘Civil Disobedience’",
     "u": "https://www.ppfideas.com/",
@@ -3241,12 +3247,6 @@
    {
     "d": "2026-12-24",
     "t": "The Great Essays Course 2: David Hume, ‘Of Public Credit’",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-23",
-    "t": "The Great Essays Course 1: Michel de Montaigne, ‘An Apology for Raymond Sebond’",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
