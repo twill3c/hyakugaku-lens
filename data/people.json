@@ -888,6 +888,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2027-01-01",
+    "t": "Wert und Mensch Gespräche über das Gute in Politik, Wirtschaft und Gesellschaft",
+    "u": "https://openalex.org/W7254404969",
+    "s": "paper"
+   },
+   {
     "d": "2026-11-18",
     "t": "“To Feel Everything in Every Way”: AI and Ethical Intelligence",
     "u": "https://doi.org/10.1007/978-3-658-51527-0_7",
@@ -897,12 +903,6 @@
     "d": "2026-09-08",
     "t": "891 Why the World Still Does Not Exist",
     "u": "https://doi.org/10.1515/9783112257432-002",
-    "s": "book"
-   },
-   {
-    "d": "2026-06-06",
-    "t": "Series Preface",
-    "u": "https://doi.org/10.14361/9783839438831-007",
     "s": "book"
    }
   ],
@@ -985,6 +985,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-24",
+    "t": "Evidence-based elements of a political economy of One Health for zoonoses control",
+    "u": "https://doi.org/10.1079/cabionehealth.2027.0004",
+    "s": "paper"
+   },
+   {
     "d": "2026-10-01",
     "t": "Affirming Political Joy. An Interview with Rosi Braidotti",
     "u": "https://doi.org/10.36253/rifp-4464",
@@ -994,12 +1000,6 @@
     "d": "2026-08-14",
     "t": "Posthuman Feminism",
     "u": "https://doi.org/10.4324/9781003783862-3",
-    "s": "book"
-   },
-   {
-    "d": "2026-01-01",
-    "t": "Posthuman Humanities: Life beyond Theory",
-    "u": "https://doi.org/10.5040/9781839026607.ch-21",
     "s": "book"
    }
   ],
@@ -2806,6 +2806,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-24",
+    "t": "Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention",
+    "u": "https://doi.org/10.5281/zenodo.25596816",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-11",
     "t": "Zum Entwurf der Hochschulstrategie 2040",
     "u": "https://doi.org/10.5281/zenodo.25246411",
@@ -2815,12 +2821,6 @@
     "d": "2026-10-02",
     "t": "AI Agenda Austria: Impulse für Gesellschaft, Wirtschaft und Staat",
     "u": "https://doi.org/10.5281/zenodo.22643255",
-    "s": "paper"
-   },
-   {
-    "d": "2026-08-30",
-    "t": "Large-Scale Qualitative Research with AI: Infrastructure, Management and Operation of the Socioscope Data Pipeline",
-    "u": "https://doi.org/10.48550/arxiv.2608.29751",
     "s": "paper"
    }
   ],
@@ -3455,6 +3455,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-23",
+    "t": "Human Preferences of Sycophantic Behavior in Language Models",
+    "u": "https://openalex.org/W7254366488",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-21",
     "t": "Costly curiosity: Children and adults resolve explore–exploit conflicts differently",
     "u": "https://doi.org/10.1073/pnas.2521804123",
@@ -3464,12 +3470,6 @@
     "d": "2026-12-07",
     "t": "Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions",
     "u": "https://doi.org/10.48550/arxiv.2612.10187",
-    "s": "paper"
-   },
-   {
-    "d": "2026-12-01",
-    "t": "Investigating the validity of picture-based assessments across cultures and contexts: Evidence from young children in Kenya and the United States.",
-    "u": "https://doi.org/10.1037/dev0002050",
     "s": "paper"
    }
   ],
