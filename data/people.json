@@ -82,7 +82,7 @@
   ],
   "pub": [
    {
-    "d": "2026-12-01",
+    "d": "2026-12-09",
     "t": "Towards Portable Specification of the Agent Harness",
     "u": "https://doi.org/10.1007/s13347-026-01248-5",
     "s": "paper"
@@ -478,7 +478,7 @@
     "s": "paper"
    },
    {
-    "d": "2026-01-01",
+    "d": "2026-01-29",
     "t": "A systematic review of the scope and impact of rural primary healthcare innovations using digital health technology",
     "u": "https://doi.org/10.1136/bmjopen-2024-097874",
     "s": "paper"
@@ -2314,7 +2314,7 @@
     "s": "paper"
    },
    {
-    "d": "2026-02-01",
+    "d": "2026-02-12",
     "t": "Unequal Pathways: Family Background and Youth Computing Aspirations",
     "u": "https://doi.org/10.1177/23780231261415954",
     "s": "paper"
@@ -2575,15 +2575,15 @@
     "s": "paper"
    },
    {
-    "d": "2026-04-13",
-    "t": "The State’s Politics of “Fake Data”",
-    "u": "https://doi.org/10.1145/3772318.3790583",
+    "d": "2026-04-16",
+    "t": "Social Media Is Now Parasocial Media",
+    "u": "https://doi.org/10.1177/20563051261437487",
     "s": "paper"
    },
    {
-    "d": "2026-04-01",
-    "t": "Social Media Is Now Parasocial Media",
-    "u": "https://doi.org/10.1177/20563051261437487",
+    "d": "2026-04-13",
+    "t": "The State’s Politics of “Fake Data”",
+    "u": "https://doi.org/10.1145/3772318.3790583",
     "s": "paper"
    }
   ],
@@ -2734,7 +2734,7 @@
     "s": "paper"
    },
    {
-    "d": "2026-06-01",
+    "d": "2026-06-30",
     "t": "Basic research, lethal effects: Military artificial intelligence research funding as enlistment",
     "u": "https://doi.org/10.1177/20539517261458301",
     "s": "paper"
@@ -3364,7 +3364,7 @@
     "s": "paper"
    },
    {
-    "d": "2026-10-01",
+    "d": "2026-10-25",
     "t": "Do Experts Agree About Misinformation? Evidence From Three Annual Surveys",
     "u": "https://doi.org/10.1177/20563051261495196",
     "s": "paper"
@@ -3457,7 +3457,7 @@
    {
     "d": "2026-12-23",
     "t": "Human Preferences of Sycophantic Behavior in Language Models",
-    "u": "https://openalex.org/W7254366488",
+    "u": "https://doi.org/10.48550/arxiv.2612.39894",
     "s": "paper"
    },
    {
@@ -3847,7 +3847,7 @@
   "own": [],
   "pub": [
    {
-    "d": "2025-08-01",
+    "d": "2025-08-13",
     "t": "Decision-making preferences for intuition, deliberation, friends or crowds in independent and interdependent societies",
     "u": "https://doi.org/10.1098/rspb.2025.1355",
     "s": "paper"
@@ -3982,6 +3982,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-25",
+    "t": "Beyond Support: Risk, Ethical, and Governance Evaluations of Solar Geoengineering Across Five National Online Samples",
+    "u": "https://doi.org/10.21203/rs.3.rs-12239562/v1",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-01",
     "t": "Twenty years of ethical, social and policy integration in biomimicry for urban governance",
     "u": "https://doi.org/10.1007/s44327-026-00435-5",
@@ -3991,12 +3997,6 @@
     "d": "2024-01-01",
     "t": "Psychological safety is necessary!",
     "u": "https://doi.org/10.3327/jaesjb.66.6_310",
-    "s": "paper"
-   },
-   {
-    "d": "2021-07-12",
-    "t": "Research Ethics as Decision Making Assistance -- The Principles and Ethical Analysis of AoIR Internet Research Ethics Guideline",
-    "u": "https://openalex.org/W3202220108",
     "s": "paper"
    }
   ],
