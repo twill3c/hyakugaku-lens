@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:36:33Z",
+ "generated_at": "2026-12-27T22:27:04Z",
  "ok": 26,
  "fail": 26,
  "sources": [
@@ -217,9 +217,9 @@
    "s": "blog",
    "feed": "https://marginalrevolution.com/feed",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "dropped": {
-    "著者条件に一致せず": 4
+    "著者条件に一致せず": 3
    }
   },
   {
