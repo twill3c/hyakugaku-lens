@@ -1449,21 +1449,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-27",
+    "t": "Kauai notes",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-27",
+    "t": "It is the humans who need greater alignment",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-26",
     "t": "Saturday assorted links",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-26",
-    "t": "Why Are We Conscious?",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-26",
-    "t": "Hey AIs!",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais",
     "s": "blog"
    }
   ],
@@ -3233,6 +3233,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-27",
+    "t": "The Great Essays Course 5: George Orwell, ‘The Lion and the Unicorn’",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-26",
     "t": "The Great Essays Course 4: Virginia Woolf, ‘A Room of One’s Own’",
     "u": "https://www.ppfideas.com/",
@@ -3241,12 +3247,6 @@
    {
     "d": "2026-12-25",
     "t": "The Great Essays Course 3: Henry David Thoreau, ‘Civil Disobedience’",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-24",
-    "t": "The Great Essays Course 2: David Hume, ‘Of Public Credit’",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:58:21Z",
+ "generated_at": "2026-12-27T13:36:33Z",
  "ok": 26,
  "fail": 26,
  "sources": [
@@ -217,9 +217,9 @@
    "s": "blog",
    "feed": "https://marginalrevolution.com/feed",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "dropped": {
-    "著者条件に一致せず": 2
+    "著者条件に一致せず": 4
    }
   },
   {
@@ -285,7 +285,7 @@
    "s": "podcast",
    "feed": "https://feeds.megaphone.fm/ARML2708405200",
    "ok": true,
-   "count": 372
+   "count": 373
   },
   {
    "n": "ニック・クドリー",
