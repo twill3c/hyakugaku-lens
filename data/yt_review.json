@@ -1,6 +1,6 @@
 {
  "bucket": 1,
- "ok": 21,
+ "ok": 20,
  "attempted": 50,
  "people": [
   {
@@ -20,13 +20,6 @@
      "o": "ORBITS - Luciano Floridi"
     },
     {
-     "d": "2026-11-23",
-     "t": "Qual è il rapporto tra ETICA e LEGGE? | FILOSOFIA con Luciano Floridi",
-     "u": "https://www.youtube.com/watch?v=mRelE9cWGVk",
-     "s": "yt",
-     "o": "ORBITS - Luciano Floridi"
-    },
-    {
      "d": "2026-10-19",
      "t": "Il futuro della scrittura con l'AI | FILOSOFIA con Luciano Floridi",
      "u": "https://www.youtube.com/watch?v=rpUrDx35AcQ",
@@ -34,9 +27,9 @@
      "o": "ORBITS - Luciano Floridi"
     },
     {
-     "d": "2026-09-28",
-     "t": "Non esiste AI senza CAPITALE SEMANTICO | FILOSOFIA con Luciano Floridi",
-     "u": "https://www.youtube.com/watch?v=zdv9JLouC64",
+     "d": "2026-11-23",
+     "t": "Qual è il rapporto tra ETICA e LEGGE? | FILOSOFIA con Luciano Floridi",
+     "u": "https://www.youtube.com/watch?v=mRelE9cWGVk",
      "s": "yt",
      "o": "ORBITS - Luciano Floridi"
     },
@@ -44,6 +37,13 @@
      "d": "2026-12-07",
      "t": "Che cos'è l'INFRAETICA e perché ne abbiamo bisogno | FILOSOFIA con Luciano Floridi",
      "u": "https://www.youtube.com/watch?v=M9G1UpETcF8",
+     "s": "yt",
+     "o": "ORBITS - Luciano Floridi"
+    },
+    {
+     "d": "2026-09-28",
+     "t": "Non esiste AI senza CAPITALE SEMANTICO | FILOSOFIA con Luciano Floridi",
+     "u": "https://www.youtube.com/watch?v=zdv9JLouC64",
      "s": "yt",
      "o": "ORBITS - Luciano Floridi"
     },
@@ -189,13 +189,6 @@
      "o": "Centre for Biomedical Ethics | NUS Medicine"
     },
     {
-     "d": "2026-07-20",
-     "t": "Peter Singer CORNERS Christian on Why a Loving God Allows Suffering",
-     "u": "https://www.youtube.com/watch?v=9YJUpgn9rc8",
-     "s": "yt",
-     "o": "Skeptic Scriptura"
-    },
-    {
      "d": "2026-10-15",
      "t": "Peter Singer CORNERED John Lennox With the Problem of Evil",
      "u": "https://www.youtube.com/watch?v=1yUpPCA5RKY",
@@ -203,11 +196,11 @@
      "o": "Faith & Reason Network"
     },
     {
-     "d": "2026-10-01",
-     "t": "Hegel: A Very Short Introduction Audiobook by Peter Singer",
-     "u": "https://www.youtube.com/watch?v=IZ1lVJVArsg",
+     "d": "2026-07-20",
+     "t": "Peter Singer CORNERS Christian on Why a Loving God Allows Suffering",
+     "u": "https://www.youtube.com/watch?v=9YJUpgn9rc8",
      "s": "yt",
-     "o": "Free Audiobook"
+     "o": "Skeptic Scriptura"
     },
     {
      "d": "2026-11-14",
@@ -215,6 +208,13 @@
      "u": "https://www.youtube.com/watch?v=nvDBj0kLSqw",
      "s": "yt",
      "o": "atheist.archive"
+    },
+    {
+     "d": "2026-10-01",
+     "t": "Hegel: A Very Short Introduction Audiobook by Peter Singer",
+     "u": "https://www.youtube.com/watch?v=IZ1lVJVArsg",
+     "s": "yt",
+     "o": "Free Audiobook"
     },
     {
      "d": "2026-11-10",
@@ -265,8 +265,8 @@
    "ok": true,
    "count": 1,
    "dropped": {
-    "題名に氏名が無い": 19,
-    "許可していないチャンネル": 3
+    "題名に氏名が無い": 18,
+    "許可していないチャンネル": 2
    },
    "candidates": [
     {
@@ -291,13 +291,6 @@
      "u": "https://www.youtube.com/watch?v=cozn8a1bhx8",
      "s": "yt",
      "o": "Sách nói Peace"
-    },
-    {
-     "d": "2026-07-01",
-     "t": "文組的時代來臨！？AI巨頭為何重金搶聘「哲學家」？這群哲學家正在決定AI的未來！ / Mark Coeckelbergh《AI世代》",
-     "u": "https://www.youtube.com/watch?v=ZQbqMt5d_G8",
-     "s": "yt",
-     "o": "超級歪 SuperY"
     }
    ]
   },
@@ -341,18 +334,18 @@
    ],
    "pending": [
     {
-     "d": "2026-12-23",
-     "t": "A los 62 años, Susan Schneider finalmente revela qué DESTRUÍA el cerebro de Robin Williams",
-     "u": "https://www.youtube.com/watch?v=2FjRc7gRT3w",
-     "s": "yt",
-     "o": "DESCUBRIENDO A LOS FAMOSOS"
-    },
-    {
      "d": "2026-09-25",
      "t": "Can a Data Center be Conscious? The Limitations of Computational Functionalism Susan Schneider  ICCS",
      "u": "https://www.youtube.com/watch?v=BE4GIkEhmDc",
      "s": "yt",
      "o": "International Center for Consciousness Studies "
+    },
+    {
+     "d": "2026-12-23",
+     "t": "A los 62 años, Susan Schneider finalmente revela qué DESTRUÍA el cerebro de Robin Williams",
+     "u": "https://www.youtube.com/watch?v=2FjRc7gRT3w",
+     "s": "yt",
+     "o": "DESCUBRIENDO A LOS FAMOSOS"
     },
     {
      "d": "2026-09-17",
@@ -533,8 +526,8 @@
    "ok": true,
    "count": 1,
    "dropped": {
-    "題名に氏名が無い": 15,
-    "許可していないチャンネル": 9
+    "題名に氏名が無い": 13,
+    "許可していないチャンネル": 11
    },
    "candidates": [
     {
@@ -582,6 +575,20 @@
      "o": "Jung Unfolded"
     },
     {
+     "d": "2026-12-25",
+     "t": "Cosmotechnics   Yuk Hui's Complete Philosophy to Sleep to",
+     "u": "https://www.youtube.com/watch?v=oveeAkZe_18",
+     "s": "yt",
+     "o": "Roopa R"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "Cosmotechnics   Yuk Hui's Complete Philosophy to Sleep to",
+     "u": "https://www.youtube.com/watch?v=zscjdYLZh64",
+     "s": "yt",
+     "o": "Chadrahas"
+    },
+    {
      "d": "2026-10-24",
      "t": "Fragmentar el Futuro | Seminario Doctoral Yuk Hui (Enrique Baleriola)",
      "u": "https://www.youtube.com/watch?v=qXha203Povk",
@@ -616,11 +623,18 @@
    "ok": false,
    "count": 0,
    "dropped": {
-    "題名に氏名が無い": 6,
-    "許可していないチャンネル": 19
+    "題名に氏名が無い": 5,
+    "許可していないチャンネル": 20
    },
    "candidates": [],
    "pending": [
+    {
+     "d": "2026-12-27",
+     "t": "BYUNG-CHUL HAN: El Filósofo que Mintió para Ser Libre",
+     "u": "https://www.youtube.com/watch?v=0biy9ecuh4Y",
+     "s": "yt",
+     "o": "El Historiador Del Pasado"
+    },
     {
      "d": "2026-10-16",
      "t": "\"SIN RESPETO\" - Una crisis social. Byung-Chul Han",
@@ -637,10 +651,10 @@
     },
     {
      "d": "2026-12-27",
-     "t": "BYUNG-CHUL HAN: El Filósofo que Mintió para Ser Libre",
-     "u": "https://www.youtube.com/watch?v=0biy9ecuh4Y",
+     "t": "No hagas de este año otro proyecto de mejora personal | La filosofía de Byung-Chul Han",
+     "u": "https://www.youtube.com/watch?v=Igsr4HsBiNQ",
      "s": "yt",
-     "o": "El Historiador Del Pasado"
+     "o": "Azul ☆ Take it easy"
     },
     {
      "d": "2026-11-09",
@@ -648,6 +662,13 @@
      "u": "https://www.youtube.com/watch?v=ZgLcr9kSf04",
      "s": "yt",
      "o": "Dr. Johannes Achill Niederhauser"
+    },
+    {
+     "d": "2026-10-08",
+     "t": "You’re Slowly Destroying Yourself and Calling It Ambition — Byung-Chul Han",
+     "u": "https://www.youtube.com/watch?v=rXjxdt5J3z8",
+     "s": "yt",
+     "o": "Philophecy"
     },
     {
      "d": "2026-09-21",
@@ -662,13 +683,6 @@
      "u": "https://www.youtube.com/watch?v=riJBVzhA3bI",
      "s": "yt",
      "o": "Prof. Daniel Gontijo"
-    },
-    {
-     "d": "2026-10-08",
-     "t": "You’re Slowly Destroying Yourself and Calling It Ambition — Byung-Chul Han",
-     "u": "https://www.youtube.com/watch?v=rXjxdt5J3z8",
-     "s": "yt",
-     "o": "Philophecy"
     },
     {
      "d": "2026-12-03",
@@ -693,6 +707,13 @@
     },
     {
      "d": "2026-12-24",
+     "t": "BURNOUT: Bản chất của XÃ HỘI KIỆT SỨC theo Byung-Chul Han | Phân tích triết học | MetaMind",
+     "u": "https://www.youtube.com/watch?v=jWJHh4qOlLI",
+     "s": "yt",
+     "o": "MetaMind - Triết học"
+    },
+    {
+     "d": "2026-12-24",
      "t": "THE PSYCHOLOGY OF PEOPLE WHO NEVER POST THEIR LIVES — Byung-Chul Han",
      "u": "https://www.youtube.com/watch?v=WbI6y9bONR8",
      "s": "yt",
@@ -706,18 +727,18 @@
      "o": "Teoría del Poder "
     },
     {
+     "d": "2026-12-23",
+     "t": "BYUNG-CHUL HAN, PİYANO, ŞAKAYIK, ŞARAP, VD. | İSKENDER CÜRE İLE NOKSANLAR #35 #sosyoloji",
+     "u": "https://www.youtube.com/watch?v=9JjW120WLHw",
+     "s": "yt",
+     "o": "İskender Cüre"
+    },
+    {
      "d": "2026-10-10",
      "t": "BYUNG-CHUL HAN: EL AROMA DEL TIEMPO | Por qué la vida se nos escapa",
      "u": "https://www.youtube.com/watch?v=QwSapPX7Yfg",
      "s": "yt",
      "o": "Preguntas y Propuestas"
-    },
-    {
-     "d": "2026-08-17",
-     "t": "Byung-Chul Han’s Burnout Society: The Philosophy of Self-Exploitation",
-     "u": "https://www.youtube.com/watch?v=V-nYBw-WLks",
-     "s": "yt",
-     "o": "The Abyss Dialogues"
     },
     {
      "d": "2026-10-03",
@@ -727,11 +748,11 @@
      "o": "Lucid Soma"
     },
     {
-     "d": "2026-12-23",
-     "t": "BYUNG-CHUL HAN, PİYANO, ŞAKAYIK, ŞARAP, VD. | İSKENDER CÜRE İLE NOKSANLAR #35 #sosyoloji",
-     "u": "https://www.youtube.com/watch?v=9JjW120WLHw",
+     "d": "2026-08-17",
+     "t": "Byung-Chul Han’s Burnout Society: The Philosophy of Self-Exploitation",
+     "u": "https://www.youtube.com/watch?v=V-nYBw-WLks",
      "s": "yt",
-     "o": "İskender Cüre"
+     "o": "The Abyss Dialogues"
     },
     {
      "d": "2026-09-27",
@@ -741,18 +762,11 @@
      "o": "Epistemophilia"
     },
     {
-     "d": "2026-10-09",
-     "t": "Cuando no rendir te hace sentir inútil | Byung-Chul Han y la depresión",
-     "u": "https://www.youtube.com/watch?v=KbVSYhivrzE",
+     "d": "2026-12-28",
+     "t": "BYUNG-CHUL HAN'A ESASLI BİR ELEŞTİRİ DE BENDEN",
+     "u": "https://www.youtube.com/watch?v=xXkWuFyw9IM",
      "s": "yt",
-     "o": "Carloyal"
-    },
-    {
-     "d": "2026-07-29",
-     "t": "Rituals, Religion & the Lost Meaning of Community | Byung-Chul Han | Pankaj Saxena & Ashish Dhar",
-     "u": "https://www.youtube.com/watch?v=vtO7mZmxpTs",
-     "s": "yt",
-     "o": "Upword"
+     "o": "KOKU USTASI"
     }
    ]
   },
@@ -774,18 +788,18 @@
      "o": "Festivalfilosofia"
     },
     {
-     "d": "2026-09-04",
-     "t": "The Posthuman (2013) | Rosi Braidotti",
-     "u": "https://www.youtube.com/watch?v=pBrG9JHvOtQ",
-     "s": "yt",
-     "o": "Epistemophilia"
-    },
-    {
      "d": "2026-09-24",
      "t": "Rosi Braidotti | Dissonanze e nomadismi | festivalfilosofia 2026",
      "u": "https://www.youtube.com/watch?v=NM_VWZAlXMQ",
      "s": "yt",
      "o": "Festivalfilosofia"
+    },
+    {
+     "d": "2026-09-04",
+     "t": "The Posthuman (2013) | Rosi Braidotti",
+     "u": "https://www.youtube.com/watch?v=pBrG9JHvOtQ",
+     "s": "yt",
+     "o": "Epistemophilia"
     }
    ]
   },
@@ -863,13 +877,6 @@
      "o": "Catedra de Sociología UNED"
     },
     {
-     "d": "2026-10-07",
-     "t": "Clase Donna Haraway  Karina Bidaseca",
-     "u": "https://www.youtube.com/watch?v=S-5W7fxz0pE",
-     "s": "yt",
-     "o": "Karina bidaseca"
-    },
-    {
      "d": "2026-11-20",
      "t": "21 Donna Haraway ¿Cómo construir conocimiento universal si tenemos un conocimiento situado?",
      "u": "https://www.youtube.com/watch?v=alrfF6BdA5I",
@@ -877,11 +884,11 @@
      "o": "Epistemólogo Ebrio (Gabriel Paravano)"
     },
     {
-     "d": "2026-12-08",
-     "t": "Filosofía en el siglo XXI | Sesión 2: Donna Haraway, Seguir con el problema. Discusión (2/2)",
-     "u": "https://www.youtube.com/watch?v=tNkc4TIQtXo",
+     "d": "2026-10-07",
+     "t": "Clase Donna Haraway  Karina Bidaseca",
+     "u": "https://www.youtube.com/watch?v=S-5W7fxz0pE",
      "s": "yt",
-     "o": "Luis Sáez Rueda. Filosofía en presente"
+     "o": "Karina bidaseca"
     },
     {
      "d": "2026-11-02",
@@ -891,18 +898,18 @@
      "o": "The Silverfish Burrow"
     },
     {
-     "d": "2026-11-30",
-     "t": "Filosofía en el siglo XXI | Sesión 2: Donna Haraway, Seguir con el problema. Presentación (1/2)",
-     "u": "https://www.youtube.com/watch?v=Hx8M4q42RFo",
+     "d": "2026-12-08",
+     "t": "Filosofía en el siglo XXI | Sesión 2: Donna Haraway, Seguir con el problema. Discusión (2/2)",
+     "u": "https://www.youtube.com/watch?v=tNkc4TIQtXo",
      "s": "yt",
      "o": "Luis Sáez Rueda. Filosofía en presente"
     },
     {
-     "d": "2026-12-04",
-     "t": "COABITAR OU EXTINÇÃO:  Donna Haraway e a Crise Ecológica",
-     "u": "https://www.youtube.com/watch?v=GRhJ7wIbzlE",
+     "d": "2026-10-24",
+     "t": "[LSAT/GRE 초고난도 기출 특강] Bonus 17. 포스트-휴머니즘 (Chthulucene and Sym-poiesis) -도나 하라웨 (Donna Haraway) -1",
+     "u": "https://www.youtube.com/watch?v=JG8PvDkKRKs",
      "s": "yt",
-     "o": "Não Precisa Copiar"
+     "o": "친절한 영어쌤♥"
     },
     {
      "d": "2026-12-19",
@@ -912,11 +919,18 @@
      "o": "lateraldeopacidades"
     },
     {
-     "d": "2026-10-24",
-     "t": "[LSAT/GRE 초고난도 기출 특강] Bonus 17. 포스트-휴머니즘 (Chthulucene and Sym-poiesis) -도나 하라웨 (Donna Haraway) -1",
-     "u": "https://www.youtube.com/watch?v=JG8PvDkKRKs",
+     "d": "2026-12-04",
+     "t": "COABITAR OU EXTINÇÃO:  Donna Haraway e a Crise Ecológica",
+     "u": "https://www.youtube.com/watch?v=GRhJ7wIbzlE",
      "s": "yt",
-     "o": "친절한 영어쌤♥"
+     "o": "Não Precisa Copiar"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Filosofía en el siglo XXI | Sesión 2: Donna Haraway, Seguir con el problema. Presentación (1/2)",
+     "u": "https://www.youtube.com/watch?v=Hx8M4q42RFo",
+     "s": "yt",
+     "o": "Luis Sáez Rueda. Filosofía en presente"
     }
    ]
   },
@@ -1062,6 +1076,13 @@
    ],
    "pending": [
     {
+     "d": "2026-12-27",
+     "t": "The Art of One Deal at a Time: Carl Benedikt Frey's Review of a Trumpian 2026",
+     "u": "https://www.youtube.com/watch?v=832TAu25tNg",
+     "s": "yt",
+     "o": "Keen On"
+    },
+    {
      "d": "2026-10-16",
      "t": "[KMF2026] AI, Progress, and Power: Lessons from History - Prof Carl Benedikt Frey",
      "u": "https://www.youtube.com/watch?v=RTrkG4S2qXk",
@@ -1074,13 +1095,6 @@
      "u": "https://www.youtube.com/watch?v=5AJaVkjEwxk",
      "s": "yt",
      "o": "Agents of Tech"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "The Art of One Deal at a Time: Carl Benedikt Frey's Review of a Trumpian 2026",
-     "u": "https://www.youtube.com/watch?v=832TAu25tNg",
-     "s": "yt",
-     "o": "Keen On"
     },
     {
      "d": "2026-10-18",
@@ -1145,18 +1159,18 @@
    ],
    "pending": [
     {
-     "d": "2026-11-27",
-     "t": "AI Will Change the World Forever - Tyler Cowen",
-     "u": "https://www.youtube.com/watch?v=luMcHzixR9U",
-     "s": "yt",
-     "o": "Jon Hernández"
-    },
-    {
      "d": "2026-12-10",
      "t": "Arthur Jafa and Tyler Cowen in Conversation",
      "u": "https://www.youtube.com/watch?v=M_shBeW9IBw",
      "s": "yt",
      "o": "New Museum"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "AI Will Change the World Forever - Tyler Cowen",
+     "u": "https://www.youtube.com/watch?v=luMcHzixR9U",
+     "s": "yt",
+     "o": "Jon Hernández"
     },
     {
      "d": "2026-11-11",
@@ -1180,18 +1194,18 @@
      "o": "Interesting Times"
     },
     {
-     "d": "2026-11-25",
-     "t": "Moxie Marlinspike in conversation with Tyler Cowen",
-     "u": "https://www.youtube.com/watch?v=jPVQ0grpoTE",
-     "s": "yt",
-     "o": "Roots of Progress Institute"
-    },
-    {
      "d": "2026-10-22",
      "t": "Tyler Cowen on AI, the Future of Work, and Why We Trade Too Much | WealthCon2026 Fireside",
      "u": "https://www.youtube.com/watch?v=NB-OMANjscQ",
      "s": "yt",
      "o": "Elm Wealth"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Moxie Marlinspike in conversation with Tyler Cowen",
+     "u": "https://www.youtube.com/watch?v=jPVQ0grpoTE",
+     "s": "yt",
+     "o": "Roots of Progress Institute"
     },
     {
      "d": "2026-11-26",
@@ -1208,18 +1222,18 @@
      "o": "UWyoBiz"
     },
     {
-     "d": "2026-09-09",
-     "t": "✨ My interview with economist Tyler Cowen on the Age of AI (and more)",
-     "u": "https://www.youtube.com/watch?v=NW1wwP8tRVU",
-     "s": "yt",
-     "o": "Faster Please!"
-    },
-    {
      "d": "2026-11-26",
      "t": "La IA cambiará el mundo para siempre - Tyler Cowen",
      "u": "https://www.youtube.com/watch?v=ct0wBVFdry4",
      "s": "yt",
      "o": "Inteligencia Artificial"
+    },
+    {
+     "d": "2026-09-09",
+     "t": "✨ My interview with economist Tyler Cowen on the Age of AI (and more)",
+     "u": "https://www.youtube.com/watch?v=NW1wwP8tRVU",
+     "s": "yt",
+     "o": "Faster Please!"
     }
    ]
   },
@@ -1376,21 +1390,13 @@
   },
   {
    "n": "シェリー・タークル",
-   "ok": true,
-   "count": 1,
+   "ok": false,
+   "count": 0,
    "dropped": {
     "題名に氏名が無い": 7,
-    "許可していないチャンネル": 17
+    "許可していないチャンネル": 18
    },
-   "candidates": [
-    {
-     "d": "2026-07-23",
-     "t": "Workshop Three: Artificial Intelligence, Psychoanalytic Friend or Foe? with Sherry Turkle",
-     "u": "https://www.youtube.com/watch?v=mopArk3NfkM",
-     "s": "yt",
-     "o": "APsA"
-    }
-   ],
+   "candidates": [],
    "pending": [
     {
      "d": "2026-09-29",
@@ -1407,11 +1413,11 @@
      "o": "Disruptor Confessions"
     },
     {
-     "d": "2026-09-22",
-     "t": "686. The Risk of ‘Artificial Intimacy’ with Sherry Turkle",
-     "u": "https://www.youtube.com/watch?v=1Is5h9Z3SUU",
+     "d": "2026-09-24",
+     "t": "What happens when we get attached to AI (with MIT's Sherry Turkle)",
+     "u": "https://www.youtube.com/watch?v=bpjQGvkivV4",
      "s": "yt",
-     "o": "unSILOed Podcast with Greg LaBlanc"
+     "o": "Pioneers of AI"
     },
     {
      "d": "2026-10-22",
@@ -1421,25 +1427,11 @@
      "o": "Harvard Science Book Talks and Research Lectures"
     },
     {
-     "d": "2026-09-24",
-     "t": "What happens when we get attached to AI (with MIT's Sherry Turkle)",
-     "u": "https://www.youtube.com/watch?v=bpjQGvkivV4",
+     "d": "2026-09-22",
+     "t": "686. The Risk of ‘Artificial Intimacy’ with Sherry Turkle",
+     "u": "https://www.youtube.com/watch?v=1Is5h9Z3SUU",
      "s": "yt",
-     "o": "Pioneers of AI"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Sherry Turkle - Artificial Intimacy: Who We Become When We Talk To Machines",
-     "u": "https://www.youtube.com/watch?v=TfJG_8q7NDU",
-     "s": "yt",
-     "o": "MIT Club of Rochester and Western New York"
-    },
-    {
-     "d": "2026-10-01",
-     "t": "Sherry Turkle on Artificial Intimacy: Who We Become When We Talk to Machines",
-     "u": "https://www.youtube.com/watch?v=gk8ZjRdUDGk",
-     "s": "yt",
-     "o": "Tracey Follows"
+     "o": "unSILOed Podcast with Greg LaBlanc"
     },
     {
      "d": "2026-10-22",
@@ -1449,32 +1441,11 @@
      "o": "Future of Life Institute"
     },
     {
-     "d": "2026-09-30",
-     "t": "Artificial Intimacy: What Happens When We Turn to AI for Connection? With Sherry Turkle, PhD",
-     "u": "https://www.youtube.com/watch?v=EpdbMdrlu3A",
+     "d": "2026-12-23",
+     "t": "#12: The Dangers of AI Companionship (with Sherry Turkle)",
+     "u": "https://www.youtube.com/watch?v=AQ_V3FRkgp0",
      "s": "yt",
-     "o": "Children and Screens"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "People Are Turning to Chatbots for Intimacy. It’s Damaging Us All. Feat. Sherry Turkle",
-     "u": "https://www.youtube.com/watch?v=jZS6F4YP8I8",
-     "s": "yt",
-     "o": "Slate"
-    },
-    {
-     "d": "2026-10-23",
-     "t": "AI does not care about you, says Sherry Turkle | Say More",
-     "u": "https://www.youtube.com/watch?v=k6WHRJl993s",
-     "s": "yt",
-     "o": "Boston Globe Opinion"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Sherry Turkle - What is the endgame?",
-     "u": "https://www.youtube.com/watch?v=_QXJlYNwGng",
-     "s": "yt",
-     "o": "Examined Life Podcast with Kenny Primrose"
+     "o": "Catharina Doria"
     },
     {
      "d": "2026-10-30",
@@ -1484,13 +1455,6 @@
      "o": "Family Action Network"
     },
     {
-     "d": "2026-08-18",
-     "t": "Sherry Turkle - The Second Self",
-     "u": "https://www.youtube.com/watch?v=q4nNBit_JgA",
-     "s": "yt",
-     "o": "Computer Science Off Course"
-    },
-    {
      "d": "2026-12-05",
      "t": "#103 Loving the World with Sherry Turkle (and Hannah Arendt)",
      "u": "https://www.youtube.com/watch?v=CrNPYgHr29E",
@@ -1498,18 +1462,67 @@
      "o": "Love & Philosophy"
     },
     {
-     "d": "2026-12-11",
-     "t": "Author Talk: Sherry Turkle — Artificial Intimacy- with Deborah Tannen",
-     "u": "https://www.youtube.com/watch?v=EUg1hSfqnuU",
+     "d": "2026-12-14",
+     "t": "Sherry Turkle - Artificial Intimacy: Who We Become When We Talk To Machines",
+     "u": "https://www.youtube.com/watch?v=TfJG_8q7NDU",
      "s": "yt",
-     "o": "Politics and Prose"
+     "o": "MIT Club of Rochester and Western New York"
     },
     {
-     "d": "2026-10-13",
-     "t": "1KHO 930: The Friend Who Doesn't Care About You | Dr. Sherry Turkle, Artificial Intimacy",
-     "u": "https://www.youtube.com/watch?v=7wa8uaIHqfo",
+     "d": "2026-10-02",
+     "t": "People Are Turning to Chatbots for Intimacy. It’s Damaging Us All. Feat. Sherry Turkle",
+     "u": "https://www.youtube.com/watch?v=jZS6F4YP8I8",
      "s": "yt",
-     "o": "1000 Hours Outside"
+     "o": "Slate"
+    },
+    {
+     "d": "2026-09-30",
+     "t": "Artificial Intimacy: What Happens When We Turn to AI for Connection? With Sherry Turkle, PhD",
+     "u": "https://www.youtube.com/watch?v=EpdbMdrlu3A",
+     "s": "yt",
+     "o": "Children and Screens"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Professor Sherry Turkle: \"There's Nobody Home. If You Kill Yourself, the Chatbot Doesn't Care\"",
+     "u": "https://www.youtube.com/watch?v=4suX8ykWtTg",
+     "s": "yt",
+     "o": "Andrew Phipps"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Sherry Turkle - What is the endgame?",
+     "u": "https://www.youtube.com/watch?v=_QXJlYNwGng",
+     "s": "yt",
+     "o": "Examined Life Podcast with Kenny Primrose"
+    },
+    {
+     "d": "2026-10-01",
+     "t": "Sherry Turkle on Artificial Intimacy: Who We Become When We Talk to Machines",
+     "u": "https://www.youtube.com/watch?v=gk8ZjRdUDGk",
+     "s": "yt",
+     "o": "Tracey Follows"
+    },
+    {
+     "d": "2026-10-07",
+     "t": "What Are We Losing When AI Does the Thinking for Us?: A Conversation with Dr. Sherry Turkle (Part...",
+     "u": "https://www.youtube.com/watch?v=-WKgxEUosww",
+     "s": "yt",
+     "o": "The Authority Company"
+    },
+    {
+     "d": "2026-10-23",
+     "t": "AI does not care about you, says Sherry Turkle | Say More",
+     "u": "https://www.youtube.com/watch?v=k6WHRJl993s",
+     "s": "yt",
+     "o": "Boston Globe Opinion"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "AI, Artificial Intimacy, and the Illusion of Empathy with Dr. Sherry Turkle",
+     "u": "https://www.youtube.com/watch?v=_07RvhnVz5E",
+     "s": "yt",
+     "o": "Wayde AI"
     }
    ]
   },
@@ -1518,8 +1531,8 @@
    "ok": false,
    "count": 0,
    "dropped": {
-    "題名に氏名が無い": 15,
-    "許可していないチャンネル": 10
+    "題名に氏名が無い": 16,
+    "許可していないチャンネル": 9
    },
    "candidates": [],
    "pending": [
@@ -1536,13 +1549,6 @@
      "u": "https://www.youtube.com/watch?v=7B6ksSQOlbY",
      "s": "yt",
      "o": "Marcos Represas"
-    },
-    {
-     "d": "2026-12-24",
-     "t": "शोषना ज़ुबोफ़ (Shoshana Zuboff) | निगरानी पूँजीवाद | Surveillance Capitalism | UGC NET Sociology",
-     "u": "https://www.youtube.com/watch?v=XmJQ5XgS63U",
-     "s": "yt",
-     "o": "Upanishad academy for sociology "
     },
     {
      "d": "2026-11-27",
@@ -1790,10 +1796,10 @@
   {
    "n": "フランシス・フクヤマ",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "dropped": {
     "題名に氏名が無い": 1,
-    "許可していないチャンネル": 19
+    "許可していないチャンネル": 20
    },
    "candidates": [
     {
@@ -1823,13 +1829,6 @@
      "u": "https://www.youtube.com/watch?v=xvo7MOsGABE",
      "s": "yt",
      "o": "Interintellect"
-    },
-    {
-     "d": "2026-07-21",
-     "t": "669. Liberalism and Discontent: Exploring Modern Democracy with Francis Fukuyama",
-     "u": "https://www.youtube.com/watch?v=J6MjzDyodzs",
-     "s": "yt",
-     "o": "unSILOed Podcast with Greg LaBlanc"
     }
    ],
    "pending": [
@@ -1841,41 +1840,6 @@
      "o": "Commonwealth Club World Affairs of California"
     },
     {
-     "d": "2026-11-09",
-     "t": "Dr. Francis Fukuyama on Midterm Election Results, AI's Impact on The Future of Governance, and More",
-     "u": "https://www.youtube.com/watch?v=t5fb6fcZ1cI",
-     "s": "yt",
-     "o": "National Academy of Public Administration"
-    },
-    {
-     "d": "2026-09-17",
-     "t": "What Francis Fukuyama Is Seeing at ‘The End of History’ | Odd Lots",
-     "u": "https://www.youtube.com/watch?v=9aL5DtIbDJ0",
-     "s": "yt",
-     "o": "Bloomberg Podcasts"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Francis Fukuyama Reflects on His Career and the Challenges Facing Liberal Democracy",
-     "u": "https://www.youtube.com/watch?v=UAGWKBCbJNk",
-     "s": "yt",
-     "o": "Executive Functions"
-    },
-    {
-     "d": "2026-10-25",
-     "t": "Francis Fukuyama Changed His Mind About AI. Here’s What Scared Him. | Mona Charen Show",
-     "u": "https://www.youtube.com/watch?v=q_S-oc4YTE4",
-     "s": "yt",
-     "o": "The Bulwark"
-    },
-    {
-     "d": "2026-10-14",
-     "t": "Francis Fukuyama with Shadi Hamid: In the Realm of the Last Man",
-     "u": "https://www.youtube.com/watch?v=shl5ET9gh1o",
-     "s": "yt",
-     "o": "The 92nd Street Y, New York"
-    },
-    {
      "d": "2026-11-13",
      "t": "Francis Fukuyama: Why AI Could Be the Real End of History",
      "u": "https://www.youtube.com/watch?v=QUsJjUIfiOY",
@@ -1883,18 +1847,11 @@
      "o": "Carnegie Endowment"
     },
     {
-     "d": "2026-10-28",
-     "t": "Der letzte Mensch? Francis Fukuyama über die Zukunft der liberalen Demokratie",
-     "u": "https://www.youtube.com/watch?v=pNmJNNZVy3I",
+     "d": "2026-11-09",
+     "t": "Dr. Francis Fukuyama on Midterm Election Results, AI's Impact on The Future of Governance, and More",
+     "u": "https://www.youtube.com/watch?v=t5fb6fcZ1cI",
      "s": "yt",
-     "o": "Konrad-Adenauer-Stiftung: Politische Bildung"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Would an AI Utopia Be Hell on Earth? – Political Scientist Francis Fukuyama",
-     "u": "https://www.youtube.com/watch?v=dkzt9H5InS0",
-     "s": "yt",
-     "o": "Is This Working?!"
+     "o": "National Academy of Public Administration"
     },
     {
      "d": "2026-12-27",
@@ -1904,46 +1861,53 @@
      "o": "The Spectator"
     },
     {
+     "d": "2026-09-17",
+     "t": "What Francis Fukuyama Is Seeing at ‘The End of History’ | Odd Lots",
+     "u": "https://www.youtube.com/watch?v=9aL5DtIbDJ0",
+     "s": "yt",
+     "o": "Bloomberg Podcasts"
+    },
+    {
+     "d": "2026-10-28",
+     "t": "Der letzte Mensch? Francis Fukuyama über die Zukunft der liberalen Demokratie",
+     "u": "https://www.youtube.com/watch?v=pNmJNNZVy3I",
+     "s": "yt",
+     "o": "Konrad-Adenauer-Stiftung: Politische Bildung"
+    },
+    {
+     "d": "2026-10-14",
+     "t": "Francis Fukuyama with Shadi Hamid: In the Realm of the Last Man",
+     "u": "https://www.youtube.com/watch?v=shl5ET9gh1o",
+     "s": "yt",
+     "o": "The 92nd Street Y, New York"
+    },
+    {
+     "d": "2026-10-25",
+     "t": "Francis Fukuyama Changed His Mind About AI. Here’s What Scared Him. | Mona Charen Show",
+     "u": "https://www.youtube.com/watch?v=q_S-oc4YTE4",
+     "s": "yt",
+     "o": "The Bulwark"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Francis Fukuyama Reflects on His Career and the Challenges Facing Liberal Democracy",
+     "u": "https://www.youtube.com/watch?v=UAGWKBCbJNk",
+     "s": "yt",
+     "o": "Executive Functions"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Would an AI Utopia Be Hell on Earth? – Political Scientist Francis Fukuyama",
+     "u": "https://www.youtube.com/watch?v=dkzt9H5InS0",
+     "s": "yt",
+     "o": "Is This Working?!"
+    },
+    {
      "d": "2026-12-02",
      "t": "The Last Man | Interview: Francis Fukuyama",
      "u": "https://www.youtube.com/watch?v=JaBG8VNO_Tw",
      "s": "yt",
      "o": "The Dispatch"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Francis Fukuyama's journey from left to right and back again | The New Society",
-     "u": "https://www.youtube.com/watch?v=mUbPaSQJzLg",
-     "s": "yt",
-     "o": "The New Society"
-    },
-    {
-     "d": "2026-12-24",
-     "t": "In the Realm of the Last Man: A Memoir by Francis Fukuyama · Audiobook preview",
-     "u": "https://www.youtube.com/watch?v=WvVP0AlkoG0",
-     "s": "yt",
-     "o": "Google Play Books"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Francis Fukuyama on What Happens When Freedom Gets Boring",
-     "u": "https://www.youtube.com/watch?v=C0uNDAN2wRw",
-     "s": "yt",
-     "o": "Christianity Today"
-    },
-    {
-     "d": "2026-09-13",
-     "t": "Author Talk: Francis Fukuyama — In the Realm of the Last Man: A Memoir",
-     "u": "https://www.youtube.com/watch?v=yzoMN0RuCNo",
-     "s": "yt",
-     "o": "Politics and Prose"
-    },
-    {
-     "d": "2026-09-18",
-     "t": "\"¿EL FIN DE LA HISTORIA?\" Revisitado 37 años después - Francis Fukuyama",
-     "u": "https://www.youtube.com/watch?v=t7sSzCME7iM",
-     "s": "yt",
-     "o": "Claudio Alvarez Teran"
     },
     {
      "d": "2026-12-02",
@@ -1953,11 +1917,46 @@
      "o": "The UnPopulist"
     },
     {
-     "d": "2026-12-23",
-     "t": "The 259th GRIPS Forum “Francis Fukuyama - American Foreign Policy in Asia After the Elections -”",
-     "u": "https://www.youtube.com/watch?v=EdtX1xm1B5c",
+     "d": "2026-12-24",
+     "t": "In the Realm of the Last Man: A Memoir by Francis Fukuyama · Audiobook preview",
+     "u": "https://www.youtube.com/watch?v=WvVP0AlkoG0",
      "s": "yt",
-     "o": "政策研究大学院大学 (GRIPS)・GRIPS in Tokyo"
+     "o": "Google Play Books"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Francis Fukuyama's journey from left to right and back again | The New Society",
+     "u": "https://www.youtube.com/watch?v=mUbPaSQJzLg",
+     "s": "yt",
+     "o": "The New Society"
+    },
+    {
+     "d": "2026-08-31",
+     "t": "Trust By Francis Fukuyama",
+     "u": "https://www.youtube.com/watch?v=WAoQ5zX8X00",
+     "s": "yt",
+     "o": "Shahin Sean Eghanian"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Francis Fukuyama on What Happens When Freedom Gets Boring",
+     "u": "https://www.youtube.com/watch?v=C0uNDAN2wRw",
+     "s": "yt",
+     "o": "Christianity Today"
+    },
+    {
+     "d": "2026-09-18",
+     "t": "\"¿EL FIN DE LA HISTORIA?\" Revisitado 37 años después - Francis Fukuyama",
+     "u": "https://www.youtube.com/watch?v=t7sSzCME7iM",
+     "s": "yt",
+     "o": "Claudio Alvarez Teran"
+    },
+    {
+     "d": "2026-09-13",
+     "t": "Author Talk: Francis Fukuyama — In the Realm of the Last Man: A Memoir",
+     "u": "https://www.youtube.com/watch?v=yzoMN0RuCNo",
+     "s": "yt",
+     "o": "Politics and Prose"
     },
     {
      "d": "2026-09-29",
@@ -1965,6 +1964,13 @@
      "u": "https://www.youtube.com/watch?v=CzSDklj1_tc",
      "s": "yt",
      "o": "President Sunday: Dark"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "为什么AI可能才是真正的历史终结 | Francis Fukuyama 弗朗西斯·福山",
+     "u": "https://www.youtube.com/watch?v=dZFxSqPeCXY",
+     "s": "yt",
+     "o": "大师兵法"
     }
    ]
   },
@@ -2003,14 +2009,14 @@
     {
      "d": "2026-09-12",
      "t": "Henry Farrell and Abe Newman on Weaponized Interdependence",
-     "u": "https://www.youtube.com/watch?v=Ep2-cqOQmmI",
+     "u": "https://www.youtube.com/watch?v=fjpsEBJAfZY",
      "s": "yt",
      "o": "Paul Krugman"
     },
     {
      "d": "2026-09-12",
      "t": "Henry Farrell and Abe Newman on Weaponized Interdependence",
-     "u": "https://www.youtube.com/watch?v=fjpsEBJAfZY",
+     "u": "https://www.youtube.com/watch?v=Ep2-cqOQmmI",
      "s": "yt",
      "o": "Paul Krugman"
     },
@@ -2084,18 +2090,18 @@
    ],
    "pending": [
     {
-     "d": "2026-12-26",
-     "t": "ChatGPT Is a ZOMBIE | Steven Pinker on AI, Consciousness, and Human Extinction",
-     "u": "https://www.youtube.com/watch?v=P_PD4XlPJyE",
-     "s": "yt",
-     "o": "Robinson Erhardt"
-    },
-    {
      "d": "2026-11-27",
      "t": "Steven Pinker: AI Doomsday Predictions Don’t Add Up",
      "u": "https://www.youtube.com/watch?v=5-EQAa3n73o",
      "s": "yt",
      "o": "Skeptic"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "ChatGPT Is a ZOMBIE | Steven Pinker on AI, Consciousness, and Human Extinction",
+     "u": "https://www.youtube.com/watch?v=P_PD4XlPJyE",
+     "s": "yt",
+     "o": "Robinson Erhardt"
     },
     {
      "d": "2026-08-28",
@@ -2112,13 +2118,6 @@
      "o": "The Flame of Reason"
     },
     {
-     "d": "2026-10-07",
-     "t": "Steven Pinker on AI Doom and Consciousness",
-     "u": "https://www.youtube.com/watch?v=JLJ7UL5CzvY",
-     "s": "yt",
-     "o": "Conspicuous Cognition"
-    },
-    {
      "d": "2026-11-23",
      "t": "META WARNS AI TAKEOVER, EXPERTS WARN ‘ANTHROPIC IS NOT A SAFE AI COMPANY’ – w/ Prof. Steven Pinker",
      "u": "https://www.youtube.com/watch?v=8AJUL5XYMbg",
@@ -2126,11 +2125,11 @@
      "o": "Mario Nawfal"
     },
     {
-     "d": "2026-09-09",
-     "t": "The Hidden Rules Holding Society Together: Steven Pinker on Common Knowledge",
-     "u": "https://www.youtube.com/watch?v=vD72L44il8E",
+     "d": "2026-10-07",
+     "t": "Steven Pinker on AI Doom and Consciousness",
+     "u": "https://www.youtube.com/watch?v=JLJ7UL5CzvY",
      "s": "yt",
-     "o": "Perception Box"
+     "o": "Conspicuous Cognition"
     },
     {
      "d": "2026-11-25",
@@ -2140,11 +2139,11 @@
      "o": "Shabtai"
     },
     {
-     "d": "2026-08-19",
-     "t": "Steven Pinker on why reality is becoming unknowable",
-     "u": "https://www.youtube.com/watch?v=CgbT1W-KnEE",
+     "d": "2026-09-09",
+     "t": "The Hidden Rules Holding Society Together: Steven Pinker on Common Knowledge",
+     "u": "https://www.youtube.com/watch?v=vD72L44il8E",
      "s": "yt",
-     "o": "Into The Machine"
+     "o": "Perception Box"
     },
     {
      "d": "2026-10-10",
@@ -2154,11 +2153,11 @@
      "o": "The New Society"
     },
     {
-     "d": "2026-12-18",
-     "t": "When Everyone Knows that Everyone Knows | Steven Pinker on Skeptical Inquirer Presents",
-     "u": "https://www.youtube.com/watch?v=JCkSLKR9e1k",
+     "d": "2026-08-19",
+     "t": "Steven Pinker on why reality is becoming unknowable",
+     "u": "https://www.youtube.com/watch?v=CgbT1W-KnEE",
      "s": "yt",
-     "o": "Center for Inquiry"
+     "o": "Into The Machine"
     },
     {
      "d": "2026-09-30",
@@ -2168,11 +2167,11 @@
      "o": "The Michael Anthony Show  "
     },
     {
-     "d": "2026-12-27",
-     "t": "ChatGPT Is a ZOMBIE | Steven Pinker Reveals What AI Is Really Missing",
-     "u": "https://www.youtube.com/watch?v=hXDcaxYV5d4",
+     "d": "2026-12-18",
+     "t": "When Everyone Knows that Everyone Knows | Steven Pinker on Skeptical Inquirer Presents",
+     "u": "https://www.youtube.com/watch?v=JCkSLKR9e1k",
      "s": "yt",
-     "o": "Bullion Vault"
+     "o": "Center for Inquiry"
     },
     {
      "d": "2026-11-27",
@@ -2187,6 +2186,13 @@
      "u": "https://www.youtube.com/watch?v=_BcARxNrHJs",
      "s": "yt",
      "o": "Doom Debates"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "ChatGPT Is a ZOMBIE | Steven Pinker Reveals What AI Is Really Missing",
+     "u": "https://www.youtube.com/watch?v=hXDcaxYV5d4",
+     "s": "yt",
+     "o": "Bullion Vault"
     },
     {
      "d": "2026-08-04",
@@ -2214,10 +2220,10 @@
   {
    "n": "ゲアリー・マーカス",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "dropped": {
-    "題名に氏名が無い": 8,
-    "許可していないチャンネル": 13
+    "題名に氏名が無い": 10,
+    "許可していないチャンネル": 12
    },
    "candidates": [
     {
@@ -2228,11 +2234,11 @@
      "o": "Steve Eisman"
     },
     {
-     "d": "2026-07-30",
-     "t": "AI Bubble: ‘LLMs are fundamentally flawed’ | Gary Marcus",
-     "u": "https://www.youtube.com/watch?v=XhYH4NZHe20",
+     "d": "2026-08-13",
+     "t": "Are LLMs Oversold? | Ryan Grim, Emily Forlini, Gary Marcus, Alexander Gray | NSSS 2026",
+     "u": "https://www.youtube.com/watch?v=LPhUTTNtlgQ",
      "s": "yt",
-     "o": "The Tech Report"
+     "o": "Centaur AI Institute | Neuro-Symbolic AI Community"
     },
     {
      "d": "2026-10-08",
@@ -2240,13 +2246,6 @@
      "u": "https://www.youtube.com/watch?v=12k9DcaVEU8",
      "s": "yt",
      "o": "Mario Nawfal"
-    },
-    {
-     "d": "2026-08-13",
-     "t": "Are LLMs Oversold? | Ryan Grim, Emily Forlini, Gary Marcus, Alexander Gray | NSSS 2026",
-     "u": "https://www.youtube.com/watch?v=LPhUTTNtlgQ",
-     "s": "yt",
-     "o": "Centaur AI Institute | Neuro-Symbolic AI Community"
     }
    ],
    "pending": [
@@ -2258,13 +2257,6 @@
      "o": "RiskReversal Media"
     },
     {
-     "d": "2026-09-05",
-     "t": "Gary Marcus: Pause OpenAI NOW!",
-     "u": "https://www.youtube.com/watch?v=e-DQaBDA8T4",
-     "s": "yt",
-     "o": "Holly Elmore"
-    },
-    {
      "d": "2026-11-24",
      "t": "Big Tech Says AGI Is Almost Here. This AI Scientist Bet Against It | Gary Marcus",
      "u": "https://www.youtube.com/watch?v=LaYetjSjGho",
@@ -2272,11 +2264,11 @@
      "o": "Unusual Whales"
     },
     {
-     "d": "2026-11-17",
-     "t": "Why The Anthropic IPO Will Fail — With Gary Marcus",
-     "u": "https://www.youtube.com/watch?v=9Y4HDQnvCas",
+     "d": "2026-09-05",
+     "t": "Gary Marcus: Pause OpenAI NOW!",
+     "u": "https://www.youtube.com/watch?v=e-DQaBDA8T4",
      "s": "yt",
-     "o": "Alex Kantrowitz"
+     "o": "Holly Elmore"
     },
     {
      "d": "2026-11-18",
@@ -2286,6 +2278,13 @@
      "o": "Newcomer"
     },
     {
+     "d": "2026-10-13",
+     "t": "Is the AI Boom Built on Debt? | Gary Marcus",
+     "u": "https://www.youtube.com/watch?v=XFqYPM73g9A",
+     "s": "yt",
+     "o": "The Paikin Podcast"
+    },
+    {
      "d": "2026-10-01",
      "t": "Rogue AI Agents: How Scared Should We Be? | Gary Marcus",
      "u": "https://www.youtube.com/watch?v=TtYeEgBQI94",
@@ -2293,11 +2292,11 @@
      "o": "Quillette"
     },
     {
-     "d": "2026-10-15",
-     "t": "NYU’s Gary Marcus on Building AI We Can Trust",
-     "u": "https://www.youtube.com/watch?v=f5QU4haTVvw",
+     "d": "2026-10-29",
+     "t": "Brian Greene & Gary Marcus: Why Bigger AI Models May Never Be Enough for AGI",
+     "u": "https://www.youtube.com/watch?v=9mwWWEqbrUg",
      "s": "yt",
-     "o": "Bloomberg Television"
+     "o": "THE REALITY CODE"
     },
     {
      "d": "2026-12-16",
@@ -2314,11 +2313,11 @@
      "o": "RiskReversal Media"
     },
     {
-     "d": "2026-10-13",
-     "t": "Is the AI Boom Built on Debt? | Gary Marcus",
-     "u": "https://www.youtube.com/watch?v=XFqYPM73g9A",
+     "d": "2026-08-04",
+     "t": "Gary Marcus: Toward a Hybrid of Deep Learning and Symbolic AI",
+     "u": "https://www.youtube.com/watch?v=5nR3kE-YiUE",
      "s": "yt",
-     "o": "The Paikin Podcast"
+     "o": "Zenvora Productions"
     },
     {
      "d": "2026-10-01",
@@ -2328,18 +2327,11 @@
      "o": "AI Safety 東京"
     },
     {
-     "d": "2026-12-14",
-     "t": "Between hype & doom (Gary Marcus with Taylor Owen) | Attention 2026",
-     "u": "https://www.youtube.com/watch?v=_3FWuhX08fk",
+     "d": "2026-10-15",
+     "t": "NYU’s Gary Marcus on Building AI We Can Trust",
+     "u": "https://www.youtube.com/watch?v=f5QU4haTVvw",
      "s": "yt",
-     "o": "The Attention Network "
-    },
-    {
-     "d": "2026-10-22",
-     "t": "Greater Good Gathering 2026 - A Conversation with Gary Marcus #AI #artificialintelligence",
-     "u": "https://www.youtube.com/watch?v=b3mRI5piQqU",
-     "s": "yt",
-     "o": "Eric Schnurer"
+     "o": "Bloomberg Television"
     }
    ]
   },
@@ -2348,8 +2340,8 @@
    "ok": true,
    "count": 2,
    "dropped": {
-    "題名に氏名が無い": 7,
-    "許可していないチャンネル": 16
+    "題名に氏名が無い": 5,
+    "許可していないチャンネル": 18
    },
    "candidates": [
     {
@@ -2376,6 +2368,13 @@
      "o": "Jon Hernández"
     },
     {
+     "d": "2026-12-28",
+     "t": "Are We Alone in the Universe? | Lord Martin Rees, Former Astronomer Royal | Astro Ben Podcast",
+     "u": "https://www.youtube.com/watch?v=svcuEmMO3Rw",
+     "s": "yt",
+     "o": "Astro Ben Podcast"
+    },
+    {
      "d": "2026-12-10",
      "t": "La IA podría provocar un colapso irreversible - Martin Rees",
      "u": "https://www.youtube.com/watch?v=mN7T3gpfml4",
@@ -2390,11 +2389,11 @@
      "o": "Rewind Yourself"
     },
     {
-     "d": "2026-09-18",
-     "t": "0,007: UNA MILÉSIMA ARRIBA O ABAJO Y TU MUNDO CAMBIA POR COMPLETO | MARTIN REES",
-     "u": "https://www.youtube.com/watch?v=Vsch3hGYpxY",
+     "d": "2026-09-17",
+     "t": "SIX NUMBERS DECIDE WHETHER A UNIVERSE CAN HAVE LIFE — WHY THESE SIX? | MARTIN REES",
+     "u": "https://www.youtube.com/watch?v=hBpfT3QLnac",
      "s": "yt",
-     "o": "Donde el mundo se encuentra"
+     "o": "The World's Gathering Place"
     },
     {
      "d": "2026-07-28",
@@ -2418,11 +2417,11 @@
      "o": "Zenvora Productions"
     },
     {
-     "d": "2026-09-17",
-     "t": "SIX NUMBERS DECIDE WHETHER A UNIVERSE CAN HAVE LIFE — WHY THESE SIX? | MARTIN REES",
-     "u": "https://www.youtube.com/watch?v=hBpfT3QLnac",
+     "d": "2026-09-18",
+     "t": "0,007: UNA MILÉSIMA ARRIBA O ABAJO Y TU MUNDO CAMBIA POR COMPLETO | MARTIN REES",
+     "u": "https://www.youtube.com/watch?v=Vsch3hGYpxY",
      "s": "yt",
-     "o": "The World's Gathering Place"
+     "o": "Donde el mundo se encuentra"
     },
     {
      "d": "2026-09-22",
@@ -2433,15 +2432,29 @@
     },
     {
      "d": "2026-12-17",
-     "t": "¿Hacia dónde nos lleva la IA? Conciencia, educación y futuro | Martin Rees",
-     "u": "https://www.youtube.com/watch?v=1DM840hHg0I",
+     "t": "El mito de colonizar Marte: los robots sustituirán a los astronautas | Martin Rees",
+     "u": "https://www.youtube.com/watch?v=-lIOX25U9rk",
      "s": "yt",
      "o": "Optimizia Digital"
     },
     {
+     "d": "2026-09-17",
+     "t": "10^36: SI LA GRAVEDAD CAMBIA, LAS ESTRELLAS MUEREN ANTES — ¿POR QUÉ ESE VALOR? | MARTIN REES",
+     "u": "https://www.youtube.com/watch?v=DCspK6LbSTo",
+     "s": "yt",
+     "o": "Donde el mundo se encuentra"
+    },
+    {
+     "d": "2026-10-01",
+     "t": "TU VIDA DEPENDE DE QUE LA GRAVEDAD SEA TAN DÉBIL — ¿AZAR O DISEÑO? | MARTIN REES",
+     "u": "https://www.youtube.com/watch?v=xL3r0ddhULE",
+     "s": "yt",
+     "o": "Donde el mundo se encuentra"
+    },
+    {
      "d": "2026-12-17",
-     "t": "El mito de colonizar Marte: los robots sustituirán a los astronautas | Martin Rees",
-     "u": "https://www.youtube.com/watch?v=-lIOX25U9rk",
+     "t": "¿Hacia dónde nos lleva la IA? Conciencia, educación y futuro | Martin Rees",
+     "u": "https://www.youtube.com/watch?v=1DM840hHg0I",
      "s": "yt",
      "o": "Optimizia Digital"
     },
@@ -2460,25 +2473,18 @@
      "o": "The Book Digest"
     },
     {
-     "d": "2026-09-17",
-     "t": "10^36: SI LA GRAVEDAD CAMBIA, LAS ESTRELLAS MUEREN ANTES — ¿POR QUÉ ESE VALOR? | MARTIN REES",
-     "u": "https://www.youtube.com/watch?v=DCspK6LbSTo",
-     "s": "yt",
-     "o": "Donde el mundo se encuentra"
-    },
-    {
-     "d": "2026-10-01",
-     "t": "TU VIDA DEPENDE DE QUE LA GRAVEDAD SEA TAN DÉBIL — ¿AZAR O DISEÑO? | MARTIN REES",
-     "u": "https://www.youtube.com/watch?v=xL3r0ddhULE",
-     "s": "yt",
-     "o": "Donde el mundo se encuentra"
-    },
-    {
      "d": "2026-10-20",
      "t": "(1995) Classic Cars | Gerry Burr & Martin Rees | Classic Rally of the Vales | Arts Magic | VHS Tape",
      "u": "https://www.youtube.com/watch?v=BO7LrRrEwOY",
      "s": "yt",
      "o": "Dave Morris Media"
+    },
+    {
+     "d": "2026-09-23",
+     "t": "EL COSMOS NACIÓ AL BORDE DE COLAPSAR O DISPERSARSE — ¿AZAR O DIOS? | MARTIN REES",
+     "u": "https://www.youtube.com/watch?v=t55zHw_7FlM",
+     "s": "yt",
+     "o": "Donde el mundo se encuentra"
     }
    ]
   },
@@ -2529,18 +2535,18 @@
      "o": "Blue Box Data Storytelling"
     },
     {
-     "d": "2026-08-30",
-     "t": "Life in the Army and Being a Chinook Pilot with Pat & Amy Webb",
-     "u": "https://www.youtube.com/watch?v=z-WmJudATqE",
-     "s": "yt",
-     "o": "The Van Conant Sessions"
-    },
-    {
      "d": "2026-11-18",
      "t": "Still Becoming Amy Webb",
      "u": "https://www.youtube.com/watch?v=UCHEulPjooU",
      "s": "yt",
      "o": "Still Hopes"
+    },
+    {
+     "d": "2026-08-30",
+     "t": "Life in the Army and Being a Chinook Pilot with Pat & Amy Webb",
+     "u": "https://www.youtube.com/watch?v=z-WmJudATqE",
+     "s": "yt",
+     "o": "The Van Conant Sessions"
     },
     {
      "d": "2026-08-25",
@@ -2611,7 +2617,7 @@
    "ok": false,
    "count": 0,
    "dropped": {
-    "題名に氏名が無い": 7
+    "題名に氏名が無い": 8
    },
    "candidates": []
   },
@@ -2629,8 +2635,8 @@
    "ok": true,
    "count": 1,
    "dropped": {
-    "題名に氏名が無い": 23,
-    "許可していないチャンネル": 1
+    "題名に氏名が無い": 22,
+    "許可していないチャンネル": 2
    },
    "candidates": [
     {
@@ -2648,6 +2654,13 @@
      "u": "https://www.youtube.com/watch?v=kx-xtBjoUnQ",
      "s": "yt",
      "o": "flier book labo"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "“スロー”が拓くウェルビーイングな未来｜戸谷洋志・長谷川愛ほか【大阪・関西万博 ダイジェスト No.11】",
+     "u": "https://www.youtube.com/watch?v=OIIdtpyZi98",
+     "s": "yt",
+     "o": "Shape New World Initiative"
     }
    ]
   },
@@ -5690,8 +5703,8 @@
   }
  ],
  "channels_allowed": 288,
- "generated_at": "2026-12-27T23:40:21Z",
+ "generated_at": "2026-12-29T02:52:26Z",
  "applied": true,
- "window_start": "2026-06-30T23:40:21Z",
+ "window_start": "2026-07-02T02:52:26Z",
  "carried": 50
 }
