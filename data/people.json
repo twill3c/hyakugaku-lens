@@ -1449,6 +1449,12 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-29",
+    "t": "How economists will be reemployed",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-28",
     "t": "Monday assorted links",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592",
@@ -1458,12 +1464,6 @@
     "d": "2026-12-28",
     "t": "Teortaxes rant on AI",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-28",
-    "t": "Chinese guy tries to summarize why Elon might think we live in a simulation",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation",
     "s": "blog"
    }
   ],
@@ -3233,6 +3233,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-29",
+    "t": "The Great Essays Course 7: Susan Sontag, ‘Against Interpretation’",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-28",
     "t": "The Great Essays Course 6: James Baldwin, ‘Notes of a Native Son’",
     "u": "https://www.ppfideas.com/",
@@ -3241,12 +3247,6 @@
    {
     "d": "2026-12-27",
     "t": "The Great Essays Course 5: George Orwell, ‘The Lion and the Unicorn’",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-26",
-    "t": "The Great Essays Course 4: Virginia Woolf, ‘A Room of One’s Own’",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
@@ -3493,21 +3493,21 @@
   "bio": "深層学習だけでは頑健な知能に到達しないと2012年から主張し続ける認知科学者。『Rebooting AI』でニューロシンボリックな路線を説き、幻覚・推論の脆さ・スケーリングの限界を具体的な失敗例で示す。米上院公聴会でサム・アルトマンと並んで証言し、Substack で最も精力的に発信するAI批評家のひとり。",
   "own": [
    {
-    "d": "2026-12-22",
-    "t": "Anthropic’s efforts at AI safety have been a failure, and a charade",
-    "u": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+    "d": "2026-12-28",
+    "t": "Anthropic has lost the plot",
+    "u": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
     "s": "substack"
    },
    {
-    "d": "2026-12-22",
-    "t": "How bad might things get?",
-    "u": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+    "d": "2026-12-27",
+    "t": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+    "u": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
     "s": "substack"
    },
    {
-    "d": "2026-12-21",
-    "t": "Pay me nine figures and nobody gets hurt",
-    "u": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
+    "d": "2026-12-24",
+    "t": "Watch the watch!",
+    "u": "https://garymarcus.substack.com/p/watch-the-watch",
     "s": "substack"
    }
   ],
