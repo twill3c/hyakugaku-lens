@@ -30,13 +30,6 @@
   ],
   "yt": [
    {
-    "d": "2026-08-20",
-    "t": "Nick Bostrom on What Happens If AI Solves All Problems | Odd Lots",
-    "u": "https://www.youtube.com/watch?v=bGR3r7xK21s",
-    "s": "yt",
-    "o": "Bloomberg Podcasts"
-   },
-   {
     "d": "2026-08-19",
     "t": "Nick Bostrom: Worries About AI Existential Risk Just Became More Concrete",
     "u": "https://www.youtube.com/watch?v=U_0aPqSAlgo",
@@ -49,6 +42,13 @@
     "u": "https://www.youtube.com/watch?v=p58YkhjxYgA",
     "s": "yt",
     "o": "NewsNation"
+   },
+   {
+    "d": "2026-07-14",
+    "t": "Joe Rogan Experience #2525 - Nick Bostrom",
+    "u": "https://www.youtube.com/watch?v=8qTZLqY-cnI",
+    "s": "yt",
+    "o": "PowerfulJRE"
    }
   ]
  },
@@ -3091,8 +3091,8 @@
    },
    {
     "d": "2026-12-08",
-    "t": "State of the World 2026: Peak Trump, US-China, and the AI race | Ian Bremmer",
-    "u": "https://www.youtube.com/watch?v=B2XJfg5hwwo",
+    "t": "Ian Bremmer's 2026 State of the World Live",
+    "u": "https://www.youtube.com/watch?v=DvByRGkIWUs",
     "s": "yt",
     "o": "GZERO Media"
    }
@@ -3473,13 +3473,6 @@
     "u": "https://www.youtube.com/watch?v=5YNs-YiMyHI",
     "s": "yt",
     "o": "MIT School of Science"
-   },
-   {
-    "d": "2026-07-02",
-    "t": "WTI Inspiring Speaker: Alison Gopnik | December 11, 2025",
-    "u": "https://www.youtube.com/watch?v=5iytOFTHuMk",
-    "s": "yt",
-    "o": "Wu Tsai Institute | Yale University"
    }
   ]
  },
@@ -3725,13 +3718,6 @@
   "pub": [],
   "yt": [
    {
-    "d": "2026-12-25",
-    "t": "今週の人文ウォッチ#106　朝井リョウ本屋大賞問題から、斎藤幸平×カーティス・ヤーヴィン対談まで【有料部分にて東浩紀・桂大介・上田洋子が乱入！】",
-    "u": "https://www.youtube.com/watch?v=6nNFkm652WM",
-    "s": "yt",
-    "o": "ゲンロン【公式】"
-   },
-   {
     "d": "2026-12-23",
     "t": "山尾志桜里×石戸諭×黒岩里奈×東浩紀　日本に希望はあるか──2026年総振り返り @ShioriYamao @satoruishido @rinakuro @hazuma #ゲンロン",
     "u": "https://www.youtube.com/watch?v=TZpkfhBoBio",
@@ -3742,6 +3728,13 @@
     "d": "2026-12-02",
     "t": "NVIDIA、ジェンスン・フアンCEO電撃復帰！／AIがリーマン予想を証明？／サカナAI、防衛子会社を設立／2026年テック10大ニュース【東浩紀と桂大介の #リベテク 12月号】",
     "u": "https://www.youtube.com/watch?v=YTXJ7g0zOGQ",
+    "s": "yt",
+    "o": "ゲンロン【公式】"
+   },
+   {
+    "d": "2026-11-29",
+    "t": "東浩紀無料ショート雑談──呉座勇一さんとの9時間／村上隆の何がすごい？／41歳と49歳の違い",
+    "u": "https://www.youtube.com/watch?v=Yhtjkt960ic",
     "s": "yt",
     "o": "ゲンロン【公式】"
    }
