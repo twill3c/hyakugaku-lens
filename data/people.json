@@ -1449,21 +1449,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2026-12-31",
+    "t": "Arthur Jafa and Tyler Cowen in conversation",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-30",
+    "t": "EV Arts Patronage Tranche update",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-30",
     "t": "Wednesday assorted links",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-586",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-30",
-    "t": "What should I ask Ashlee Vance?",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-ashlee-vance",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-30",
-    "t": "What to Expect in 2027",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=what-to-expect-in-2027",
     "s": "blog"
    }
   ],
@@ -3233,6 +3233,12 @@
   ],
   "yt": [
    {
+    "d": "2026-12-31",
+    "t": "The Great Essays Course 9: David Foster Wallace, ‘Up Simba!’",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-30",
     "t": "The Great Essays Course 8: Joan Didion, ‘The White Album’",
     "u": "https://www.ppfideas.com/",
@@ -3241,12 +3247,6 @@
    {
     "d": "2026-12-29",
     "t": "The Great Essays Course 7: Susan Sontag, ‘Against Interpretation’",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-28",
-    "t": "The Great Essays Course 6: James Baldwin, ‘Notes of a Native Son’",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
