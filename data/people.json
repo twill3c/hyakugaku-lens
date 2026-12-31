@@ -1646,6 +1646,12 @@
   "own": [],
   "pub": [
    {
+    "d": "2026-12-23",
+    "t": "AI and the Senior-Junior Production Function",
+    "u": "https://doi.org/10.1257/rct.20557-1.0",
+    "s": "paper"
+   },
+   {
     "d": "2026-12-01",
     "t": "In Heels and Backwards: The Economic Cost of Women Doing More for Less",
     "u": "https://doi.org/10.3386/w36123",
@@ -1655,12 +1661,6 @@
     "d": "2026-09-01",
     "t": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
     "u": "https://doi.org/10.3386/w35720",
-    "s": "paper"
-   },
-   {
-    "d": "2026-07-01",
-    "t": "Baby Busts and Growth Booms: Demographic Change and the Macroeconomy",
-    "u": "https://doi.org/10.3386/w35401",
     "s": "paper"
    }
   ],
@@ -2808,7 +2808,7 @@
    {
     "d": "2026-12-25",
     "t": "Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention",
-    "u": "https://openalex.org/W7254921943",
+    "u": "https://doi.org/10.48550/arxiv.2612.41829",
     "s": "paper"
    },
    {
