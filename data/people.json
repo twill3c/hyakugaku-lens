@@ -1449,21 +1449,21 @@
   "bio": "ブログ Marginal Revolution を20年以上更新し続ける経済学者。『大停滞』で「容易に採れる果実」の枯渇を、『大格差』で平均的な仕事の消滅を論じた。生成AIについては最も早くから熱心な実用者・実験者のひとりで、AIを前提とした著述や書籍(『GOAT』)を公開し、経済成長への効果を強気に見積もる立場を取る。",
   "own": [
    {
+    "d": "2027-01-01",
+    "t": "What will 2027 be like?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html?utm_source=rss&utm_medium=rss&utm_campaign=what-will-2027-be-like",
+    "s": "blog"
+   },
+   {
+    "d": "2027-01-01",
+    "t": "2026 math and physics news?",
+    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html?utm_source=rss&utm_medium=rss&utm_campaign=2026-math-and-physics-news",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-31",
     "t": "Thursday assorted links",
     "u": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-31",
-    "t": "Christmas fact of the day",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-fact-of-the-day",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-31",
-    "t": "Myths, Morals, and Movies",
-    "u": "https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies",
     "s": "blog"
    }
   ],
@@ -3233,6 +3233,12 @@
   ],
   "yt": [
    {
+    "d": "2027-01-01",
+    "t": "The Great Essays Course 10: Ta-Nehisi Coates, ‘The Case for Reparations’",
+    "u": "https://www.ppfideas.com/",
+    "s": "podcast"
+   },
+   {
     "d": "2026-12-31",
     "t": "The Great Essays Course 9: David Foster Wallace, ‘Up Simba!’",
     "u": "https://www.ppfideas.com/",
@@ -3241,12 +3247,6 @@
    {
     "d": "2026-12-30",
     "t": "The Great Essays Course 8: Joan Didion, ‘The White Album’",
-    "u": "https://www.ppfideas.com/",
-    "s": "podcast"
-   },
-   {
-    "d": "2026-12-29",
-    "t": "The Great Essays Course 7: Susan Sontag, ‘Against Interpretation’",
     "u": "https://www.ppfideas.com/",
     "s": "podcast"
    }
